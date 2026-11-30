@@ -434,6 +434,7 @@
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#die-imaginare-einheit">Die imaginäre Einheit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#vektoren-als-zahlen">Vektoren als Zahlen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#drehungen-um-beliebige-winkel">Drehungen um beliebige Winkel</a></li>
 </ul>
             </nav>
@@ -490,16 +491,20 @@
 <p>Wir brauchen also eine neue Zahl. Wir nennen sie <span class="math notranslate nohighlight">\(\mathrm{i}\)</span>, die <strong>imaginäre Einheit</strong>, und verlangen</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec03-i-quadrat">
 <span class="eqno">(3.21)<a class="headerlink" href="#equation-chap03sec03-i-quadrat" title="Link to this equation">#</a></span>\[\mathrm{i}^2=-1.\]</div>
-<p>Wo liegt diese Zahl? Die reellen Zahlen liegen auf der <span class="math notranslate nohighlight">\(1\)</span>-Achse, die Zahl <span class="math notranslate nohighlight">\(1\)</span> ist der Punkt <span class="math notranslate nohighlight">\((1|0)\)</span>. Die Multiplikation mit <span class="math notranslate nohighlight">\(\mathrm{i}\)</span> soll diesen Punkt um einen Viertelkreis drehen. Die Zahl <span class="math notranslate nohighlight">\(\mathrm{i}=\mathrm{i}\cdot 1\)</span> ist also der Punkt <span class="math notranslate nohighlight">\((0|1)\)</span> des Einheitskreises. Multiplizieren wir weiter mit <span class="math notranslate nohighlight">\(\mathrm{i}\)</span>, dann erhalten wir der Reihe nach</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec03-11">
-<span class="eqno">(3.22)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec03-11" title="Link to this equation">#</a></span>\[\mathrm{i}\cdot\mathrm{i}=-1,\qquad\mathrm{i}\cdot(-1)=-\mathrm{i},\qquad\mathrm{i}\cdot(-\mathrm{i})=-\mathrm{i}^2=1.\]</div>
-<p>Mit jeder Multiplikation mit <span class="math notranslate nohighlight">\(\mathrm{i}\)</span> wandert der Punkt einen Viertelkreis weiter, über <span class="math notranslate nohighlight">\(\mathrm{i}\)</span>, <span class="math notranslate nohighlight">\(-1\)</span> und <span class="math notranslate nohighlight">\(-\mathrm{i}\)</span> zurück zu <span class="math notranslate nohighlight">\(1\)</span> (<a class="reference internal" href="#zahlenebene-einheitskreis"><span class="std std-numref">Abb. 3.5</span></a>). Die <span class="math notranslate nohighlight">\(1\)</span>-Achse heißt nun <strong>reelle Achse</strong>, die <span class="math notranslate nohighlight">\(2\)</span>-Achse <strong>imaginäre Achse</strong>, und die Ebene heißt <strong>Gaußsche Zahlenebene</strong>. Jeder Punkt <span class="math notranslate nohighlight">\((a|b)\)</span> ist darin die <strong>komplexe Zahl</strong> <span class="math notranslate nohighlight">\(a+b\,\mathrm{i}\)</span>.</p>
+<p>Nach <a class="reference internal" href="#equation-chap03sec03-s-gesucht">(3.16)</a> soll ihre Skalarmultiplikation mit einem Vektor die Drehung um <span class="math notranslate nohighlight">\(\tfrac{\pi}{2}\)</span> bedeuten:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec03-i-mal-v">
+<span class="eqno">(3.22)<a class="headerlink" href="#equation-chap03sec03-i-mal-v" title="Link to this equation">#</a></span>\[\mathrm{i}\cdot\vec{v}=\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}.\]</div>
+<p>Zweimal angewendet erhalten wir <span class="math notranslate nohighlight">\(\mathrm{i}\cdot(\mathrm{i}\cdot\vec{v})=\mathrm{i}^2\cdot\vec{v}=-\vec{v}\)</span>, also die Drehung um <span class="math notranslate nohighlight">\(\pi\)</span>, so wie es sein muss.</p>
+<p>Für den Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> bedeutet <a class="reference internal" href="#equation-chap03sec03-i-mal-v">(3.22)</a>: Er wird um <span class="math notranslate nohighlight">\(\tfrac{\pi}{2}\)</span> gedreht und zeigt danach in Richtung der <span class="math notranslate nohighlight">\(2\)</span>-Achse:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec03-i-mal-e1">
+<span class="eqno">(3.23)<a class="headerlink" href="#equation-chap03sec03-i-mal-e1" title="Link to this equation">#</a></span>\[\mathrm{i}\cdot\vec{e}_1=\vec{e}_2.\]</div>
 </section>
-<section id="drehungen-um-beliebige-winkel">
-<h2>Drehungen um beliebige Winkel<a class="headerlink" href="#drehungen-um-beliebige-winkel" title="Link to this heading">#</a></h2>
-<p>Welche Zahl dreht um einen beliebigen Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>? Sie muss die Zahl <span class="math notranslate nohighlight">\(1\)</span> auf den Punkt <span class="math notranslate nohighlight">\((\cos\varphi\,|\,\sin\varphi)\)</span> des Einheitskreises drehen. Die gesuchte Zahl ist also dieser Punkt selbst:</p>
-<div class="math notranslate nohighlight" id="equation-chap03sec03-drehzahl">
-<span class="eqno">(3.23)<a class="headerlink" href="#equation-chap03sec03-drehzahl" title="Link to this equation">#</a></span>\[\cos\varphi+\mathrm{i}\,\sin\varphi.\]</div>
+<section id="vektoren-als-zahlen">
+<h2>Vektoren als Zahlen<a class="headerlink" href="#vektoren-als-zahlen" title="Link to this heading">#</a></h2>
+<p>Gleichung <a class="reference internal" href="#equation-chap03sec03-i-mal-e1">(3.23)</a> hat eine überraschende Folge. Jeden Vektor der Ebene können wir aus den beiden Einheitsvektoren zusammensetzen, und mit <a class="reference internal" href="#equation-chap03sec03-i-mal-e1">(3.23)</a> erhalten wir</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec03-komplexe-zahl">
+<span class="eqno">(3.24)<a class="headerlink" href="#equation-chap03sec03-komplexe-zahl" title="Link to this equation">#</a></span>\[\begin{split}\vec{v}=\begin{pmatrix} a \\ b \end{pmatrix}=a\cdot\vec{e}_1+b\cdot\vec{e}_2=a\cdot\vec{e}_1+b\cdot\mathrm{i}\cdot\vec{e}_1=(a+b\,\mathrm{i})\cdot\vec{e}_1.\end{split}\]</div>
+<p>Jeder Vektor der Ebene ist also ein Vielfaches des einen Einheitsvektors <span class="math notranslate nohighlight">\(\vec{e}_1\)</span>, und der Faktor ist die Zahl <span class="math notranslate nohighlight">\(a+b\,\mathrm{i}\)</span>. Eine solche Zahl heißt <strong>komplexe Zahl</strong>. Zu jedem Vektor gehört genau eine komplexe Zahl und umgekehrt. Man zeichnet deshalb die komplexe Zahl <span class="math notranslate nohighlight">\(a+b\,\mathrm{i}\)</span> einfach als den Punkt <span class="math notranslate nohighlight">\((a|b)\)</span> in die Ebene und nennt die Ebene dann <strong>Gaußsche Zahlenebene</strong> (<a class="reference internal" href="#zahlenebene-einheitskreis"><span class="std std-numref">Abb. 3.5</span></a>). Die reellen Zahlen (<span class="math notranslate nohighlight">\(b=0\)</span>) liegen darin auf der <span class="math notranslate nohighlight">\(1\)</span>-Achse, der <strong>reellen Achse</strong>. Die Vielfachen <span class="math notranslate nohighlight">\(b\,\mathrm{i}\)</span> von <span class="math notranslate nohighlight">\(\mathrm{i}\)</span> (<span class="math notranslate nohighlight">\(a=0\)</span>) liegen auf der <span class="math notranslate nohighlight">\(2\)</span>-Achse, der <strong>imaginären Achse</strong>.</p>
 <figure class="align-default" id="zahlenebene-einheitskreis">
 <a class="reference internal image-reference" href="../_images/zahlenebene_einheitskreis.svg"><img alt="../_images/zahlenebene_einheitskreis.svg" src="../_images/zahlenebene_einheitskreis.svg" style="width: 460px;" />
 </a>
@@ -508,15 +513,21 @@
 <span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#zahlenebene-einheitskreis" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>Wir prüfen das an der Zahl <span class="math notranslate nohighlight">\(\mathrm{i}\)</span>, also am Punkt <span class="math notranslate nohighlight">\((0|1)\)</span>. Mit Gleichung <a class="reference internal" href="#equation-chap03sec03-i-quadrat">(3.21)</a> erhalten wir</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec03-13">
-<span class="eqno">(3.24)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec03-13" title="Link to this equation">#</a></span>\[(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\mathrm{i}=\cos\varphi\cdot\mathrm{i}+\sin\varphi\cdot\mathrm{i}^2=-\sin\varphi+\mathrm{i}\,\cos\varphi.\]</div>
-<p>Das ist der Punkt <span class="math notranslate nohighlight">\((-\sin\varphi\,|\,\cos\varphi)\)</span>, also genau die zweite Spalte der Drehmatrix <a class="reference internal" href="chapter03_sec02.html#equation-chap03sec02-drehmatrix">(3.8)</a>. Die Zahl <span class="math notranslate nohighlight">\(1\)</span> landet auf der ersten Spalte, die Zahl <span class="math notranslate nohighlight">\(\mathrm{i}\)</span> auf der zweiten. Nach dem Merksatz aus Abschnitt 3.1 ist die Multiplikation mit <span class="math notranslate nohighlight">\(\cos\varphi+\mathrm{i}\,\sin\varphi\)</span> deshalb dieselbe Abbildung wie die Drehmatrix <span class="math notranslate nohighlight">\(\mathbf{R}(\varphi)\)</span>.</p>
+</section>
+<section id="drehungen-um-beliebige-winkel">
+<h2>Drehungen um beliebige Winkel<a class="headerlink" href="#drehungen-um-beliebige-winkel" title="Link to this heading">#</a></h2>
+<p>Nun können wir auch für jeden anderen Drehwinkel <span class="math notranslate nohighlight">\(\varphi\)</span> die passende Zahl angeben. Drehen wir <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> um <span class="math notranslate nohighlight">\(\varphi\)</span>, dann zeigt er auf den Punkt <span class="math notranslate nohighlight">\((\cos\varphi\,|\,\sin\varphi)\)</span> des Einheitskreises. Mit <a class="reference internal" href="#equation-chap03sec03-komplexe-zahl">(3.24)</a> ist das</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec03-drehzahl">
+<span class="eqno">(3.25)<a class="headerlink" href="#equation-chap03sec03-drehzahl" title="Link to this equation">#</a></span>\[\mathbf{R}(\varphi)\cdot\vec{e}_1=\cos\varphi\cdot\vec{e}_1+\sin\varphi\cdot\vec{e}_2=(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\vec{e}_1.\]</div>
+<p>Für den zweiten Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_2=\mathrm{i}\cdot\vec{e}_1\)</span> erhalten wir mit <a class="reference internal" href="#equation-chap03sec03-i-quadrat">(3.21)</a></p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec03-15">
+<span class="eqno">(3.26)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec03-15" title="Link to this equation">#</a></span>\[(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\mathrm{i}\cdot\vec{e}_1=(-\sin\varphi+\mathrm{i}\,\cos\varphi)\cdot\vec{e}_1=-\sin\varphi\cdot\vec{e}_1+\cos\varphi\cdot\vec{e}_2.\]</div>
+<p>Das ist der Vektor zum Punkt <span class="math notranslate nohighlight">\((-\sin\varphi\,|\,\cos\varphi)\)</span>, also genau die zweite Spalte der Drehmatrix <a class="reference internal" href="chapter03_sec02.html#equation-chap03sec02-drehmatrix">(3.8)</a>. Die Skalarmultiplikation mit <span class="math notranslate nohighlight">\(\cos\varphi+\mathrm{i}\,\sin\varphi\)</span> bildet also beide Einheitsvektoren genauso ab wie die Drehmatrix <span class="math notranslate nohighlight">\(\mathbf{R}(\varphi)\)</span>. Nach dem Merksatz aus Abschnitt 3.1 ist sie deshalb dieselbe Abbildung.</p>
 <div class="admonition-merke-drehen-heiszt-multiplizieren admonition">
 <p class="admonition-title">Merke: Drehen heißt Multiplizieren</p>
-<p>Die Multiplikation mit der Zahl <span class="math notranslate nohighlight">\(\cos\varphi+\mathrm{i}\,\sin\varphi\)</span> auf dem Einheitskreis dreht die Gaußsche Zahlenebene um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>.</p>
+<p>Die Skalarmultiplikation mit der Zahl <span class="math notranslate nohighlight">\(\cos\varphi+\mathrm{i}\,\sin\varphi\)</span> dreht jeden Vektor der Ebene um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>.</p>
 </div>
-<p>Für <span class="math notranslate nohighlight">\(\varphi=\pi\)</span> ist das die Zahl <span class="math notranslate nohighlight">\(\cos\pi+\mathrm{i}\,\sin\pi=-1\)</span>, und für <span class="math notranslate nohighlight">\(\varphi=\tfrac{\pi}{2}\)</span> die Zahl <span class="math notranslate nohighlight">\(\cos\tfrac{\pi}{2}+\mathrm{i}\,\sin\tfrac{\pi}{2}=\mathrm{i}\)</span>. Damit haben wir für jeden Drehwinkel eine Zahl gefunden, deren Multiplikation die Drehung um diesen Winkel bedeutet.</p>
+<p>Für <span class="math notranslate nohighlight">\(\varphi=\pi\)</span> ist das die Zahl <span class="math notranslate nohighlight">\(\cos\pi+\mathrm{i}\,\sin\pi=-1\)</span>, und für <span class="math notranslate nohighlight">\(\varphi=\tfrac{\pi}{2}\)</span> die Zahl <span class="math notranslate nohighlight">\(\cos\tfrac{\pi}{2}+\mathrm{i}\,\sin\tfrac{\pi}{2}=\mathrm{i}\)</span>. Damit haben wir für jeden Drehwinkel eine Zahl gefunden, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.</p>
 </section>
 </section>
 
@@ -578,6 +589,7 @@
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#die-imaginare-einheit">Die imaginäre Einheit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#vektoren-als-zahlen">Vektoren als Zahlen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#drehungen-um-beliebige-winkel">Drehungen um beliebige Winkel</a></li>
 </ul>
   </nav></div>
