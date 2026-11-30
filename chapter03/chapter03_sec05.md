@@ -1,6 +1,6 @@
 # 3.5 Die imaginäre Einheit als Drehung
 
-Im vorherigen Abschnitt haben wir gesehen, dass keine reelle Zahl die Vierteldrehung beschreibt. Jetzt führen wir eine neue Zahl ein, die genau das leistet.
+Im vorherigen Abschnitt haben wir die Drehstreckung $a\cdot\mathbf{E}_{2}+b\cdot\mathbf{R}$ als gemeinsame Operation von Drehung und Skalarmultiplikation gefunden. Jetzt zeigen wir, dass sie sich als Multiplikation mit einer einzigen Zahl schreiben lässt. Dazu brauchen wir eine neue Zahl, die die Vierteldrehung $\mathbf{R}$ übernimmt.
 
 ## Die Gaußsche Zahlenebene
 
@@ -32,7 +32,7 @@ Die Bilder sind also die Punkte $(a|b)$ und $(-b|a)$. Das sind die Spalten der M
 \mathbf{Z}=\begin{pmatrix} {\color{#1565C0}a} & {\color{#C62828}-b} \\ {\color{#1565C0}b} & {\color{#C62828}a} \end{pmatrix}=a\cdot\mathbf{E}_{2}+b\cdot\mathbf{R}.
 ```
 
-Die Multiplikation mit $z$ ist also eine Abbildung der Ebene, und ihre Matrix ist $a\cdot\mathbf{E}_{2}+b\cdot\mathbf{R}$: Die Multiplikation mit der reellen Zahl $1$ ist die Einheitsmatrix $\mathbf{E}_{2}$, und die Multiplikation mit der imaginären Einheit $\mathrm{i}$ ist die Vierteldrehung $\mathbf{R}$.
+Die Multiplikation mit $z$ ist also genau die Drehstreckung {eq}`chap03sec04_drehstreckung` aus dem vorherigen Abschnitt: Die Multiplikation mit der reellen Zahl $1$ ist die Einheitsmatrix $\mathbf{E}_{2}$, und die Multiplikation mit der imaginären Einheit $\mathrm{i}$ ist die Vierteldrehung $\mathbf{R}$.
 
 ```{figure} pics/multiplikation_mit_z.svg
 ---
@@ -43,12 +43,7 @@ Die Multiplikation mit $z=2+\mathrm{i}$ bildet das Einheitsquadrat (gestrichelt)
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
-{numref}`Abb. %s <multiplikation_mit_z>` zeigt das für $z=2+\mathrm{i}$. Die Zahl $1$ geht über in $2+\mathrm{i}$, und die Zahl $\mathrm{i}$ geht über in $-1+2\,\mathrm{i}$. Das Einheitsquadrat wird nicht verzerrt, sondern bleibt ein Quadrat. Es wird nur gedreht und vergrößert. Das gilt für jede komplexe Zahl. Bezeichnen wir mit $|z|=\sqrt{a^2+b^2}$ den Abstand des Punkts $(a|b)$ vom Ursprung und mit $\varphi$ seinen Winkel zur reellen Achse, dann ist nach dem Einheitskreis $a=|z|\cdot\cos\varphi$ und $b=|z|\cdot\sin\varphi$, und Formel {eq}`chap03sec05_matrix_von_z` wird zu
-
-```{math}
-:label: chap03sec05_drehstreckung
-\mathbf{Z}=|z|\cdot\begin{pmatrix} \cos\varphi & -\sin\varphi \\ \sin\varphi & \cos\varphi \end{pmatrix}.
-```
+{numref}`Abb. %s <multiplikation_mit_z>` zeigt das für $z=2+\mathrm{i}$. Die Zahl $1$ geht über in $2+\mathrm{i}$, und die Zahl $\mathrm{i}$ geht über in $-1+2\,\mathrm{i}$. Das Einheitsquadrat wird nicht verzerrt, sondern bleibt ein Quadrat. Es wird nur gedreht und vergrößert. Das gilt für jede komplexe Zahl. Der Streckfaktor ist der Abstand $|z|=\sqrt{a^2+b^2}$ des Punkts $(a|b)$ vom Ursprung, der Betrag von $z$, und der Drehwinkel ist der Winkel $\varphi$ dieses Punkts zur reellen Achse.
 
 ```{admonition} Merke: Multiplizieren heißt Drehen und Strecken
 Die Multiplikation mit einer komplexen Zahl $z$ dreht die Gaußsche Zahlenebene um den Winkel $\varphi$ von $z$ und streckt sie um den Betrag $|z|$.
