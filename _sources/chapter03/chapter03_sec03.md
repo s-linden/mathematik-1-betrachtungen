@@ -53,7 +53,7 @@ Die zweimalige Ausführung der Multiplikation mit $\mathbf{R}\!\left(\tfrac{\pi}
 \mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}=\mathbf{R}^2\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}.
 ```
 
-Die Drehung um $\pi$ können wir statt mit der Drehmatrix $\mathbf{R}(\pi)$ auch darstellen mit dem Quadrat der Drehmatrix $\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$:
+Die Drehung um $\pi$ können wir statt mit der Drehmatrix $\mathbf{R}(\pi)$ also auch darstellen mit dem Quadrat der Drehmatrix $\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$:
 
 ```{math}
 :label: chap03sec03_r_pi_quadrat
