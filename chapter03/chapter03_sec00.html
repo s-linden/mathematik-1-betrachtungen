@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>3. Matrizen als Abbildungen &#8212; Mathematik: Betrachtungen</title>
+    <title>3. Drehen durch Multiplizieren &#8212; Mathematik: Betrachtungen</title>
   
   
   
@@ -68,7 +68,6 @@
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Stichwortverzeichnis" href="../genindex.html" />
     <link rel="search" title="Suche" href="../search.html" />
-    <link rel="next" title="3.1 Die Spalten einer Matrix" href="chapter03_sec01.html" />
     <link rel="prev" title="2.4 Bestimmte Werte von Sinus und Cosinus" href="../chapter02/chapter02_sec04.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="de"/>
@@ -232,14 +231,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../chapter02/chapter02_sec04.html">2.4 Bestimmte Werte von Sinus und Cosinus</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1 current active has-children"><a class="current reference internal" href="#">3. Matrizen als Abbildungen</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="chapter03_sec01.html">3.1 Die Spalten einer Matrix</a></li>
-<li class="toctree-l2"><a class="reference internal" href="chapter03_sec02.html">3.2 Die Determinante</a></li>
-<li class="toctree-l2"><a class="reference internal" href="chapter03_sec03.html">3.3 Eigenvektoren und Symmetrie</a></li>
-<li class="toctree-l2"><a class="reference internal" href="chapter03_sec04.html">3.4 Die Vierteldrehung</a></li>
-<li class="toctree-l2"><a class="reference internal" href="chapter03_sec05.html">3.5 Die imaginäre Einheit als Drehung</a></li>
-</ul>
-</details></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">3. Drehen durch Multiplizieren</a></li>
 </ul>
 
     </div>
@@ -420,7 +412,7 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>3. Matrizen als Abbildungen</h1>
+    <h1>3. Drehen durch Multiplizieren</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -434,14 +426,28 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="matrizen-als-abbildungen">
-<h1>3. Matrizen als Abbildungen<a class="headerlink" href="#matrizen-als-abbildungen" title="Link to this heading">#</a></h1>
-<p>In der Mathematikvorlesung begegnen uns Matrizen zuerst als rechteckige Zahlenschemata. Wir schreiben die Koeffizienten eines linearen Gleichungssystems hinein, addieren und multiplizieren Matrizen nach festen Regeln und berechnen Determinanten, Inverse und Eigenwerte. Das sind wichtige Rechentechniken. Sie verraten aber noch nicht, was eine Matrix eigentlich <em>tut</em>.</p>
-<p>In diesem Kapitel betrachten wir Matrizen deshalb von einer anderen Seite: als Abbildungen, die die Punkte der Ebene verschieben. Eine Matrix streckt, schert, spiegelt oder dreht die Ebene. Aus diesem Blickwinkel bekommen die bekannten Rechengrößen eine anschauliche Bedeutung. Die Determinante sagt uns, wie stark eine Matrix Flächen vergrößert oder verkleinert und ob sie die Ebene umklappt. Die Eigenvektoren zeigen uns die Richtungen, die eine Matrix unverändert lässt, und an ihnen erkennen wir, was die Symmetrie einer Matrix bedeutet.</p>
-<p>Am Ende des Kapitels stoßen wir auf eine Matrix, deren Quadrat <span class="math notranslate nohighlight">\(-1\)</span> ist. Sie beschreibt eine Drehung um einen Viertelkreis. Damit haben wir eine anschauliche Antwort auf eine Frage, die zunächst unlösbar scheint: Welche Zahl ergibt mit sich selbst multipliziert <span class="math notranslate nohighlight">\(-1\)</span>? Diese Antwort führt uns direkt zur imaginären Einheit und zur Gaußschen Zahlenebene.</p>
-<p>Wir beschränken uns in diesem Kapitel auf <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrizen, also auf Abbildungen der Ebene. Hier lässt sich alles zeichnen. Die Gedanken lassen sich aber ohne Weiteres auf den Raum und auf <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrizen übertragen.</p>
-<div class="toctree-wrapper compound">
-</div>
+  <section class="tex2jax_ignore mathjax_ignore" id="drehen-durch-multiplizieren">
+<h1>3. Drehen durch Multiplizieren<a class="headerlink" href="#drehen-durch-multiplizieren" title="Link to this heading">#</a></h1>
+<p>Einen Vektor der Ebene drehen wir um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>, indem wir ihn mit der Drehmatrix</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec00-drehmatrix">
+<span class="eqno">(3.1)<a class="headerlink" href="#equation-chap03sec00-drehmatrix" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{D}(\varphi)=\begin{pmatrix} \cos\varphi &amp; -\sin\varphi \\ \sin\varphi &amp; \cos\varphi \end{pmatrix}\end{split}\]</div>
+<p>multiplizieren. Ihre Spalten können wir am Einheitskreis ablesen: Der Einheitsvektor in Richtung der <span class="math notranslate nohighlight">\(1\)</span>-Achse landet nach der Drehung auf dem Punkt <span class="math notranslate nohighlight">\((\cos\varphi\,|\,\sin\varphi)\)</span> des Einheitskreises, und der Einheitsvektor in Richtung der <span class="math notranslate nohighlight">\(2\)</span>-Achse landet auf dem Punkt <span class="math notranslate nohighlight">\((-\sin\varphi\,|\,\cos\varphi)\)</span>.</p>
+<p>Für <span class="math notranslate nohighlight">\(\varphi=\tfrac{\pi}{2}\)</span> erhalten wir die Vierteldrehung <span class="math notranslate nohighlight">\(\mathbf{R}=\mathbf{D}\!\left(\tfrac{\pi}{2}\right)\)</span>. Zweimal hintereinander angewendet dreht sie jeden Vektor um <span class="math notranslate nohighlight">\(180^\circ\)</span> (<a class="reference internal" href="#vierteldrehung"><span class="std std-numref">Abb. 3.1</span></a>):</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec00-r-quadrat">
+<span class="eqno">(3.2)<a class="headerlink" href="#equation-chap03sec00-r-quadrat" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}^2=\begin{pmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{pmatrix}\begin{pmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{pmatrix}=\begin{pmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}.\end{split}\]</div>
+<figure class="align-default" id="vierteldrehung">
+<a class="reference internal image-reference" href="../_images/vierteldrehung.svg"><img alt="../_images/vierteldrehung.svg" src="../_images/vierteldrehung.svg" style="width: 420px;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Abb. 3.1: </span><span class="caption-text">Die Vierteldrehung <span class="math notranslate nohighlight">\(\mathbf{R}\)</span> dreht jeden Vektor um einen rechten Winkel. Zweimal angewendet, zeigt der Vektor in die entgegengesetzte Richtung: <span class="math notranslate nohighlight">\(\mathbf{R}^2\vec{v}=-\vec{v}\)</span>
+<span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#vierteldrehung" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Die Drehung um <span class="math notranslate nohighlight">\(180^\circ\)</span> macht aus jedem Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> den Vektor <span class="math notranslate nohighlight">\(-\vec{v}\)</span>. Dasselbe erhalten wir aber auch ohne Matrix, nämlich durch die Skalarmultiplikation des Vektors mit der Zahl <span class="math notranslate nohighlight">\(-1\)</span>:</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec00-3">
+<span class="eqno">(3.3)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec00-3" title="Link to this equation">#</a></span>\[(-1)\cdot\vec{v}=-\vec{v}.\]</div>
+<p>Für die Drehung um <span class="math notranslate nohighlight">\(180^\circ\)</span> gibt es also eine Zahl, deren Multiplikation die Drehung bedeutet.</p>
+<p>Wir fragen uns nun, ob wir auch für andere Drehwinkel Zahlen finden können, deren Multiplikation die Drehung um diesen Winkel bedeutet.</p>
 </section>
 
     <script type="text/x-thebe-config">
@@ -482,15 +488,6 @@
         <p class="prev-next-subtitle">zurück</p>
         <p class="prev-next-title">2.4 Bestimmte Werte von Sinus und Cosinus</p>
       </div>
-    </a>
-    <a class="right-next"
-       href="chapter03_sec01.html"
-       title="Nächste Seite">
-      <div class="prev-next-info">
-        <p class="prev-next-subtitle">weiter</p>
-        <p class="prev-next-title">3.1 Die Spalten einer Matrix</p>
-      </div>
-      <i class="fa-solid fa-angle-right"></i>
     </a>
 </div>
                 </footer>
