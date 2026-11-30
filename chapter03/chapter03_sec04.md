@@ -48,7 +48,7 @@ Was passiert, wenn wir die Vierteldrehung zweimal hintereinander ausführen? Zwe
 
 ```{math}
 :label: chap03sec04_r_quadrat
-\mathbf{R}^2=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=-\mathbf{E}.
+\mathbf{R}^2=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=-\mathbf{E}_{2}.
 ```
 
 ```{figure} pics/vierteldrehung.svg
@@ -60,16 +60,16 @@ Die Vierteldrehung $\mathbf{R}$ dreht jeden Vektor um einen rechten Winkel. Zwei
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
-Die Matrix $-\mathbf{E}$ macht aus jedem Vektor $\vec{v}$ den Vektor $-\vec{v}$. Sie tut also mit der Ebene genau das, was die Multiplikation mit der Zahl $-1$ mit einem Vektor tut.
+Die Matrix $-\mathbf{E}_{2}$ macht aus jedem Vektor $\vec{v}$ den Vektor $-\vec{v}$. Sie tut also mit der Ebene genau das, was die Multiplikation mit der Zahl $-1$ mit einem Vektor tut.
 
 ## Zahlen als Abbildungen
 
-Diesen Gedanken wollen wir ernst nehmen. Eine reelle Zahl $r$ können wir als die Matrix $r\cdot\mathbf{E}$ auffassen. Diese Matrix streckt jeden Vektor um den Faktor $r$, in alle Richtungen gleich. Die Multiplikation zweier Zahlen entspricht dann dem Hintereinanderausführen zweier solcher Streckungen. Die Zahl $-1$ gehört zur Matrix $-\mathbf{E}$, und die ist, wie wir gesehen haben, eine halbe Drehung.
+Diesen Gedanken wollen wir ernst nehmen. Eine reelle Zahl $r$ können wir als die Matrix $r\cdot\mathbf{E}_{2}$ auffassen. Diese Matrix streckt jeden Vektor um den Faktor $r$, in alle Richtungen gleich. Die Multiplikation zweier Zahlen entspricht dann dem Hintereinanderausführen zweier solcher Streckungen. Die Zahl $-1$ gehört zur Matrix $-\mathbf{E}_{2}$, und die ist, wie wir gesehen haben, eine halbe Drehung.
 
-Nun fragen wir: Gibt es eine Zahl, die mit sich selbst multipliziert $-1$ ergibt? Unter den reellen Zahlen gibt es keine, denn das Quadrat einer reellen Zahl ist nie negativ. Aber als Abbildung gibt es eine Antwort: Wir suchen etwas, das zweimal hintereinander ausgeführt eine halbe Drehung ergibt. Das ist die Vierteldrehung $\mathbf{R}$, denn nach Gleichung {eq}`chap03sec04_r_quadrat` ist $\mathbf{R}^2=-\mathbf{E}$.
+Nun fragen wir: Gibt es eine Zahl, die mit sich selbst multipliziert $-1$ ergibt? Unter den reellen Zahlen gibt es keine, denn das Quadrat einer reellen Zahl ist nie negativ. Aber als Abbildung gibt es eine Antwort: Wir suchen etwas, das zweimal hintereinander ausgeführt eine halbe Drehung ergibt. Das ist die Vierteldrehung $\mathbf{R}$, denn nach Gleichung {eq}`chap03sec04_r_quadrat` ist $\mathbf{R}^2=-\mathbf{E}_{2}$.
 
 ```{admonition} Merke: Die Vierteldrehung ist eine „Wurzel aus −1“
 Die Multiplikation mit $-1$ ist eine halbe Drehung der Ebene. Die Vierteldrehung $\mathbf{R}$ ergibt zweimal angewendet eine halbe Drehung. In diesem Sinn ist $\mathbf{R}$ eine Wurzel aus $-1$.
 ```
 
-(Auch die Vierteldrehung in die andere Richtung, also im Uhrzeigersinn, ergibt zweimal angewendet eine halbe Drehung. Ihre Matrix ist $-\mathbf{R}$, und auch für sie gilt $(-\mathbf{R})^2=-\mathbf{E}$. Es gibt also zwei solche Wurzeln, so wie $2$ und $-2$ beide Wurzeln aus $4$ sind.)
+(Auch die Vierteldrehung in die andere Richtung, also im Uhrzeigersinn, ergibt zweimal angewendet eine halbe Drehung. Ihre Matrix ist $-\mathbf{R}$, und auch für sie gilt $(-\mathbf{R})^2=-\mathbf{E}_{2}$. Es gibt also zwei solche Wurzeln, so wie $2$ und $-2$ beide Wurzeln aus $4$ sind.)

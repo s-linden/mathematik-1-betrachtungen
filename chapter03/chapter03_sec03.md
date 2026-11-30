@@ -39,11 +39,11 @@ Die symmetrische Matrix $\mathbf{S}$ bildet den Einheitskreis (gestrichelt) auf 
 
 ## Wie findet man Eigenvektoren?
 
-Formel {eq}`chap03sec03_eigenwertgleichung` können wir umschreiben zu $(\mathbf{A}-\lambda\,\mathbf{E})\,\vec{v}=\vec{0}$, wobei $\mathbf{E}$ die Einheitsmatrix ist. Die Matrix $\mathbf{A}-\lambda\,\mathbf{E}$ bildet also einen Vektor $\vec{v}\neq\vec{0}$ auf den Nullvektor ab. Das kann nur passieren, wenn sie die Ebene zusammendrückt, und das heißt nach Abschnitt 3.2: Ihre Determinante ist null. Die Eigenwerte sind also die Lösungen der Gleichung
+Formel {eq}`chap03sec03_eigenwertgleichung` können wir umschreiben zu $(\mathbf{A}-\lambda\,\mathbf{E}_{2})\,\vec{v}=\vec{0}$, wobei $\mathbf{E}_{2}$ die Einheitsmatrix ist. Die Matrix $\mathbf{A}-\lambda\,\mathbf{E}_{2}$ bildet also einen Vektor $\vec{v}\neq\vec{0}$ auf den Nullvektor ab. Das kann nur passieren, wenn sie die Ebene zusammendrückt, und das heißt nach Abschnitt 3.2: Ihre Determinante ist null. Die Eigenwerte sind also die Lösungen der Gleichung
 
 ```{math}
 :label: chap03sec03_charakteristische_gleichung
-\det(\mathbf{A}-\lambda\,\mathbf{E})=0.
+\det(\mathbf{A}-\lambda\,\mathbf{E}_{2})=0.
 ```
 
 Für die Matrix $\mathbf{S}$ lautet sie $(2-\lambda)^2-1=0$, mit den Lösungen $\lambda_1=3$ und $\lambda_2=1$. Das sind genau die Eigenwerte, die wir oben durch Ausprobieren gefunden haben.
