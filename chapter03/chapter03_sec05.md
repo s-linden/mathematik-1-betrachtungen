@@ -1,6 +1,6 @@
 # 3.5 Die imaginäre Einheit als Drehung
 
-Im vorherigen Abschnitt haben wir eine Abbildung gefunden, die zweimal ausgeführt dasselbe bewirkt wie die Multiplikation mit $-1$. Jetzt führen wir eine neue Zahl ein, deren Multiplikation genau diese Abbildung ist.
+Im vorherigen Abschnitt haben wir gesehen, dass keine reelle Zahl die Vierteldrehung beschreibt. Jetzt führen wir eine neue Zahl ein, die genau das leistet.
 
 ## Die Gaußsche Zahlenebene
 
