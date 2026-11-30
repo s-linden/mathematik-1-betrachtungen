@@ -1,0 +1,630 @@
+
+<!DOCTYPE html>
+
+
+<html lang="de" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>3.2 Die Determinante &#8212; Mathematik: Betrachtungen</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/vernetzend.css?v=292d26f2" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=91fba89f"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = '';</script>
+    <script>let toggleHintHide = '';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script src="../_static/translations.js?v=79cc9f76"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'chapter03/chapter03_sec02';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Stichwortverzeichnis" href="../genindex.html" />
+    <link rel="search" title="Suche" href="../search.html" />
+    <link rel="next" title="3.3 Eigenvektoren und Symmetrie" href="chapter03_sec03.html" />
+    <link rel="prev" title="3.1 Die Spalten einer Matrix" href="chapter03_sec01.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="de"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Zum Hauptinhalt springen</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Zurück zum Anfang</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Versionswarnung"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Website-Navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Auf dieser Seite">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../_static/logo-sl.png" class="logo__image only-light" alt="Mathematik: Betrachtungen - Home"/>
+    <img src="../_static/logo-sl.png" class="logo__image only-dark pst-js-only" alt="Mathematik: Betrachtungen - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../intro.html">
+                    Mathematik: Betrachtungen
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../chapter01/chapter01_sec00.html">1. Aussagenlogik</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../chapter01/chapter01_sec01.html">1.1 Grundbegriffe der Aussagenlogik</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../chapter01/chapter01_sec02.html">1.2 Schlussrichtung, hinreichende und notwendige Bedingung</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../chapter02/chapter02_sec00.html">2. Sinus und Cosinus am Einheitskreis</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../chapter02/chapter02_sec01.html">2.1 Der Einheitskreis</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../chapter02/chapter02_sec02.html">2.2 Sinus und Cosinus im Dreieck</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../chapter02/chapter02_sec03.html">2.3 Zwei Blickwinkel auf den Einheitskreis</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../chapter02/chapter02_sec04.html">2.4 Bestimmte Werte von Sinus und Cosinus</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="chapter03_sec00.html">3. Matrizen als Abbildungen</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="chapter03_sec01.html">3.1 Die Spalten einer Matrix</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">3.2 Die Determinante</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter03_sec03.html">3.3 Eigenvektoren und Symmetrie</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter03_sec04.html">3.4 Die Vierteldrehung</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter03_sec05.html">3.5 Die imaginäre Einheit als Drehung</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/s-linden/mathematik-betrachtungen" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Quell-Repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/s-linden/mathematik-betrachtungen/issues/new?title=Issue%20on%20page%20%2Fchapter03/chapter03_sec02.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Öffnen Sie ein Problem"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Laden Sie diese Seite herunter">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/chapter03/chapter03_sec02.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Quelldatei herunterladen"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="In PDF drucken"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Vollbildmodus"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Farbmodus" data-bs-title="Farbmodus"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Hell"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dunkel"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Systemeinstellungen"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>3.2 Die Determinante</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Inhalt </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#der-flachenfaktor">Der Flächenfaktor</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#das-vorzeichen-die-orientierung">Das Vorzeichen: Die Orientierung</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-null">Determinante null</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="die-determinante">
+<h1>3.2 Die Determinante<a class="headerlink" href="#die-determinante" title="Link to this heading">#</a></h1>
+<p>Wir haben gesehen, dass eine Matrix das Einheitsquadrat auf das Parallelogramm abbildet, das von ihren beiden Spalten aufgespannt wird. Das Einheitsquadrat hat den Flächeninhalt <span class="math notranslate nohighlight">\(1\)</span>. Welchen Flächeninhalt hat sein Bild?</p>
+<p>Für eine <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrix mit den Spalten <span class="math notranslate nohighlight">\((a|c)\)</span> und <span class="math notranslate nohighlight">\((b|d)\)</span> ist der Flächeninhalt dieses Parallelogramms gleich dem Betrag der Zahl</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec02-determinante">
+<span class="eqno">(3.9)<a class="headerlink" href="#equation-chap03sec02-determinante" title="Link to this equation">#</a></span>\[\begin{split}\det\mathbf{A}=\det\begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}=a\cdot d-b\cdot c.\end{split}\]</div>
+<p>Diese Zahl heißt die <strong>Determinante</strong> von <span class="math notranslate nohighlight">\(\mathbf{A}\)</span>. Für die Matrix <span class="math notranslate nohighlight">\(\mathbf{A}\)</span> aus <a class="reference internal" href="chapter03_sec01.html#einheitsquadrat-bild"><span class="std std-numref">Abb. 3.1</span></a> ist <span class="math notranslate nohighlight">\(\det\mathbf{A}=2\cdot 1-(-1)\cdot 1=3\)</span>. Das Parallelogramm in der Abbildung ist also dreimal so groß wie das Einheitsquadrat.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Zusatz: Warum ist der Flächeninhalt gleich <span class="math notranslate nohighlight">\(a\cdot d-b\cdot c\)</span>?</p>
+<p>Wir nehmen an, dass alle vier Zahlen <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(b\)</span>, <span class="math notranslate nohighlight">\(c\)</span>, <span class="math notranslate nohighlight">\(d\)</span> positiv sind und die zweite Spalte links oberhalb der ersten liegt. Das Parallelogramm passt dann in ein Rechteck mit der Breite <span class="math notranslate nohighlight">\(a+b\)</span> und der Höhe <span class="math notranslate nohighlight">\(c+d\)</span>. Vom Rechteck bleiben, wenn wir das Parallelogramm herausnehmen, zwei rechtwinklige Dreiecke mit den Katheten <span class="math notranslate nohighlight">\(a\)</span> und <span class="math notranslate nohighlight">\(c\)</span>, zwei rechtwinklige Dreiecke mit den Katheten <span class="math notranslate nohighlight">\(b\)</span> und <span class="math notranslate nohighlight">\(d\)</span> und zwei kleine Rechtecke mit den Seiten <span class="math notranslate nohighlight">\(b\)</span> und <span class="math notranslate nohighlight">\(c\)</span> übrig. Der Flächeninhalt des Parallelogramms ist daher</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec02-2">
+<span class="eqno">(3.10)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec02-2" title="Link to this equation">#</a></span>\[(a+b)(c+d)-2\cdot\tfrac{1}{2}a\cdot c-2\cdot\tfrac{1}{2}b\cdot d-2\cdot b\cdot c=a\cdot d-b\cdot c.\]</div>
+<p>Zeichnen Sie sich die Situation am besten einmal auf. Für andere Lagen der Spalten geht die Rechnung ähnlich.</p>
+</div>
+<section id="der-flachenfaktor">
+<h2>Der Flächenfaktor<a class="headerlink" href="#der-flachenfaktor" title="Link to this heading">#</a></h2>
+<p>Die Determinante sagt aber noch mehr. Wir haben in Abschnitt 3.1 gesehen, dass die Matrix das ganze Koordinatengitter mitnimmt und jedes Kästchen des Gitters auf ein gleich großes Parallelogramm abbildet. Jedes Kästchen wird dabei um denselben Faktor <span class="math notranslate nohighlight">\(|\det\mathbf{A}|\)</span> größer oder kleiner. Und weil wir jede Fläche, etwa einen Kreis oder die Fläche eines Bauteils, beliebig genau mit kleinen Kästchen auslegen können, gilt:</p>
+<div class="admonition-merke-die-determinante-ist-ein-flachenfaktor admonition">
+<p class="admonition-title">Merke: Die Determinante ist ein Flächenfaktor</p>
+<p>Bildet eine Matrix <span class="math notranslate nohighlight">\(\mathbf{A}\)</span> eine Fläche mit dem Inhalt <span class="math notranslate nohighlight">\(F\)</span> ab, dann hat die Bildfläche den Inhalt <span class="math notranslate nohighlight">\(|\det\mathbf{A}|\cdot F\)</span>.</p>
+</div>
+<p>Daraus folgt auch eine Rechenregel, die sonst eher unanschaulich wirkt. Führen wir zwei Abbildungen nacheinander aus, erst <span class="math notranslate nohighlight">\(\mathbf{B}\)</span> und dann <span class="math notranslate nohighlight">\(\mathbf{A}\)</span>, dann wird jede Fläche erst um den Faktor <span class="math notranslate nohighlight">\(|\det\mathbf{B}|\)</span> und dann um den Faktor <span class="math notranslate nohighlight">\(|\det\mathbf{A}|\)</span> verändert. Die Hintereinanderausführung ist das Matrixprodukt <span class="math notranslate nohighlight">\(\mathbf{A}\,\mathbf{B}\)</span>, und es gilt <span class="math notranslate nohighlight">\(\det(\mathbf{A}\,\mathbf{B})=\det\mathbf{A}\cdot\det\mathbf{B}\)</span>.</p>
+<p>Im Raum, für <span class="math notranslate nohighlight">\((3\times 3)\)</span>-Matrizen, ist es genauso. Dort wird der Einheitswürfel auf den Spat abgebildet, der von den drei Spalten aufgespannt wird. Die Determinante ist das Volumen dieses Spats und damit ein Volumenfaktor.</p>
+</section>
+<section id="das-vorzeichen-die-orientierung">
+<h2>Das Vorzeichen: Die Orientierung<a class="headerlink" href="#das-vorzeichen-die-orientierung" title="Link to this heading">#</a></h2>
+<p>Die Determinante kann auch negativ sein. Was bedeutet das? Dazu schauen wir auf die Reihenfolge der beiden Spalten. Beim Einheitsquadrat liegt <span class="math notranslate nohighlight">\(\vec{e}_2\)</span> vom Vektor <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> aus gesehen im mathematisch positiven Drehsinn, also entgegen dem Uhrzeigersinn. Ist <span class="math notranslate nohighlight">\(\det\mathbf{A}&gt;0\)</span>, dann bleibt das so: Das Bild von <span class="math notranslate nohighlight">\(\vec{e}_2\)</span> liegt vom Bild von <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> aus gesehen wieder entgegen dem Uhrzeigersinn. Ist dagegen <span class="math notranslate nohighlight">\(\det\mathbf{A}&lt;0\)</span>, dann hat sich der Drehsinn umgekehrt. Die Ebene ist dann umgeklappt worden, so wie ein Blatt Papier, das wir umdrehen und von der Rückseite betrachten.</p>
+<figure class="align-default" id="determinante-vorzeichen">
+<img alt="../_images/determinante_vorzeichen.svg" src="../_images/determinante_vorzeichen.svg" />
+<figcaption>
+<p><span class="caption-number">Abb. 3.3: </span><span class="caption-text">Positive Determinante: Der Drehsinn von Blau nach Rot bleibt erhalten. Negative Determinante: Der Drehsinn kehrt sich um. Determinante null: Die Ebene wird auf eine Gerade zusammengedrückt
+<span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#determinante-vorzeichen" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p><a class="reference internal" href="#determinante-vorzeichen"><span class="std std-numref">Abb. 3.3</span></a> zeigt das für die drei Matrizen</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec02-3">
+<span class="eqno">(3.11)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec02-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A}=\begin{pmatrix} 2 &amp; -1 \\ 1 &amp; 1 \end{pmatrix},\qquad\mathbf{B}=\begin{pmatrix} 1 &amp; 1{,}5 \\ 1 &amp; 0 \end{pmatrix}\qquad\text{und}\qquad\mathbf{C}=\begin{pmatrix} 2 &amp; 1 \\ 1 &amp; 0{,}5 \end{pmatrix}.\end{split}\]</div>
+<p>Für die Spiegelung aus <a class="reference internal" href="chapter03_sec01.html#vier-abbildungen"><span class="std std-numref">Abb. 3.2</span></a> erhalten wir <span class="math notranslate nohighlight">\(\det=1\cdot(-1)-0\cdot 0=-1\)</span>. Sie ändert keine Flächeninhalte, klappt die Ebene aber um. Für die Drehung erhalten wir</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec02-4">
+<span class="eqno">(3.12)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec02-4" title="Link to this equation">#</a></span>\[\begin{split}\det\begin{pmatrix} \cos\varphi &amp; -\sin\varphi \\ \sin\varphi &amp; \cos\varphi \end{pmatrix}=\cos^2\varphi+\sin^2\varphi=1.\end{split}\]</div>
+<p>Das ist nichts anderes als der Satz des Pythagoras im Einheitskreis. Eine Drehung ändert weder Flächeninhalte noch den Drehsinn, so wie wir es erwarten.</p>
+</section>
+<section id="determinante-null">
+<h2>Determinante null<a class="headerlink" href="#determinante-null" title="Link to this heading">#</a></h2>
+<p>Besonders wichtig ist der Fall <span class="math notranslate nohighlight">\(\det\mathbf{A}=0\)</span>. Dann hat das Bild des Einheitsquadrats den Flächeninhalt null. Die beiden Spalten zeigen in dieselbe Richtung (oder in genau entgegengesetzte Richtungen), und die ganze Ebene wird auf eine Gerade durch den Ursprung zusammengedrückt (rechtes Bild in <a class="reference internal" href="#determinante-vorzeichen"><span class="std std-numref">Abb. 3.3</span></a>). Bei der Matrix <span class="math notranslate nohighlight">\(\mathbf{C}\)</span> ist die zweite Spalte genau die Hälfte der ersten, und tatsächlich ist <span class="math notranslate nohighlight">\(\det\mathbf{C}=2\cdot 0{,}5-1\cdot 1=0\)</span>.</p>
+<p>Dabei geht Information verloren: Viele verschiedene Punkte landen auf demselben Bildpunkt, und wir können aus dem Bildpunkt nicht mehr ablesen, woher er kam. Eine solche Abbildung lässt sich deshalb nicht umkehren. Das ist der anschauliche Grund dafür, dass eine Matrix mit Determinante null keine Inverse hat und dass ein lineares Gleichungssystem <span class="math notranslate nohighlight">\(\mathbf{A}\,\vec{x}=\vec{b}\)</span> mit <span class="math notranslate nohighlight">\(\det\mathbf{A}=0\)</span> keine eindeutige Lösung hat.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./chapter03"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="chapter03_sec01.html"
+       title="Vorherige Seite">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">zurück</p>
+        <p class="prev-next-title">3.1 Die Spalten einer Matrix</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="chapter03_sec03.html"
+       title="Nächste Seite">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">weiter</p>
+        <p class="prev-next-title">3.3 Eigenvektoren und Symmetrie</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Inhalt
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#der-flachenfaktor">Der Flächenfaktor</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#das-vorzeichen-die-orientierung">Das Vorzeichen: Die Orientierung</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#determinante-null">Determinante null</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Durch Sebastian Linden
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026. Dieses Skript steht unter der CC BY-NC-SA 4.0-Lizenz
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+<div class="extra_footer">
+  <script data-goatcounter="https://s-linden.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+</div>
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
