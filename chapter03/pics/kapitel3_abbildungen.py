@@ -138,7 +138,7 @@ for k, (name, ha, va, dx, dy) in enumerate([(r"$\vec{v}$", "left", "bottom", 0.0
         ax.text(0.68 * np.cos(m), 0.68 * np.sin(m), r"$\pi/2$", color=GRAU, ha="center", va="center", fontsize=13)
 fig.savefig(os.path.join(ORDNER, "zweimal_viertel.svg"), transparent=True)
 
-# Abb. 3.4: Gaußsche Zahlenebene mit Einheitskreis: 1, i, -1, -i und cos(phi) + i sin(phi)
+# Abb. 3.4: Gaußsche Zahlenebene mit Einheitskreis: 1, i, -1, -i und a + b i
 ROT2, BLAU2 = "#C62828", "#1565C0"
 phi = np.radians(30)
 fig = plt.figure(figsize=(6.6, 5.4))
@@ -158,8 +158,8 @@ ax.plot([C, C], [0, S], color=BLAU2, lw=2.2, zorder=5)
 ax.add_patch(Arc((0, 0), 0.5, 0.5, theta1=0, theta2=np.degrees(phi), color=GRAU, lw=0.8))
 ax.text(0.36 * np.cos(phi / 2), 0.36 * np.sin(phi / 2), r"$\varphi$", color=GRAU, ha="center", va="center")
 ax.plot(C, S, "o", ms=5, mfc="white", mec="k", zorder=6)
-ax.text(C + 0.06, S + 0.04, r"$\cos\varphi+\mathrm{i}\,\sin\varphi$", ha="left", va="bottom", fontsize=14)
-ax.text(C / 2, -0.06, r"$\cos\varphi$", ha="center", va="top", color=ROT2, fontsize=13)
-ax.text(C + 0.05, S / 2, r"$\sin\varphi$", ha="left", va="center", color=BLAU2, fontsize=13)
+ax.text(C + 0.06, S + 0.04, r"$a+b\,\mathrm{i}$", ha="left", va="bottom", fontsize=14)
+ax.text(C / 2, -0.06, r"$a$", ha="center", va="top", color=ROT2, fontsize=13)
+ax.text(C + 0.05, S / 2, r"$b$", ha="left", va="center", color=BLAU2, fontsize=13)
 fig.savefig(os.path.join(ORDNER, "zahlenebene_einheitskreis.svg"), transparent=True)
 print("ok")

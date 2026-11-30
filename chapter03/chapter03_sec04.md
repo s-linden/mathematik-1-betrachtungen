@@ -39,6 +39,6 @@ Jeder Vektor der Ebene ist also ein Vielfaches des einen Einheitsvektors $\vec{e
 width: 460px
 name: zahlenebene_einheitskreis
 ---
-Der Einheitskreis in der Gaußschen Zahlenebene. Die Multiplikation mit der Zahl $\cos\varphi+\mathrm{i}\,\sin\varphi$ dreht um den Winkel $\varphi$
+Die komplexe Zahl $a+b\,\mathrm{i}$ als Punkt $(a|b)$ in der Gaußschen Zahlenebene, mit dem Einheitskreis
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
