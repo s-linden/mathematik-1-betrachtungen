@@ -29,10 +29,10 @@ Die Bilder sind also die Punkte $(a|b)$ und $(-b|a)$. Das sind die Spalten der M
 
 ```{math}
 :label: chap03sec05_matrix_von_z
-\mathbf{Z}=\begin{pmatrix} {\color{#1565C0}a} & {\color{#C62828}-b} \\ {\color{#1565C0}b} & {\color{#C62828}a} \end{pmatrix}=a\cdot\mathbf{E}+b\cdot\mathbf{R}.
+\mathbf{Z}=\begin{pmatrix} {\color{#1565C0}a} & {\color{#C62828}-b} \\ {\color{#1565C0}b} & {\color{#C62828}a} \end{pmatrix}=a\cdot\mathbf{E}_{2}+b\cdot\mathbf{R}.
 ```
 
-Die Multiplikation mit $z$ ist also eine Abbildung der Ebene, und ihre Matrix ist $a\cdot\mathbf{E}+b\cdot\mathbf{R}$: Die reelle Zahl $1$ wird zur Einheitsmatrix $\mathbf{E}$, und die imaginäre Einheit $\mathrm{i}$ wird zur Vierteldrehung $\mathbf{R}$.
+Die Multiplikation mit $z$ ist also eine Abbildung der Ebene, und ihre Matrix ist $a\cdot\mathbf{E}_{2}+b\cdot\mathbf{R}$: Die reelle Zahl $1$ wird zur Einheitsmatrix $\mathbf{E}_{2}$, und die imaginäre Einheit $\mathrm{i}$ wird zur Vierteldrehung $\mathbf{R}$.
 
 ```{figure} pics/multiplikation_mit_z.svg
 ---
@@ -62,7 +62,7 @@ $$\det\mathbf{Z}=a\cdot a-(-b)\cdot b=a^2+b^2=|z|^2.$$
 
 Das passt zur Abbildung: Das Einheitsquadrat wird auf ein Quadrat mit der Seitenlänge $|z|$ abgebildet, und dessen Flächeninhalt ist $|z|^2$. Die Determinante ist außerdem positiv, denn eine Drehstreckung klappt die Ebene nicht um.
 
-Die Eigenwerte von $\mathbf{Z}$ sind die Lösungen von $\det(\mathbf{Z}-\lambda\,\mathbf{E})=(a-\lambda)^2+b^2=0$. Für $b\neq 0$ gibt es keine reellen Lösungen, denn eine echte Drehung lässt keine Richtung unverändert. Mit der imaginären Einheit können wir die Gleichung aber lösen: Aus $(a-\lambda)^2=-b^2$ folgt $a-\lambda=\pm b\,\mathrm{i}$ und damit
+Die Eigenwerte von $\mathbf{Z}$ sind die Lösungen von $\det(\mathbf{Z}-\lambda\,\mathbf{E}_{2})=(a-\lambda)^2+b^2=0$. Für $b\neq 0$ gibt es keine reellen Lösungen, denn eine echte Drehung lässt keine Richtung unverändert. Mit der imaginären Einheit können wir die Gleichung aber lösen: Aus $(a-\lambda)^2=-b^2$ folgt $a-\lambda=\pm b\,\mathrm{i}$ und damit
 
 $$\lambda_{1,2}=a\pm b\,\mathrm{i}.$$
 
