@@ -31,18 +31,12 @@ $$\mathbf{A}=\begin{pmatrix} {\color{#1565C0}a} & {\color{#C62828}b} \\ {\color{
 In der ersten Spalte einer Matrix steht, wohin die Matrix den Einheitsvektor $\vec{e}_1$ abbildet. In der zweiten Spalte steht, wohin sie den Einheitsvektor $\vec{e}_2$ abbildet.
 ```
 
-Warum reichen diese zwei Spalten aus, um die ganze Abbildung zu kennen? Jeder Vektor $\vec{x}$ setzt sich aus den beiden Einheitsvektoren zusammen: Wir gehen $x$ Stücke nach rechts und $y$ Stücke nach oben, also $\vec{x}=x\cdot\vec{e}_1+y\cdot\vec{e}_2$. Ein Blick auf Formel {eq}`chap03sec01_matrix_mal_vektor` zeigt, dass die Matrix diese Zusammensetzung erhält:
-
-$$\mathbf{A}\,\vec{x}=x\cdot\mathbf{A}\,\vec{e}_1+y\cdot\mathbf{A}\,\vec{e}_2.$$
-
-Der Bildpunkt entsteht also, indem wir $x$ Stücke in Richtung der ersten Spalte gehen und $y$ Stücke in Richtung der zweiten Spalte. Die Spalten übernehmen die Rolle der Einheitsvektoren. Man nennt eine Abbildung mit dieser Eigenschaft *linear*.
-
 ```{figure} pics/einheitsquadrat_bild.svg
 ---
 width: 460px
 name: einheitsquadrat_bild
 ---
-Die Matrix $\mathbf{A}$ aus Formel {eq}`chap03sec01_beispielmatrix` bildet das Einheitsquadrat (gestrichelt) auf ein Parallelogramm ab. Das Koordinatengitter wird mit abgebildet (hellgrau)
+Die Matrix $\mathbf{A}$ aus Formel {eq}`chap03sec01_beispielmatrix` bildet die Einheitsvektoren $\vec{e}_1$ und $\vec{e}_2$ auf ihre beiden Spalten ab
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
@@ -53,5 +47,5 @@ Ein Beispiel zeigt {numref}`Abb. %s <einheitsquadrat_bild>` mit der Matrix
 \mathbf{A}=\begin{pmatrix} {\color{#1565C0}2} & {\color{#C62828}-1} \\ {\color{#1565C0}1} & {\color{#C62828}1} \end{pmatrix}.
 ```
 
-Der Einheitsvektor $\vec{e}_1$ wird auf den blauen Pfeil $(2|1)$ abgebildet, der Einheitsvektor $\vec{e}_2$ auf den roten Pfeil $(-1|1)$. Das Einheitsquadrat, das von $\vec{e}_1$ und $\vec{e}_2$ aufgespannt wird, geht dabei in das Parallelogramm über, das von den beiden Spalten aufgespannt wird. Und weil jeder Punkt sich aus den Einheitsvektoren zusammensetzt, wird das ganze Koordinatengitter mitgenommen: Aus den Kästchen des Gitters werden lauter gleiche Parallelogramme. Geraden bleiben Geraden, parallele Geraden bleiben parallel, und der Ursprung bleibt, wo er ist.
+Der Einheitsvektor $\vec{e}_1$ wird auf den blauen Pfeil $(2|1)$ abgebildet, der Einheitsvektor $\vec{e}_2$ auf den roten Pfeil $(-1|1)$.
 

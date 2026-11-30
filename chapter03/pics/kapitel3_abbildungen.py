@@ -44,16 +44,13 @@ def quadrat_und_bild(ax, A, fuellung=True, quadrat=True):
     pfeil(ax, A[:, 1], ROT)
 
 
-# Abb. 3.1: Das Einheitsquadrat und sein Bild; das Gitter wird mit abgebildet
+# Abb. 3.1: Die Einheitsvektoren und ihre Bilder (die Spalten von A)
 A = np.array([[2.0, -1.0], [1.0, 1.0]])
-fig = plt.figure(figsize=(6.4, 5.2))
+fig = plt.figure(figsize=(6.4, 3.6))
 ax = fig.add_axes([0, 0, 1, 1])
-achsen(ax, (-1.9, 3.0), (-1.0, 3.0))
-for k in range(-3, 5):
-    for (p, q) in [((k, -3), (k, 5)), ((-3, k), (5, k))]:
-        P = A @ np.array(p); R = A @ np.array(q)
-        ax.plot([P[0], R[0]], [P[1], R[1]], color="#E6E6E6", lw=0.7, zorder=0)
-quadrat_und_bild(ax, A)
+achsen(ax, (-1.9, 3.0), (-0.6, 1.75))
+pfeil(ax, A[:, 0], BLAU)
+pfeil(ax, A[:, 1], ROT)
 pfeil(ax, (1, 0), BLAU, lw=1.0, ms=10)
 pfeil(ax, (0, 1), ROT, lw=1.0, ms=10)
 ax.text(0.5, -0.08, r"$\vec{e}_1$", color=BLAU, ha="center", va="top")
