@@ -22,13 +22,25 @@ from sphinx.util.docutils import SphinxDirective
 KAPITEL = re.compile(r"chapter(\d+)/")
 
 
+def ohne_nummer(node):
+    """True, wenn die Formel in einem Block mit Klasse "ohne-formelnummern" steht
+    (z. B. aufklappbare Zusätze), damit sich die übrigen Nummern nicht verschieben."""
+    eltern = node.parent
+    while eltern is not None:
+        klassen = eltern.get("classes", []) + eltern.get("container_classes", [])
+        if "ohne-formelnummern" in klassen:
+            return True
+        eltern = eltern.parent
+    return False
+
+
 def formeln_markieren(app, doctree):
     """Gibt jeder freigestellten Formel ohne Label ein Label, damit Sphinx sie nummeriert."""
     env = app.env
     domain = env.get_domain("math")
     docname = env.docname
     for i, node in enumerate(doctree.findall(nodes.math_block)):
-        if node.get("label") or node["ids"]:
+        if node.get("label") or node["ids"] or ohne_nummer(node):
             continue
         label = "auto-" + re.sub(r"[^a-z0-9]+", "-", docname.lower()) + f"-{i + 1}"
         domain.note_equation(docname, label, location=node)

@@ -57,7 +57,7 @@ Eine symmetrische Matrix hat stets reelle Eigenwerte und senkrecht aufeinander s
 ```
 
 ```{admonition} Zusatz: Warum ist das so?
-:class: dropdown
+:class: dropdown, ohne-formelnummern
 Für eine symmetrische Matrix $\begin{pmatrix} a & b \\ b & d \end{pmatrix}$ lautet Gleichung {eq}`chap03sec03_charakteristische_gleichung`
 
 $$\lambda^2-(a+d)\,\lambda+a\cdot d-b^2=0.$$
