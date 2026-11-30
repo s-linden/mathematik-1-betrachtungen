@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/vernetzend.css?v=292d26f2" />
@@ -457,11 +457,11 @@
 <div class="math notranslate nohighlight" id="equation-chap03sec02-determinante">
 <span class="eqno">(3.9)<a class="headerlink" href="#equation-chap03sec02-determinante" title="Link to this equation">#</a></span>\[\begin{split}\det\mathbf{A}=\det\begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}=a\cdot d-b\cdot c.\end{split}\]</div>
 <p>Diese Zahl heißt die <strong>Determinante</strong> von <span class="math notranslate nohighlight">\(\mathbf{A}\)</span>. Für die Matrix <span class="math notranslate nohighlight">\(\mathbf{A}\)</span> aus <a class="reference internal" href="chapter03_sec01.html#einheitsquadrat-bild"><span class="std std-numref">Abb. 3.1</span></a> ist <span class="math notranslate nohighlight">\(\det\mathbf{A}=2\cdot 1-(-1)\cdot 1=3\)</span>. Das Parallelogramm in der Abbildung ist also dreimal so groß wie das Einheitsquadrat.</p>
-<div class="dropdown admonition">
+<div class="dropdown ohne-formelnummern admonition">
 <p class="admonition-title">Zusatz: Warum ist der Flächeninhalt gleich <span class="math notranslate nohighlight">\(a\cdot d-b\cdot c\)</span>?</p>
 <p>Wir nehmen an, dass alle vier Zahlen <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(b\)</span>, <span class="math notranslate nohighlight">\(c\)</span>, <span class="math notranslate nohighlight">\(d\)</span> positiv sind und die zweite Spalte links oberhalb der ersten liegt. Das Parallelogramm passt dann in ein Rechteck mit der Breite <span class="math notranslate nohighlight">\(a+b\)</span> und der Höhe <span class="math notranslate nohighlight">\(c+d\)</span>. Vom Rechteck bleiben, wenn wir das Parallelogramm herausnehmen, zwei rechtwinklige Dreiecke mit den Katheten <span class="math notranslate nohighlight">\(a\)</span> und <span class="math notranslate nohighlight">\(c\)</span>, zwei rechtwinklige Dreiecke mit den Katheten <span class="math notranslate nohighlight">\(b\)</span> und <span class="math notranslate nohighlight">\(d\)</span> und zwei kleine Rechtecke mit den Seiten <span class="math notranslate nohighlight">\(b\)</span> und <span class="math notranslate nohighlight">\(c\)</span> übrig. Der Flächeninhalt des Parallelogramms ist daher</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec02-2">
-<span class="eqno">(3.10)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec02-2" title="Link to this equation">#</a></span>\[(a+b)(c+d)-2\cdot\tfrac{1}{2}a\cdot c-2\cdot\tfrac{1}{2}b\cdot d-2\cdot b\cdot c=a\cdot d-b\cdot c.\]</div>
+<div class="math notranslate nohighlight">
+\[(a+b)(c+d)-2\cdot\tfrac{1}{2}a\cdot c-2\cdot\tfrac{1}{2}b\cdot d-2\cdot b\cdot c=a\cdot d-b\cdot c.\]</div>
 <p>Zeichnen Sie sich die Situation am besten einmal auf. Für andere Lagen der Spalten geht die Rechnung ähnlich.</p>
 </div>
 <section id="der-flachenfaktor">
@@ -486,10 +486,10 @@
 </figure>
 <p><a class="reference internal" href="#determinante-vorzeichen"><span class="std std-numref">Abb. 3.3</span></a> zeigt das für die drei Matrizen</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec02-3">
-<span class="eqno">(3.11)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec02-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A}=\begin{pmatrix} 2 &amp; -1 \\ 1 &amp; 1 \end{pmatrix},\qquad\mathbf{B}=\begin{pmatrix} 1 &amp; 1{,}5 \\ 1 &amp; 0 \end{pmatrix}\qquad\text{und}\qquad\mathbf{C}=\begin{pmatrix} 2 &amp; 1 \\ 1 &amp; 0{,}5 \end{pmatrix}.\end{split}\]</div>
+<span class="eqno">(3.10)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec02-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A}=\begin{pmatrix} 2 &amp; -1 \\ 1 &amp; 1 \end{pmatrix},\qquad\mathbf{B}=\begin{pmatrix} 1 &amp; 1{,}5 \\ 1 &amp; 0 \end{pmatrix}\qquad\text{und}\qquad\mathbf{C}=\begin{pmatrix} 2 &amp; 1 \\ 1 &amp; 0{,}5 \end{pmatrix}.\end{split}\]</div>
 <p>Für die Spiegelung aus <a class="reference internal" href="chapter03_sec01.html#vier-abbildungen"><span class="std std-numref">Abb. 3.2</span></a> erhalten wir <span class="math notranslate nohighlight">\(\det=1\cdot(-1)-0\cdot 0=-1\)</span>. Sie ändert keine Flächeninhalte, klappt die Ebene aber um. Für die Drehung erhalten wir</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec02-4">
-<span class="eqno">(3.12)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec02-4" title="Link to this equation">#</a></span>\[\begin{split}\det\begin{pmatrix} \cos\varphi &amp; -\sin\varphi \\ \sin\varphi &amp; \cos\varphi \end{pmatrix}=\cos^2\varphi+\sin^2\varphi=1.\end{split}\]</div>
+<span class="eqno">(3.11)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec02-4" title="Link to this equation">#</a></span>\[\begin{split}\det\begin{pmatrix} \cos\varphi &amp; -\sin\varphi \\ \sin\varphi &amp; \cos\varphi \end{pmatrix}=\cos^2\varphi+\sin^2\varphi=1.\end{split}\]</div>
 <p>Das ist nichts anderes als der Satz des Pythagoras im Einheitskreis. Eine Drehung ändert weder Flächeninhalte noch den Drehsinn, so wie wir es erwarten.</p>
 </section>
 <section id="determinante-null">

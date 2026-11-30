@@ -20,6 +20,28 @@ Die Vierteldrehung dreht jeden Vektor um einen rechten Winkel. Kein Vektor behä
 
 Diese Gleichung hat keine reelle Lösung, denn $\lambda^2$ ist für jede reelle Zahl $\lambda$ größer oder gleich null, und $\lambda^2+1$ ist deshalb mindestens $1$. Rechnung und Anschauung passen zusammen.
 
+Die Vierteldrehung ist dabei kein Sonderfall. *Keine* Drehung der Ebene hat einen Eigenvektor, außer den beiden Drehungen, die eigentlich gar nicht drehen: Die Drehung um $\varphi=0$ lässt alles, wie es ist, und die Drehung um $\varphi=\pi$ dreht jeden Vektor in die entgegengesetzte Richtung. Für jeden anderen Winkel $\varphi$ wird jeder Vektor aus seiner Geraden durch den Ursprung herausgedreht. Auch das zeigt die Rechnung. Für die Drehmatrix um den Winkel $\varphi$ lautet die charakteristische Gleichung
+
+```{math}
+:label: chap03sec04_drehung_allgemein
+\det\begin{pmatrix} \cos\varphi-\lambda & -\sin\varphi \\ \sin\varphi & \cos\varphi-\lambda \end{pmatrix}=\lambda^2-2\cos\varphi\cdot\lambda+1=0.
+```
+
+Mit der $p$-$q$-Formel erhalten wir $\lambda_{1,2}=\cos\varphi\pm\sqrt{\cos^2\varphi-1}=\cos\varphi\pm\sqrt{-\sin^2\varphi}$. Unter der Wurzel steht eine negative Zahl, sobald $\sin\varphi\neq 0$ ist, also für jeden Winkel außer $0$ und $\pi$ (bis auf Vielfache von $2\pi$). Dann gibt es keine reellen Eigenwerte und damit auch keine Eigenvektoren.
+
+````{admonition} Zusatz: Und die Drehachse?
+:class: dropdown, ohne-formelnummern
+Aus der Mechanik kennen wir Drehungen als Drehungen um eine *Achse*. Die Drehachse ändert sich bei der Drehung nicht, sie müsste also eine Eigenrichtung sein. Das stimmt auch, aber nur im Raum. Eine Drehung der Ebene hat keine Drehachse in der Ebene, sondern nur einen Drehpunkt, den Ursprung $\mathcal{O}$. Die Drehachse steht senkrecht auf der Ebene und liegt deshalb nicht in ihr. Kein Vektor der Ebene liegt auf der Drehachse, und deshalb hat die Drehung in der Ebene keinen Eigenvektor.
+
+Nehmen wir den Raum mit der $3$-Achse dazu, dann wird die Vierteldrehung um die $3$-Achse durch die $(3\times 3)$-Matrix
+
+$$\begin{pmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix}$$
+
+beschrieben. Sie lässt den Einheitsvektor $\vec{e}_3$ in Richtung der Drehachse unverändert. Er ist also ein Eigenvektor zum Eigenwert $1$. Die charakteristische Gleichung lautet jetzt $(\lambda^2+1)(1-\lambda)=0$. Der Faktor $\lambda^2+1$ der ebenen Vierteldrehung ist geblieben, und dazu kommt die reelle Lösung $\lambda=1$ für die Drehachse.
+
+Das gilt für jede Drehung im Raum, um welchen Winkel auch immer: Die Drehachse ist ein Eigenvektor zum Eigenwert $1$. (Die charakteristische Gleichung einer $(3\times 3)$-Matrix ist eine Gleichung dritten Grades, und eine solche Gleichung hat immer mindestens eine reelle Lösung.)
+````
+
 ## Zweimal drehen
 
 Was passiert, wenn wir die Vierteldrehung zweimal hintereinander ausführen? Zwei Vierteldrehungen ergeben eine halbe Drehung. Jeder Vektor zeigt danach genau in die entgegengesetzte Richtung ({numref}`Abb. %s <vierteldrehung>`). Rechnen wir nach:

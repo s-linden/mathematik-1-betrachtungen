@@ -12,7 +12,7 @@ Für eine $(2\times 2)$-Matrix mit den Spalten $(a|c)$ und $(b|d)$ ist der Fläc
 Diese Zahl heißt die **Determinante** von $\mathbf{A}$. Für die Matrix $\mathbf{A}$ aus {numref}`Abb. %s <einheitsquadrat_bild>` ist $\det\mathbf{A}=2\cdot 1-(-1)\cdot 1=3$. Das Parallelogramm in der Abbildung ist also dreimal so groß wie das Einheitsquadrat.
 
 ```{admonition} Zusatz: Warum ist der Flächeninhalt gleich $a\cdot d-b\cdot c$?
-:class: dropdown
+:class: dropdown, ohne-formelnummern
 Wir nehmen an, dass alle vier Zahlen $a$, $b$, $c$, $d$ positiv sind und die zweite Spalte links oberhalb der ersten liegt. Das Parallelogramm passt dann in ein Rechteck mit der Breite $a+b$ und der Höhe $c+d$. Vom Rechteck bleiben, wenn wir das Parallelogramm herausnehmen, zwei rechtwinklige Dreiecke mit den Katheten $a$ und $c$, zwei rechtwinklige Dreiecke mit den Katheten $b$ und $d$ und zwei kleine Rechtecke mit den Seiten $b$ und $c$ übrig. Der Flächeninhalt des Parallelogramms ist daher
 
 $$(a+b)(c+d)-2\cdot\tfrac{1}{2}a\cdot c-2\cdot\tfrac{1}{2}b\cdot d-2\cdot b\cdot c=a\cdot d-b\cdot c.$$
