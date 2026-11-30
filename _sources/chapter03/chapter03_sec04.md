@@ -60,18 +60,17 @@ Die Vierteldrehung $\mathbf{R}$ dreht jeden Vektor um einen rechten Winkel. Zwei
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
-Die Matrix $(-1)\cdot\mathbf{E}_{2}$ macht aus jedem Vektor $\vec{v}$ den Vektor $-\vec{v}$. Sie spiegelt die Ebene am Ursprung $\mathcal{O}$.
+Die Matrix $(-1)\cdot\mathbf{E}_{2}$ macht aus jedem Vektor $\vec{v}$ den Vektor $-\vec{v}$. Das ist dasselbe wie die Skalarmultiplikation mit $-1$.
 
-## Skalarmultiplikationen als Abbildungen
+## Drehen und Strecken
 
-Wir haben in diesem Kapitel gesehen, dass sich Streckungen, Scherungen, Spiegelungen und Drehungen alle als Multiplikation mit einer Matrix schreiben lassen. Wir wollen nun konsequent sein und *alle* Transformationen von Vektoren als Matrixmultiplikationen auffassen, auch die Skalarmultiplikation, also die Multiplikation eines Vektors mit einer Zahl. Multiplizieren wir einen Vektor mit einer reellen Zahl $r$, dann strecken wir ihn um den Faktor $r$, in alle Richtungen gleich. Dieselbe Abbildung beschreibt die Matrix $r\cdot\mathbf{E}_{2}$, denn es ist $(r\cdot\mathbf{E}_{2})\,\vec{x}=r\cdot\vec{x}$ für jeden Vektor $\vec{x}$. Die Spiegelung am Ursprung fassen wir also nicht mehr als Multiplikation mit $-1$ auf, sondern als Abbildung $(-1)\cdot\mathbf{E}_{2}$. Und zwei Zahlen nacheinander zu multiplizieren heißt, die zugehörigen Abbildungen hintereinander auszuführen: $(r\cdot\mathbf{E}_{2})(s\cdot\mathbf{E}_{2})=(r\cdot s)\cdot\mathbf{E}_{2}$.
+Eine Drehmatrix dreht einen Vektor, streckt oder staucht ihn aber nicht. Sie kann ihn auch unverändert lassen ($\varphi=0$) oder umdrehen ($\varphi=\pi$). Die Skalarmultiplikation mit einer Zahl $r$ dagegen streckt oder staucht einen Vektor. Auch sie kann ihn unverändert lassen ($r=1$) oder umdrehen ($r=-1$).
 
-So gesehen beschreibt jede reelle Zahl $r$ eine Abbildung, nämlich $r\cdot\mathbf{E}_{2}$. Gelingt uns auf diese Weise auch die Vierteldrehung? Mit welcher Zahl $r$ ist $r\cdot\mathbf{E}_{2}=\mathbf{R}$? Mit keiner reellen Zahl. Die Matrix $r\cdot\mathbf{E}_{2}$ streckt alle Vektoren gleich und lässt deshalb jede Richtung unverändert, während die Vierteldrehung keine einzige Richtung festhält.
+Wir wollen nun eine gemeinsame Operation finden, die beides vereint. Dazu führen wir eine Drehung um den Winkel $\varphi$ und eine Skalarmultiplikation mit $r>0$ hintereinander aus:
 
-Wir wissen aber, was eine solche Zahl können müsste. Zweimal hintereinander ausgeführt ergibt die Vierteldrehung nach Gleichung {eq}`chap03sec04_r_quadrat` die Abbildung $(-1)\cdot\mathbf{E}_{2}$, und die gehört zur Zahl $-1$. Die gesuchte Zahl müsste also mit sich selbst multipliziert $-1$ ergeben. Eine reelle Zahl mit dieser Eigenschaft gibt es nicht, denn das Quadrat einer reellen Zahl ist nie negativ. Die Abbildung, die eine solche Zahl beschreiben würde, gibt es aber sehr wohl: die Vierteldrehung.
-
-```{admonition} Merke: Die Vierteldrehung verlangt eine „Wurzel aus −1“
-Jede reelle Zahl $r$ beschreibt eine Streckung $r\cdot\mathbf{E}_{2}$. Die Vierteldrehung $\mathbf{R}$ ist keine Streckung, aber zweimal angewendet ergibt sie $(-1)\cdot\mathbf{E}_{2}$. Eine Zahl, die die Vierteldrehung beschreibt, müsste deshalb mit sich selbst multipliziert $-1$ ergeben.
+```{math}
+:label: chap03sec04_drehstreckung
+r\cdot\begin{pmatrix} \cos\varphi & -\sin\varphi \\ \sin\varphi & \cos\varphi \end{pmatrix}=\begin{pmatrix} a & -b \\ b & a \end{pmatrix}=a\cdot\mathbf{E}_{2}+b\cdot\mathbf{R}\qquad\text{mit}\qquad a=r\cdot\cos\varphi,\quad b=r\cdot\sin\varphi.
 ```
 
-(Auch die Vierteldrehung in die andere Richtung, also im Uhrzeigersinn, ergibt zweimal angewendet $(-1)\cdot\mathbf{E}_{2}$. Ihre Matrix ist $-\mathbf{R}$, und auch für sie gilt $(-\mathbf{R})^2=(-1)\cdot\mathbf{E}_{2}$. Es gibt also zwei solche „Wurzeln“, so wie $2$ und $-2$ beide Wurzeln aus $4$ sind.)
+Eine solche Abbildung heißt **Drehstreckung**. Sie setzt sich aus nur zwei Bausteinen zusammen: der Einheitsmatrix $\mathbf{E}_{2}$, die nichts verändert, und der Vierteldrehung $\mathbf{R}$, für die $\mathbf{R}^2=(-1)\cdot\mathbf{E}_{2}$ gilt.

@@ -438,7 +438,7 @@
                 <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keine-richtung-bleibt-erhalten">Keine Richtung bleibt erhalten</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zweimal-drehen">Zweimal drehen</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#skalarmultiplikationen-als-abbildungen">Skalarmultiplikationen als Abbildungen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#drehen-und-strecken">Drehen und Strecken</a></li>
 </ul>
             </nav>
         </div>
@@ -489,18 +489,15 @@
 <span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#vierteldrehung" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>Die Matrix <span class="math notranslate nohighlight">\((-1)\cdot\mathbf{E}_{2}\)</span> macht aus jedem Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> den Vektor <span class="math notranslate nohighlight">\(-\vec{v}\)</span>. Sie spiegelt die Ebene am Ursprung <span class="math notranslate nohighlight">\(\mathcal{O}\)</span>.</p>
+<p>Die Matrix <span class="math notranslate nohighlight">\((-1)\cdot\mathbf{E}_{2}\)</span> macht aus jedem Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> den Vektor <span class="math notranslate nohighlight">\(-\vec{v}\)</span>. Das ist dasselbe wie die Skalarmultiplikation mit <span class="math notranslate nohighlight">\(-1\)</span>.</p>
 </section>
-<section id="skalarmultiplikationen-als-abbildungen">
-<h2>Skalarmultiplikationen als Abbildungen<a class="headerlink" href="#skalarmultiplikationen-als-abbildungen" title="Link to this heading">#</a></h2>
-<p>Wir haben in diesem Kapitel gesehen, dass sich Streckungen, Scherungen, Spiegelungen und Drehungen alle als Multiplikation mit einer Matrix schreiben lassen. Wir wollen nun konsequent sein und <em>alle</em> Transformationen von Vektoren als Matrixmultiplikationen auffassen, auch die Skalarmultiplikation, also die Multiplikation eines Vektors mit einer Zahl. Multiplizieren wir einen Vektor mit einer reellen Zahl <span class="math notranslate nohighlight">\(r\)</span>, dann strecken wir ihn um den Faktor <span class="math notranslate nohighlight">\(r\)</span>, in alle Richtungen gleich. Dieselbe Abbildung beschreibt die Matrix <span class="math notranslate nohighlight">\(r\cdot\mathbf{E}_{2}\)</span>, denn es ist <span class="math notranslate nohighlight">\((r\cdot\mathbf{E}_{2})\,\vec{x}=r\cdot\vec{x}\)</span> für jeden Vektor <span class="math notranslate nohighlight">\(\vec{x}\)</span>. Die Spiegelung am Ursprung fassen wir also nicht mehr als Multiplikation mit <span class="math notranslate nohighlight">\(-1\)</span> auf, sondern als Abbildung <span class="math notranslate nohighlight">\((-1)\cdot\mathbf{E}_{2}\)</span>. Und zwei Zahlen nacheinander zu multiplizieren heißt, die zugehörigen Abbildungen hintereinander auszuführen: <span class="math notranslate nohighlight">\((r\cdot\mathbf{E}_{2})(s\cdot\mathbf{E}_{2})=(r\cdot s)\cdot\mathbf{E}_{2}\)</span>.</p>
-<p>So gesehen beschreibt jede reelle Zahl <span class="math notranslate nohighlight">\(r\)</span> eine Abbildung, nämlich <span class="math notranslate nohighlight">\(r\cdot\mathbf{E}_{2}\)</span>. Gelingt uns auf diese Weise auch die Vierteldrehung? Mit welcher Zahl <span class="math notranslate nohighlight">\(r\)</span> ist <span class="math notranslate nohighlight">\(r\cdot\mathbf{E}_{2}=\mathbf{R}\)</span>? Mit keiner reellen Zahl. Die Matrix <span class="math notranslate nohighlight">\(r\cdot\mathbf{E}_{2}\)</span> streckt alle Vektoren gleich und lässt deshalb jede Richtung unverändert, während die Vierteldrehung keine einzige Richtung festhält.</p>
-<p>Wir wissen aber, was eine solche Zahl können müsste. Zweimal hintereinander ausgeführt ergibt die Vierteldrehung nach Gleichung <a class="reference internal" href="#equation-chap03sec04-r-quadrat">(3.19)</a> die Abbildung <span class="math notranslate nohighlight">\((-1)\cdot\mathbf{E}_{2}\)</span>, und die gehört zur Zahl <span class="math notranslate nohighlight">\(-1\)</span>. Die gesuchte Zahl müsste also mit sich selbst multipliziert <span class="math notranslate nohighlight">\(-1\)</span> ergeben. Eine reelle Zahl mit dieser Eigenschaft gibt es nicht, denn das Quadrat einer reellen Zahl ist nie negativ. Die Abbildung, die eine solche Zahl beschreiben würde, gibt es aber sehr wohl: die Vierteldrehung.</p>
-<div class="admonition-merke-die-vierteldrehung-verlangt-eine-wurzel-aus-1 admonition">
-<p class="admonition-title">Merke: Die Vierteldrehung verlangt eine „Wurzel aus −1“</p>
-<p>Jede reelle Zahl <span class="math notranslate nohighlight">\(r\)</span> beschreibt eine Streckung <span class="math notranslate nohighlight">\(r\cdot\mathbf{E}_{2}\)</span>. Die Vierteldrehung <span class="math notranslate nohighlight">\(\mathbf{R}\)</span> ist keine Streckung, aber zweimal angewendet ergibt sie <span class="math notranslate nohighlight">\((-1)\cdot\mathbf{E}_{2}\)</span>. Eine Zahl, die die Vierteldrehung beschreibt, müsste deshalb mit sich selbst multipliziert <span class="math notranslate nohighlight">\(-1\)</span> ergeben.</p>
-</div>
-<p>(Auch die Vierteldrehung in die andere Richtung, also im Uhrzeigersinn, ergibt zweimal angewendet <span class="math notranslate nohighlight">\((-1)\cdot\mathbf{E}_{2}\)</span>. Ihre Matrix ist <span class="math notranslate nohighlight">\(-\mathbf{R}\)</span>, und auch für sie gilt <span class="math notranslate nohighlight">\((-\mathbf{R})^2=(-1)\cdot\mathbf{E}_{2}\)</span>. Es gibt also zwei solche „Wurzeln“, so wie <span class="math notranslate nohighlight">\(2\)</span> und <span class="math notranslate nohighlight">\(-2\)</span> beide Wurzeln aus <span class="math notranslate nohighlight">\(4\)</span> sind.)</p>
+<section id="drehen-und-strecken">
+<h2>Drehen und Strecken<a class="headerlink" href="#drehen-und-strecken" title="Link to this heading">#</a></h2>
+<p>Eine Drehmatrix dreht einen Vektor, streckt oder staucht ihn aber nicht. Sie kann ihn auch unverändert lassen (<span class="math notranslate nohighlight">\(\varphi=0\)</span>) oder umdrehen (<span class="math notranslate nohighlight">\(\varphi=\pi\)</span>). Die Skalarmultiplikation mit einer Zahl <span class="math notranslate nohighlight">\(r\)</span> dagegen streckt oder staucht einen Vektor. Auch sie kann ihn unverändert lassen (<span class="math notranslate nohighlight">\(r=1\)</span>) oder umdrehen (<span class="math notranslate nohighlight">\(r=-1\)</span>).</p>
+<p>Wir wollen nun eine gemeinsame Operation finden, die beides vereint. Dazu führen wir eine Drehung um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span> und eine Skalarmultiplikation mit <span class="math notranslate nohighlight">\(r&gt;0\)</span> hintereinander aus:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec04-drehstreckung">
+<span class="eqno">(3.20)<a class="headerlink" href="#equation-chap03sec04-drehstreckung" title="Link to this equation">#</a></span>\[\begin{split}r\cdot\begin{pmatrix} \cos\varphi &amp; -\sin\varphi \\ \sin\varphi &amp; \cos\varphi \end{pmatrix}=\begin{pmatrix} a &amp; -b \\ b &amp; a \end{pmatrix}=a\cdot\mathbf{E}_{2}+b\cdot\mathbf{R}\qquad\text{mit}\qquad a=r\cdot\cos\varphi,\quad b=r\cdot\sin\varphi.\end{split}\]</div>
+<p>Eine solche Abbildung heißt <strong>Drehstreckung</strong>. Sie setzt sich aus nur zwei Bausteinen zusammen: der Einheitsmatrix <span class="math notranslate nohighlight">\(\mathbf{E}_{2}\)</span>, die nichts verändert, und der Vierteldrehung <span class="math notranslate nohighlight">\(\mathbf{R}\)</span>, für die <span class="math notranslate nohighlight">\(\mathbf{R}^2=(-1)\cdot\mathbf{E}_{2}\)</span> gilt.</p>
 </section>
 </section>
 
@@ -572,7 +569,7 @@
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keine-richtung-bleibt-erhalten">Keine Richtung bleibt erhalten</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zweimal-drehen">Zweimal drehen</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#skalarmultiplikationen-als-abbildungen">Skalarmultiplikationen als Abbildungen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#drehen-und-strecken">Drehen und Strecken</a></li>
 </ul>
   </nav></div>
 
