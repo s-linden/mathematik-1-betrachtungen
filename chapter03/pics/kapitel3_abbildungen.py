@@ -62,6 +62,35 @@ ax.text(2.08, 1.0, r"$\mathbf{A}\,\vec{e}_1$", color=BLAU, ha="left", va="center
 ax.text(-1.08, 1.05, r"$\mathbf{A}\,\vec{e}_2$", color=ROT, ha="right", va="bottom")
 fig.savefig(os.path.join(ORDNER, "einheitsquadrat_bild.svg"), transparent=True)
 
+# Abb.: Drehung der Einheitsvektoren um einen spitzen Winkel phi
+phi = np.radians(35)
+c, s = np.cos(phi), np.sin(phi)
+fig = plt.figure(figsize=(6.4, 3.9))
+ax = fig.add_axes([0, 0, 1, 1])
+achsen(ax, (-1.75, 1.85), (-0.55, 1.6))
+t = np.linspace(0, 2 * np.pi, 400)
+ax.plot(np.cos(t), np.sin(t), "k", lw=0.8, ls=(0, (4, 3)))
+pfeil(ax, (1, 0), BLAU, lw=1.2, ms=11)
+pfeil(ax, (0, 1), ROT, lw=1.2, ms=11)
+pfeil(ax, (c, s), BLAU, lw=2.0)
+pfeil(ax, (-s, c), ROT, lw=2.0)
+for P in [(1, 0), (0, 1), (c, s), (-s, c)]:
+    ax.plot(*P, "o", ms=5, mfc="white", mec="k", zorder=6)
+ax.text(0.5, -0.06, r"$\vec{e}_1$", color=BLAU, ha="center", va="top")
+ax.text(1.06, -0.06, r"$(1|0)$", ha="left", va="top", fontsize=13, color=GRAU)
+ax.text(0.06, 0.5, r"$\vec{e}_2$", color=ROT, ha="left", va="center")
+ax.text(0.06, 1.06, r"$(0|1)$", ha="left", va="bottom", fontsize=13, color=GRAU)
+ax.text(0.55 * c + 0.05, 0.55 * s - 0.07, r"$\mathbf{R}(\varphi)\,\vec{e}_1$", color=BLAU, ha="left", va="top", fontsize=14)
+ax.text(c + 0.06, s + 0.02, r"$(\cos\varphi\,|\,\sin\varphi)$", ha="left", va="bottom", fontsize=13, color=GRAU)
+ax.text(-0.55 * s - 0.06, 0.55 * c, r"$\mathbf{R}(\varphi)\,\vec{e}_2$", color=ROT, ha="right", va="center", fontsize=14)
+ax.text(-s - 0.06, c + 0.04, r"$({-\sin\varphi}\,|\,\cos\varphi)$", ha="right", va="bottom", fontsize=13, color=GRAU)
+ax.add_patch(Arc((0, 0), 0.6, 0.6, theta1=0, theta2=np.degrees(phi), color=GRAU, lw=0.8))
+ax.text(0.42 * np.cos(phi / 2), 0.42 * np.sin(phi / 2), r"$\varphi$", color=GRAU, ha="center", va="center")
+ax.add_patch(Arc((0, 0), 0.6, 0.6, theta1=90, theta2=90 + np.degrees(phi), color=GRAU, lw=0.8))
+ax.text(0.42 * np.cos(np.pi / 2 + phi / 2), 0.42 * np.sin(np.pi / 2 + phi / 2), r"$\varphi$", color=GRAU, ha="center", va="center")
+fig.savefig(os.path.join(ORDNER, "drehung_einheitsvektoren.svg"), transparent=True)
+
+
 # Abb. 3.2: Halbe Drehung R(pi) am Einheitskreis: e1 -> -e1
 fig = plt.figure(figsize=(6.0, 5.4))
 ax = fig.add_axes([0, 0, 1, 1])
@@ -82,6 +111,12 @@ ende = np.pi - 0.2
 P2 = 1.22 * np.array([np.cos(ende), np.sin(ende)]); T = np.array([-np.sin(ende), np.cos(ende)])
 ax.add_patch(FancyArrowPatch(P2 - 0.05 * T, P2, arrowstyle="->", mutation_scale=9, color=GRAU, lw=0.9))
 ax.text(1.32 * np.cos(1.1), 1.32 * np.sin(1.1), r"$\pi$", color=GRAU, ha="left", va="bottom")
+GRUEN = "#2E7D32"
+w = np.radians(55); v = 0.85 * np.array([np.cos(w), np.sin(w)])
+pfeil(ax, v, GRUEN, lw=1.6)
+pfeil(ax, -v, GRUEN, lw=1.6)
+ax.text(v[0] + 0.05, v[1] + 0.02, r"$\vec{v}$", color=GRUEN, ha="left", va="bottom")
+ax.text(-v[0] + 0.1, -v[1] + 0.02, r"$\mathbf{R}(\pi)\,\vec{v}=-\vec{v}$", color=GRUEN, ha="left", va="center")
 fig.savefig(os.path.join(ORDNER, "halbdrehung.svg"), transparent=True)
 
 
