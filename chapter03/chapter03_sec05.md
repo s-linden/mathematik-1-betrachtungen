@@ -1,12 +1,12 @@
 # 3.5 Die imaginäre Einheit als Drehung
 
-Im vorherigen Abschnitt haben wir eine Abbildung gefunden, deren Quadrat $-1$ ist. Jetzt geben wir ihr einen Namen und machen daraus eine Zahl.
+Im vorherigen Abschnitt haben wir eine Abbildung gefunden, die zweimal ausgeführt dasselbe bewirkt wie die Multiplikation mit $-1$. Jetzt führen wir eine neue Zahl ein, deren Multiplikation genau diese Abbildung ist.
 
 ## Die Gaußsche Zahlenebene
 
 Die reellen Zahlen stellen wir uns als Zahlenstrahl vor. Wir legen diesen Zahlenstrahl auf die $1$-Achse unseres Koordinatensystems. Die Zahl $1$ ist dann der Einheitsvektor $\vec{e}_1$, und die Multiplikation mit einer reellen Zahl $r$ streckt diesen Zahlenstrahl um den Faktor $r$. Die Multiplikation mit $-1$ ist, wie wir gesehen haben, eine halbe Drehung um den Ursprung. Sie dreht die Zahl $1$ auf die Zahl $-1$.
 
-Nun führen wir die Vierteldrehung als neue Zahl ein und nennen sie $\mathrm{i}$, die **imaginäre Einheit**. Die Multiplikation mit $\mathrm{i}$ dreht die Zahl $1$ um einen Viertelkreis. Wir erhalten den Punkt $(0|1)$ auf der $2$-Achse. Diesen Punkt nennen wir ebenfalls $\mathrm{i}$, denn es ist $\mathrm{i}\cdot 1=\mathrm{i}$. Eine weitere Multiplikation mit $\mathrm{i}$ dreht noch einmal um einen Viertelkreis, und wir landen bei $-1$:
+Nun führen wir eine neue Zahl $\mathrm{i}$ ein, die **imaginäre Einheit**, und legen fest: Die Multiplikation mit $\mathrm{i}$ ist die Vierteldrehung. Sie dreht also zum Beispiel die Zahl $1$ um einen Viertelkreis. Wir erhalten den Punkt $(0|1)$ auf der $2$-Achse. Diesen Punkt nennen wir ebenfalls $\mathrm{i}$, denn es ist $\mathrm{i}\cdot 1=\mathrm{i}$. Eine weitere Multiplikation mit $\mathrm{i}$ dreht noch einmal um einen Viertelkreis, und wir landen bei $-1$:
 
 ```{math}
 :label: chap03sec05_i_quadrat
@@ -32,7 +32,7 @@ Die Bilder sind also die Punkte $(a|b)$ und $(-b|a)$. Das sind die Spalten der M
 \mathbf{Z}=\begin{pmatrix} {\color{#1565C0}a} & {\color{#C62828}-b} \\ {\color{#1565C0}b} & {\color{#C62828}a} \end{pmatrix}=a\cdot\mathbf{E}_{2}+b\cdot\mathbf{R}.
 ```
 
-Die Multiplikation mit $z$ ist also eine Abbildung der Ebene, und ihre Matrix ist $a\cdot\mathbf{E}_{2}+b\cdot\mathbf{R}$: Die reelle Zahl $1$ wird zur Einheitsmatrix $\mathbf{E}_{2}$, und die imaginäre Einheit $\mathrm{i}$ wird zur Vierteldrehung $\mathbf{R}$.
+Die Multiplikation mit $z$ ist also eine Abbildung der Ebene, und ihre Matrix ist $a\cdot\mathbf{E}_{2}+b\cdot\mathbf{R}$: Die Multiplikation mit der reellen Zahl $1$ ist die Einheitsmatrix $\mathbf{E}_{2}$, und die Multiplikation mit der imaginären Einheit $\mathrm{i}$ ist die Vierteldrehung $\mathbf{R}$.
 
 ```{figure} pics/multiplikation_mit_z.svg
 ---
