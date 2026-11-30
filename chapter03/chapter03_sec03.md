@@ -85,20 +85,32 @@ Wir brauchen also eine neue Zahl. Wir nennen sie $\mathrm{i}$, die **imaginäre 
 \mathrm{i}^2=-1.
 ```
 
-Wo liegt diese Zahl? Die reellen Zahlen liegen auf der $1$-Achse, die Zahl $1$ ist der Punkt $(1|0)$. Die Multiplikation mit $\mathrm{i}$ soll diesen Punkt um einen Viertelkreis drehen. Die Zahl $\mathrm{i}=\mathrm{i}\cdot 1$ ist also der Punkt $(0|1)$ des Einheitskreises. Multiplizieren wir weiter mit $\mathrm{i}$, dann erhalten wir der Reihe nach
-
-$$\mathrm{i}\cdot\mathrm{i}=-1,\qquad\mathrm{i}\cdot(-1)=-\mathrm{i},\qquad\mathrm{i}\cdot(-\mathrm{i})=-\mathrm{i}^2=1.$$
-
-Mit jeder Multiplikation mit $\mathrm{i}$ wandert der Punkt einen Viertelkreis weiter, über $\mathrm{i}$, $-1$ und $-\mathrm{i}$ zurück zu $1$ ({numref}`Abb. %s <zahlenebene_einheitskreis>`). Die $1$-Achse heißt nun **reelle Achse**, die $2$-Achse **imaginäre Achse**, und die Ebene heißt **Gaußsche Zahlenebene**. Jeder Punkt $(a|b)$ ist darin die **komplexe Zahl** $a+b\,\mathrm{i}$.
-
-## Drehungen um beliebige Winkel
-
-Welche Zahl dreht um einen beliebigen Winkel $\varphi$? Sie muss die Zahl $1$ auf den Punkt $(\cos\varphi\,|\,\sin\varphi)$ des Einheitskreises drehen. Die gesuchte Zahl ist also dieser Punkt selbst:
+Nach {eq}`chap03sec03_s_gesucht` soll ihre Skalarmultiplikation mit einem Vektor die Drehung um $\tfrac{\pi}{2}$ bedeuten:
 
 ```{math}
-:label: chap03sec03_drehzahl
-\cos\varphi+\mathrm{i}\,\sin\varphi.
+:label: chap03sec03_i_mal_v
+\mathrm{i}\cdot\vec{v}=\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}.
 ```
+
+Zweimal angewendet erhalten wir $\mathrm{i}\cdot(\mathrm{i}\cdot\vec{v})=\mathrm{i}^2\cdot\vec{v}=-\vec{v}$, also die Drehung um $\pi$, so wie es sein muss.
+
+Für den Einheitsvektor $\vec{e}_1$ bedeutet {eq}`chap03sec03_i_mal_v`: Er wird um $\tfrac{\pi}{2}$ gedreht und zeigt danach in Richtung der $2$-Achse:
+
+```{math}
+:label: chap03sec03_i_mal_e1
+\mathrm{i}\cdot\vec{e}_1=\vec{e}_2.
+```
+
+## Vektoren als Zahlen
+
+Gleichung {eq}`chap03sec03_i_mal_e1` hat eine überraschende Folge. Jeden Vektor der Ebene können wir aus den beiden Einheitsvektoren zusammensetzen, und mit {eq}`chap03sec03_i_mal_e1` erhalten wir
+
+```{math}
+:label: chap03sec03_komplexe_zahl
+\vec{v}=\begin{pmatrix} a \\ b \end{pmatrix}=a\cdot\vec{e}_1+b\cdot\vec{e}_2=a\cdot\vec{e}_1+b\cdot\mathrm{i}\cdot\vec{e}_1=(a+b\,\mathrm{i})\cdot\vec{e}_1.
+```
+
+Jeder Vektor der Ebene ist also ein Vielfaches des einen Einheitsvektors $\vec{e}_1$, und der Faktor ist die Zahl $a+b\,\mathrm{i}$. Eine solche Zahl heißt **komplexe Zahl**. Zu jedem Vektor gehört genau eine komplexe Zahl und umgekehrt. Man zeichnet deshalb die komplexe Zahl $a+b\,\mathrm{i}$ einfach als den Punkt $(a|b)$ in die Ebene und nennt die Ebene dann **Gaußsche Zahlenebene** ({numref}`Abb. %s <zahlenebene_einheitskreis>`). Die reellen Zahlen ($b=0$) liegen darin auf der $1$-Achse, der **reellen Achse**. Die Vielfachen $b\,\mathrm{i}$ von $\mathrm{i}$ ($a=0$) liegen auf der $2$-Achse, der **imaginären Achse**.
 
 ```{figure} pics/zahlenebene_einheitskreis.svg
 ---
@@ -109,14 +121,23 @@ Der Einheitskreis in der Gaußschen Zahlenebene. Die Multiplikation mit der Zahl
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
-Wir prüfen das an der Zahl $\mathrm{i}$, also am Punkt $(0|1)$. Mit Gleichung {eq}`chap03sec03_i_quadrat` erhalten wir
+## Drehungen um beliebige Winkel
 
-$$(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\mathrm{i}=\cos\varphi\cdot\mathrm{i}+\sin\varphi\cdot\mathrm{i}^2=-\sin\varphi+\mathrm{i}\,\cos\varphi.$$
+Nun können wir auch für jeden anderen Drehwinkel $\varphi$ die passende Zahl angeben. Drehen wir $\vec{e}_1$ um $\varphi$, dann zeigt er auf den Punkt $(\cos\varphi\,|\,\sin\varphi)$ des Einheitskreises. Mit {eq}`chap03sec03_komplexe_zahl` ist das
 
-Das ist der Punkt $(-\sin\varphi\,|\,\cos\varphi)$, also genau die zweite Spalte der Drehmatrix {eq}`chap03sec02_drehmatrix`. Die Zahl $1$ landet auf der ersten Spalte, die Zahl $\mathrm{i}$ auf der zweiten. Nach dem Merksatz aus Abschnitt 3.1 ist die Multiplikation mit $\cos\varphi+\mathrm{i}\,\sin\varphi$ deshalb dieselbe Abbildung wie die Drehmatrix $\mathbf{R}(\varphi)$.
-
-```{admonition} Merke: Drehen heißt Multiplizieren
-Die Multiplikation mit der Zahl $\cos\varphi+\mathrm{i}\,\sin\varphi$ auf dem Einheitskreis dreht die Gaußsche Zahlenebene um den Winkel $\varphi$.
+```{math}
+:label: chap03sec03_drehzahl
+\mathbf{R}(\varphi)\cdot\vec{e}_1=\cos\varphi\cdot\vec{e}_1+\sin\varphi\cdot\vec{e}_2=(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\vec{e}_1.
 ```
 
-Für $\varphi=\pi$ ist das die Zahl $\cos\pi+\mathrm{i}\,\sin\pi=-1$, und für $\varphi=\tfrac{\pi}{2}$ die Zahl $\cos\tfrac{\pi}{2}+\mathrm{i}\,\sin\tfrac{\pi}{2}=\mathrm{i}$. Damit haben wir für jeden Drehwinkel eine Zahl gefunden, deren Multiplikation die Drehung um diesen Winkel bedeutet.
+Für den zweiten Einheitsvektor $\vec{e}_2=\mathrm{i}\cdot\vec{e}_1$ erhalten wir mit {eq}`chap03sec03_i_quadrat`
+
+$$(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\mathrm{i}\cdot\vec{e}_1=(-\sin\varphi+\mathrm{i}\,\cos\varphi)\cdot\vec{e}_1=-\sin\varphi\cdot\vec{e}_1+\cos\varphi\cdot\vec{e}_2.$$
+
+Das ist der Vektor zum Punkt $(-\sin\varphi\,|\,\cos\varphi)$, also genau die zweite Spalte der Drehmatrix {eq}`chap03sec02_drehmatrix`. Die Skalarmultiplikation mit $\cos\varphi+\mathrm{i}\,\sin\varphi$ bildet also beide Einheitsvektoren genauso ab wie die Drehmatrix $\mathbf{R}(\varphi)$. Nach dem Merksatz aus Abschnitt 3.1 ist sie deshalb dieselbe Abbildung.
+
+```{admonition} Merke: Drehen heißt Multiplizieren
+Die Skalarmultiplikation mit der Zahl $\cos\varphi+\mathrm{i}\,\sin\varphi$ dreht jeden Vektor der Ebene um den Winkel $\varphi$.
+```
+
+Für $\varphi=\pi$ ist das die Zahl $\cos\pi+\mathrm{i}\,\sin\pi=-1$, und für $\varphi=\tfrac{\pi}{2}$ die Zahl $\cos\tfrac{\pi}{2}+\mathrm{i}\,\sin\tfrac{\pi}{2}=\mathrm{i}$. Damit haben wir für jeden Drehwinkel eine Zahl gefunden, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.
