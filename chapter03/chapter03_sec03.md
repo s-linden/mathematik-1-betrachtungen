@@ -11,10 +11,10 @@ Für $s=-1$ ist die Skalarmultiplikation also die Multiplikation mit der Matrix
 
 ```{math}
 :label: chap03sec03_minus_eins
-(-1)\cdot\mathbf{E}_{2}=(-1)\cdot\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=\mathbf{R}^2.
+(-1)\cdot\mathbf{E}_{2}=(-1)\cdot\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=\mathbf{R}\!\left(\tfrac{\pi}{2}\right)^2.
 ```
 
-Nun suchen wir eine Zahl $q$, deren Multiplikation einen Vektor um $90^\circ$ dreht. Es müsste also $q\cdot\mathbf{E}_{2}=\mathbf{R}$ gelten. Zwei Hinweise zeigen uns, dass $q$ keine reelle Zahl sein kann.
+Nun suchen wir eine Zahl $q$, deren Multiplikation einen Vektor um $90^\circ$ dreht. Es müsste also $q\cdot\mathbf{E}_{2}=\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$ gelten. Zwei Hinweise zeigen uns, dass $q$ keine reelle Zahl sein kann.
 
 Erstens: Die Matrix $q\cdot\mathbf{E}_{2}=\begin{pmatrix} q & 0 \\ 0 & q \end{pmatrix}$ bildet den Punkt $(1|0)$ auf den Punkt $(q|0)$ ab, und der liegt auf der $1$-Achse. Reelle Zahlen strecken, stauchen oder spiegeln einen Vektor, aber sie drehen ihn nicht aus seiner Geraden durch den Ursprung heraus.
 
@@ -61,7 +61,7 @@ Wir prüfen das an der Zahl $\mathrm{i}$, also am Punkt $(0|1)$. Mit Gleichung {
 
 $$(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\mathrm{i}=\cos\varphi\cdot\mathrm{i}+\sin\varphi\cdot\mathrm{i}^2=-\sin\varphi+\mathrm{i}\,\cos\varphi.$$
 
-Das ist der Punkt $(-\sin\varphi\,|\,\cos\varphi)$, also genau die zweite Spalte der Drehmatrix {eq}`chap03sec02_drehmatrix`. Die Zahl $1$ landet auf der ersten Spalte, die Zahl $\mathrm{i}$ auf der zweiten. Nach dem Merksatz aus Abschnitt 3.1 ist die Multiplikation mit $\cos\varphi+\mathrm{i}\,\sin\varphi$ deshalb dieselbe Abbildung wie die Drehmatrix $\mathbf{D}(\varphi)$.
+Das ist der Punkt $(-\sin\varphi\,|\,\cos\varphi)$, also genau die zweite Spalte der Drehmatrix {eq}`chap03sec02_drehmatrix`. Die Zahl $1$ landet auf der ersten Spalte, die Zahl $\mathrm{i}$ auf der zweiten. Nach dem Merksatz aus Abschnitt 3.1 ist die Multiplikation mit $\cos\varphi+\mathrm{i}\,\sin\varphi$ deshalb dieselbe Abbildung wie die Drehmatrix $\mathbf{R}(\varphi)$.
 
 ```{admonition} Merke: Drehen heißt Multiplizieren
 Die Multiplikation mit der Zahl $\cos\varphi+\mathrm{i}\,\sin\varphi$ auf dem Einheitskreis dreht die Gaußsche Zahlenebene um den Winkel $\varphi$.
