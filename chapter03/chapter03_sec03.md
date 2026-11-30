@@ -1,13 +1,18 @@
 # 3.3 Auf der Suche nach der Zahl
 
-Um Zahlen und Drehmatrizen vergleichen zu können, schreiben wir zuerst auch die Skalarmultiplikation als Matrixmultiplikation. Die Multiplikation eines Vektors mit der Zahl $-1$ ist dasselbe wie die Multiplikation mit der Matrix $(-1)\cdot\mathbf{E}_{2}$:
+Die Verbindung zwischen der Skalarmultiplikation {eq}`chap03sec02_skalarmultiplikation` und der Multiplikation mit einer Matrix {eq}`chap03sec01_matrix_mal_vektor` sehen wir, wenn wir die Skalarmultiplikation als Matrixmultiplikation auffassen:
+
+```{math}
+:label: chap03sec03_skalar_als_matrix
+s\cdot\vec{x}=s\cdot\mathbf{E}_{2}\,\vec{x}.
+```
+
+Für $s=-1$ ist die Skalarmultiplikation also die Multiplikation mit der Matrix
 
 ```{math}
 :label: chap03sec03_minus_eins
 (-1)\cdot\mathbf{E}_{2}=(-1)\cdot\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=\mathbf{R}^2.
 ```
-
-Ebenso ist die Multiplikation mit einer beliebigen reellen Zahl $q$ dasselbe wie die Multiplikation mit der Matrix $q\cdot\mathbf{E}_{2}$.
 
 Nun suchen wir eine Zahl $q$, deren Multiplikation einen Vektor um $90^\circ$ dreht. Es müsste also $q\cdot\mathbf{E}_{2}=\mathbf{R}$ gelten. Zwei Hinweise zeigen uns, dass $q$ keine reelle Zahl sein kann.
 
