@@ -448,31 +448,33 @@
                   
   <section class="tex2jax_ignore mathjax_ignore" id="auf-der-suche-nach-der-zahl">
 <h1>3.3 Auf der Suche nach der Zahl<a class="headerlink" href="#auf-der-suche-nach-der-zahl" title="Link to this heading">#</a></h1>
-<p>Um Zahlen und Drehmatrizen vergleichen zu können, schreiben wir zuerst auch die Skalarmultiplikation als Matrixmultiplikation. Die Multiplikation eines Vektors mit der Zahl <span class="math notranslate nohighlight">\(-1\)</span> ist dasselbe wie die Multiplikation mit der Matrix <span class="math notranslate nohighlight">\((-1)\cdot\mathbf{E}_{2}\)</span>:</p>
+<p>Die Verbindung zwischen der Skalarmultiplikation <a class="reference internal" href="chapter03_sec02.html#equation-chap03sec02-skalarmultiplikation">(3.12)</a> und der Multiplikation mit einer Matrix <a class="reference internal" href="chapter03_sec01.html#equation-chap03sec01-matrix-mal-vektor">(3.2)</a> sehen wir, wenn wir die Skalarmultiplikation als Matrixmultiplikation auffassen:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec03-skalar-als-matrix">
+<span class="eqno">(3.13)<a class="headerlink" href="#equation-chap03sec03-skalar-als-matrix" title="Link to this equation">#</a></span>\[s\cdot\vec{x}=s\cdot\mathbf{E}_{2}\,\vec{x}.\]</div>
+<p>Für <span class="math notranslate nohighlight">\(s=-1\)</span> ist die Skalarmultiplikation also die Multiplikation mit der Matrix</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec03-minus-eins">
-<span class="eqno">(3.13)<a class="headerlink" href="#equation-chap03sec03-minus-eins" title="Link to this equation">#</a></span>\[\begin{split}(-1)\cdot\mathbf{E}_{2}=(-1)\cdot\begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}=\begin{pmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}=\mathbf{R}^2.\end{split}\]</div>
-<p>Ebenso ist die Multiplikation mit einer beliebigen reellen Zahl <span class="math notranslate nohighlight">\(q\)</span> dasselbe wie die Multiplikation mit der Matrix <span class="math notranslate nohighlight">\(q\cdot\mathbf{E}_{2}\)</span>.</p>
+<span class="eqno">(3.14)<a class="headerlink" href="#equation-chap03sec03-minus-eins" title="Link to this equation">#</a></span>\[\begin{split}(-1)\cdot\mathbf{E}_{2}=(-1)\cdot\begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}=\begin{pmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}=\mathbf{R}^2.\end{split}\]</div>
 <p>Nun suchen wir eine Zahl <span class="math notranslate nohighlight">\(q\)</span>, deren Multiplikation einen Vektor um <span class="math notranslate nohighlight">\(90^\circ\)</span> dreht. Es müsste also <span class="math notranslate nohighlight">\(q\cdot\mathbf{E}_{2}=\mathbf{R}\)</span> gelten. Zwei Hinweise zeigen uns, dass <span class="math notranslate nohighlight">\(q\)</span> keine reelle Zahl sein kann.</p>
 <p>Erstens: Die Matrix <span class="math notranslate nohighlight">\(q\cdot\mathbf{E}_{2}=\begin{pmatrix} q &amp; 0 \\ 0 &amp; q \end{pmatrix}\)</span> bildet den Punkt <span class="math notranslate nohighlight">\((1|0)\)</span> auf den Punkt <span class="math notranslate nohighlight">\((q|0)\)</span> ab, und der liegt auf der <span class="math notranslate nohighlight">\(1\)</span>-Achse. Reelle Zahlen strecken, stauchen oder spiegeln einen Vektor, aber sie drehen ihn nicht aus seiner Geraden durch den Ursprung heraus.</p>
-<p>Zweitens: Zwei Vierteldrehungen ergeben nach Gleichung <a class="reference internal" href="#equation-chap03sec03-minus-eins">(3.13)</a> die Multiplikation mit <span class="math notranslate nohighlight">\(-1\)</span>. Wegen <span class="math notranslate nohighlight">\((q\cdot\mathbf{E}_{2})\,(q\cdot\mathbf{E}_{2})=(q\cdot q)\cdot\mathbf{E}_{2}\)</span> müsste für die gesuchte Zahl also</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec03-2">
-<span class="eqno">(3.14)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec03-2" title="Link to this equation">#</a></span>\[q\cdot q=-1\]</div>
+<p>Zweitens: Zwei Vierteldrehungen ergeben nach Gleichung <a class="reference internal" href="#equation-chap03sec03-minus-eins">(3.14)</a> die Multiplikation mit <span class="math notranslate nohighlight">\(-1\)</span>. Wegen <span class="math notranslate nohighlight">\((q\cdot\mathbf{E}_{2})\,(q\cdot\mathbf{E}_{2})=(q\cdot q)\cdot\mathbf{E}_{2}\)</span> müsste für die gesuchte Zahl also</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec03-3">
+<span class="eqno">(3.15)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec03-3" title="Link to this equation">#</a></span>\[q\cdot q=-1\]</div>
 <p>gelten. Das Quadrat einer reellen Zahl ist aber nie negativ.</p>
 <section id="die-imaginare-einheit">
 <h2>Die imaginäre Einheit<a class="headerlink" href="#die-imaginare-einheit" title="Link to this heading">#</a></h2>
 <p>Wir brauchen also eine neue Zahl. Wir nennen sie <span class="math notranslate nohighlight">\(\mathrm{i}\)</span>, die <strong>imaginäre Einheit</strong>, und verlangen</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec03-i-quadrat">
-<span class="eqno">(3.15)<a class="headerlink" href="#equation-chap03sec03-i-quadrat" title="Link to this equation">#</a></span>\[\mathrm{i}^2=-1.\]</div>
+<span class="eqno">(3.16)<a class="headerlink" href="#equation-chap03sec03-i-quadrat" title="Link to this equation">#</a></span>\[\mathrm{i}^2=-1.\]</div>
 <p>Wo liegt diese Zahl? Die reellen Zahlen liegen auf der <span class="math notranslate nohighlight">\(1\)</span>-Achse, die Zahl <span class="math notranslate nohighlight">\(1\)</span> ist der Punkt <span class="math notranslate nohighlight">\((1|0)\)</span>. Die Multiplikation mit <span class="math notranslate nohighlight">\(\mathrm{i}\)</span> soll diesen Punkt um einen Viertelkreis drehen. Die Zahl <span class="math notranslate nohighlight">\(\mathrm{i}=\mathrm{i}\cdot 1\)</span> ist also der Punkt <span class="math notranslate nohighlight">\((0|1)\)</span> des Einheitskreises. Multiplizieren wir weiter mit <span class="math notranslate nohighlight">\(\mathrm{i}\)</span>, dann erhalten wir der Reihe nach</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec03-4">
-<span class="eqno">(3.16)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec03-4" title="Link to this equation">#</a></span>\[\mathrm{i}\cdot\mathrm{i}=-1,\qquad\mathrm{i}\cdot(-1)=-\mathrm{i},\qquad\mathrm{i}\cdot(-\mathrm{i})=-\mathrm{i}^2=1.\]</div>
+<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec03-5">
+<span class="eqno">(3.17)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec03-5" title="Link to this equation">#</a></span>\[\mathrm{i}\cdot\mathrm{i}=-1,\qquad\mathrm{i}\cdot(-1)=-\mathrm{i},\qquad\mathrm{i}\cdot(-\mathrm{i})=-\mathrm{i}^2=1.\]</div>
 <p>Das sind genau die vier Punkte aus <a class="reference internal" href="chapter03_sec02.html#vierteldrehung"><span class="std std-numref">Abb. 3.2</span></a>. Die <span class="math notranslate nohighlight">\(1\)</span>-Achse heißt nun <strong>reelle Achse</strong>, die <span class="math notranslate nohighlight">\(2\)</span>-Achse <strong>imaginäre Achse</strong>, und die Ebene heißt <strong>Gaußsche Zahlenebene</strong>. Jeder Punkt <span class="math notranslate nohighlight">\((a|b)\)</span> ist darin die <strong>komplexe Zahl</strong> <span class="math notranslate nohighlight">\(a+b\,\mathrm{i}\)</span>.</p>
 </section>
 <section id="drehungen-um-beliebige-winkel">
 <h2>Drehungen um beliebige Winkel<a class="headerlink" href="#drehungen-um-beliebige-winkel" title="Link to this heading">#</a></h2>
 <p>Welche Zahl dreht um einen beliebigen Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>? Sie muss die Zahl <span class="math notranslate nohighlight">\(1\)</span> auf den Punkt <span class="math notranslate nohighlight">\((\cos\varphi\,|\,\sin\varphi)\)</span> des Einheitskreises drehen. Die gesuchte Zahl ist also dieser Punkt selbst:</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec03-drehzahl">
-<span class="eqno">(3.17)<a class="headerlink" href="#equation-chap03sec03-drehzahl" title="Link to this equation">#</a></span>\[\cos\varphi+\mathrm{i}\,\sin\varphi.\]</div>
+<span class="eqno">(3.18)<a class="headerlink" href="#equation-chap03sec03-drehzahl" title="Link to this equation">#</a></span>\[\cos\varphi+\mathrm{i}\,\sin\varphi.\]</div>
 <figure class="align-default" id="zahlenebene-einheitskreis">
 <a class="reference internal image-reference" href="../_images/zahlenebene_einheitskreis.svg"><img alt="../_images/zahlenebene_einheitskreis.svg" src="../_images/zahlenebene_einheitskreis.svg" style="width: 460px;" />
 </a>
@@ -481,9 +483,9 @@
 <span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#zahlenebene-einheitskreis" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>Wir prüfen das an der Zahl <span class="math notranslate nohighlight">\(\mathrm{i}\)</span>, also am Punkt <span class="math notranslate nohighlight">\((0|1)\)</span>. Mit Gleichung <a class="reference internal" href="#equation-chap03sec03-i-quadrat">(3.15)</a> erhalten wir</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec03-6">
-<span class="eqno">(3.18)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec03-6" title="Link to this equation">#</a></span>\[(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\mathrm{i}=\cos\varphi\cdot\mathrm{i}+\sin\varphi\cdot\mathrm{i}^2=-\sin\varphi+\mathrm{i}\,\cos\varphi.\]</div>
+<p>Wir prüfen das an der Zahl <span class="math notranslate nohighlight">\(\mathrm{i}\)</span>, also am Punkt <span class="math notranslate nohighlight">\((0|1)\)</span>. Mit Gleichung <a class="reference internal" href="#equation-chap03sec03-i-quadrat">(3.16)</a> erhalten wir</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec03-7">
+<span class="eqno">(3.19)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec03-7" title="Link to this equation">#</a></span>\[(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\mathrm{i}=\cos\varphi\cdot\mathrm{i}+\sin\varphi\cdot\mathrm{i}^2=-\sin\varphi+\mathrm{i}\,\cos\varphi.\]</div>
 <p>Das ist der Punkt <span class="math notranslate nohighlight">\((-\sin\varphi\,|\,\cos\varphi)\)</span>, also genau die zweite Spalte der Drehmatrix <a class="reference internal" href="chapter03_sec02.html#equation-chap03sec02-drehmatrix">(3.8)</a>. Die Zahl <span class="math notranslate nohighlight">\(1\)</span> landet auf der ersten Spalte, die Zahl <span class="math notranslate nohighlight">\(\mathrm{i}\)</span> auf der zweiten. Nach dem Merksatz aus Abschnitt 3.1 ist die Multiplikation mit <span class="math notranslate nohighlight">\(\cos\varphi+\mathrm{i}\,\sin\varphi\)</span> deshalb dieselbe Abbildung wie die Drehmatrix <span class="math notranslate nohighlight">\(\mathbf{D}(\varphi)\)</span>.</p>
 <div class="admonition-merke-drehen-heiszt-multiplizieren admonition">
 <p class="admonition-title">Merke: Drehen heißt Multiplizieren</p>

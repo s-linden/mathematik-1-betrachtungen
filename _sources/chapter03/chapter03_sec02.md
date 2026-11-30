@@ -37,7 +37,10 @@ Nach zwei Vierteldrehungen, also nach einer Drehung um $180^\circ$, ist aus dem 
 
 Die Drehung um $180^\circ$ macht also aus jedem Vektor $\vec{v}$ den Vektor $-\vec{v}$. Dasselbe erhalten wir aber auch ohne Matrix, nämlich durch die Skalarmultiplikation des Vektors mit der Zahl $-1$:
 
-$$(-1)\cdot\vec{v}=-\vec{v}.$$
+```{math}
+:label: chap03sec02_skalarmultiplikation
+(-1)\cdot\vec{v}=-\vec{v}.
+```
 
 Für die Drehung um $180^\circ$ gibt es also eine Zahl, deren Multiplikation die Drehung bedeutet.
 
