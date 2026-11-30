@@ -32,7 +32,7 @@ Setzen wir hierin {eq}`chap03sec04_i_mal_e1` ein, so können wir also jeden Vekt
 \vec{v}=a\cdot\vec{e}_1+b\cdot\mathrm{i}\cdot\vec{e}_1=(a+b\,\mathrm{i})\cdot\vec{e}_1.
 ```
 
-Jeder Vektor der Ebene ist also ein Vielfaches des einen Einheitsvektors $\vec{e}_1$, und der Faktor ist die Zahl $a+b\,\mathrm{i}$. Eine solche Zahl heißt **komplexe Zahl**. Zu jedem Vektor gehört genau eine komplexe Zahl und umgekehrt. Man zeichnet deshalb die komplexe Zahl $a+b\,\mathrm{i}$ einfach als den Punkt $(a|b)$ in die Ebene und nennt die Ebene dann **Gaußsche Zahlenebene** ({numref}`Abb. %s <zahlenebene_einheitskreis>`). Die reellen Zahlen ($b=0$) liegen darin auf der $1$-Achse, der **reellen Achse**. Die Vielfachen $b\,\mathrm{i}$ von $\mathrm{i}$ ($a=0$) liegen auf der $2$-Achse, der **imaginären Achse**.
+Jeder Vektor der Ebene ist also ein Vielfaches des einen Einheitsvektors $\vec{e}_1$, und der Faktor ist die Zahl $a+b\,\mathrm{i}$. Eine solche Zahl heißt **komplexe Zahl**. Zu jedem Vektor gehört genau eine komplexe Zahl und umgekehrt. Man kann daher die komplexe Zahl $a+b\,\mathrm{i}$ einfach als den Punkt $(a|b)$ in die Ebene zeichnen ({numref}`Abb. %s <zahlenebene_einheitskreis>`). Diese Ebene wird die **Gaußsche Zahlenebene** genannt. Die reellen Zahlen ($b=0$) liegen darin auf der $1$-Achse, sie wird die **reelle Achse** genannt. Die Vielfachen $b\,\mathrm{i}$ von $\mathrm{i}$ ($a=0$) liegen auf der $2$-Achse, sie wird die **imaginäre Achse** genannt.
 
 ```{figure} pics/zahlenebene_einheitskreis.svg
 ---
