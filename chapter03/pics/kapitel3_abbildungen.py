@@ -98,7 +98,6 @@ for P in [(1, 0), (-1, 0)]:
     ax.plot(*P, "o", ms=5, mfc="white", mec="k", zorder=6)
 ax.text(0.5, 0.06, r"$\vec{e}_1$", ha="center", va="bottom")
 ax.text(-0.5, 0.06, r"$\mathbf{R}(\pi)\,\vec{e}_1=-\vec{e}_1$", ha="center", va="bottom")
-ax.text(-1.06, -0.06, r"$({-1}|0)$", ha="right", va="top", fontsize=13, color=GRAU)
 bog = np.linspace(0.2, np.pi - 0.2, 80)
 ax.plot(1.22 * np.cos(bog), 1.22 * np.sin(bog), color=GRAU, lw=0.9)
 ende = np.pi - 0.2
