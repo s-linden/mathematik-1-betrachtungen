@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>3.3 Auf der Suche nach der Zahl &#8212; Mathematik: Betrachtungen</title>
+    <title>3.3 Drehung um \(\pi/2\) als Skalarmultiplikation &#8212; Mathematik: Betrachtungen</title>
   
   
   
@@ -68,6 +68,7 @@
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Stichwortverzeichnis" href="../genindex.html" />
     <link rel="search" title="Suche" href="../search.html" />
+    <link rel="next" title="3.4 Die imaginäre Einheit" href="chapter03_sec04.html" />
     <link rel="prev" title="3.2 Drehmatrix und Skalarmultiplikation" href="chapter03_sec02.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="de"/>
@@ -156,10 +157,6 @@
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Auf dieser Seite">
-      <span class="fa-solid fa-outdent"></span>
-    </button>
-  
 </div>
 
     </header>
@@ -238,7 +235,8 @@
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="chapter03_sec00.html">3. Drehen durch Multiplizieren</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="chapter03_sec01.html">3.1 Die Spalten einer Matrix</a></li>
 <li class="toctree-l2"><a class="reference internal" href="chapter03_sec02.html">3.2 Drehmatrix und Skalarmultiplikation</a></li>
-<li class="toctree-l2 current active"><a class="current reference internal" href="#">3.3 Auf der Suche nach der Zahl</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">3.3 Drehung um <span class="math notranslate nohighlight">\(\pi/2\)</span> als Skalarmultiplikation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter03_sec04.html">3.4 Die imaginäre Einheit</a></li>
 </ul>
 </details></li>
 </ul>
@@ -410,9 +408,7 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <span class="fa-solid fa-list"></span>
-</button>
+
 </div></div>
       
     </div>
@@ -423,20 +419,11 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>3.3 Auf der Suche nach der Zahl</h1>
+    <h1>3.3 Drehung um \pi/2 als Skalarmultiplikation</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
             
-            <div>
-                <h2> Inhalt </h2>
-            </div>
-            <nav aria-label="Page">
-                <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#die-imaginare-einheit">Die imaginäre Einheit</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#drehungen-um-beliebige-winkel">Drehungen um beliebige Winkel</a></li>
-</ul>
-            </nav>
         </div>
     </div>
 </div>
@@ -446,8 +433,8 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="auf-der-suche-nach-der-zahl">
-<h1>3.3 Auf der Suche nach der Zahl<a class="headerlink" href="#auf-der-suche-nach-der-zahl" title="Link to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="drehung-um-pi-2-als-skalarmultiplikation">
+<h1>3.3 Drehung um <span class="math notranslate nohighlight">\(\pi/2\)</span> als Skalarmultiplikation<a class="headerlink" href="#drehung-um-pi-2-als-skalarmultiplikation" title="Link to this heading">#</a></h1>
 <p>Die Verbindung zwischen der Skalarmultiplikation <a class="reference internal" href="chapter03_sec02.html#equation-chap03sec02-skalarmultiplikation">(3.10)</a> und der Multiplikation mit einer Matrix <a class="reference internal" href="chapter03_sec01.html#equation-chap03sec01-matrix-mal-vektor">(3.2)</a> sehen wir, wenn wir die Skalarmultiplikation als Matrixmultiplikation auffassen:</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec03-skalar-als-matrix">
 <span class="eqno">(3.11)<a class="headerlink" href="#equation-chap03sec03-skalar-als-matrix" title="Link to this equation">#</a></span>\[s\cdot\vec{x}=\left(s\cdot\mathbf{E}_{2}\right)\cdot\vec{x}.\]</div>
@@ -485,48 +472,6 @@
 <div class="math notranslate nohighlight" id="equation-chap03sec03-s-quadrat">
 <span class="eqno">(3.19)<a class="headerlink" href="#equation-chap03sec03-s-quadrat" title="Link to this equation">#</a></span>\[s^2=-1.\]</div>
 <p>Das Quadrat einer reellen Zahl ist aber nie negativ.</p>
-<section id="die-imaginare-einheit">
-<h2>Die imaginäre Einheit<a class="headerlink" href="#die-imaginare-einheit" title="Link to this heading">#</a></h2>
-<p>Keine reelle Zahl hat die Eigenschaft <a class="reference internal" href="#equation-chap03sec03-s-quadrat">(3.19)</a>. Aber <em>stellen wir uns doch mal eine Zahl vor</em>, die diese Eigenschaft hat. Wir nennen sie eine <strong>imaginäre Einheit</strong>. Wir kürzen sie daher mit dem Buchstaben <span class="math notranslate nohighlight">\(\mathrm{i}\)</span> ab und können also schreiben:</p>
-<div class="math notranslate nohighlight" id="equation-chap03sec03-i-quadrat">
-<span class="eqno">(3.20)<a class="headerlink" href="#equation-chap03sec03-i-quadrat" title="Link to this equation">#</a></span>\[\mathrm{i}^2=-1.\]</div>
-<p>Skalarmultiplikation mit <span class="math notranslate nohighlight">\(\mathrm{i}\)</span> bedeutet also nach <a class="reference internal" href="#equation-chap03sec03-s-gesucht">(3.15)</a> eine Drehung um <span class="math notranslate nohighlight">\(\tfrac{\pi}{2}\)</span>. Drehen wir zum Beispiel den Einheitsvektor in <span class="math notranslate nohighlight">\(1\)</span>-Richtung, <span class="math notranslate nohighlight">\(\vec{e}_1=\begin{pmatrix} 1 \\ 0 \end{pmatrix}\)</span>, um <span class="math notranslate nohighlight">\(\tfrac{\pi}{2}\)</span>:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec03-11">
-<span class="eqno">(3.21)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec03-11" title="Link to this equation">#</a></span>\[\mathrm{i}\cdot\vec{e}_1.\]</div>
-<p>Das Ergebnis muss in Richtung von <span class="math notranslate nohighlight">\(\vec{e}_2\)</span> zeigen, denn wir haben ja um <span class="math notranslate nohighlight">\(\tfrac{\pi}{2}\)</span> gedreht. Da Drehungen die Länge von Vektoren nicht verändern, muss das Ergebnis sogar gleich <span class="math notranslate nohighlight">\(\vec{e}_2\)</span> sein:</p>
-<div class="math notranslate nohighlight" id="equation-chap03sec03-i-mal-e1">
-<span class="eqno">(3.22)<a class="headerlink" href="#equation-chap03sec03-i-mal-e1" title="Link to this equation">#</a></span>\[\vec{e}_2=\mathrm{i}\cdot\vec{e}_1.\]</div>
-<p>Gleichung <a class="reference internal" href="#equation-chap03sec03-i-mal-e1">(3.22)</a> hat eine überraschende Folge. Denn erinnern wir uns, dass jeder Vektor in der Ebene aus den beiden Einheitsvektoren zusammengesetzt werden kann (<a class="reference external" href="https://s-linden.github.io/mathematik-1-grundlagen/chapter04/chapter04_sec01.html" rel="noreferer noopener" target="_blank">Mathematik 1, Abschnitt 4.1</a>):</p>
-<div class="math notranslate nohighlight" id="equation-chap03sec03-zerlegung">
-<span class="eqno">(3.23)<a class="headerlink" href="#equation-chap03sec03-zerlegung" title="Link to this equation">#</a></span>\[\begin{split}\vec{v}=\begin{pmatrix} a \\ b \end{pmatrix}=a\cdot\vec{e}_1+b\cdot\vec{e}_2.\end{split}\]</div>
-<p>Setzen wir hierin <a class="reference internal" href="#equation-chap03sec03-i-mal-e1">(3.22)</a> ein, so können wir also jeden Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> der Ebene schreiben als:</p>
-<div class="math notranslate nohighlight" id="equation-chap03sec03-komplexe-zahl">
-<span class="eqno">(3.24)<a class="headerlink" href="#equation-chap03sec03-komplexe-zahl" title="Link to this equation">#</a></span>\[\vec{v}=a\cdot\vec{e}_1+b\cdot\mathrm{i}\cdot\vec{e}_1=(a+b\,\mathrm{i})\cdot\vec{e}_1.\]</div>
-<p>Jeder Vektor der Ebene ist also ein Vielfaches des einen Einheitsvektors <span class="math notranslate nohighlight">\(\vec{e}_1\)</span>, und der Faktor ist die Zahl <span class="math notranslate nohighlight">\(a+b\,\mathrm{i}\)</span>. Eine solche Zahl heißt <strong>komplexe Zahl</strong>. Zu jedem Vektor gehört genau eine komplexe Zahl und umgekehrt. Man zeichnet deshalb die komplexe Zahl <span class="math notranslate nohighlight">\(a+b\,\mathrm{i}\)</span> einfach als den Punkt <span class="math notranslate nohighlight">\((a|b)\)</span> in die Ebene und nennt die Ebene dann <strong>Gaußsche Zahlenebene</strong> (<a class="reference internal" href="#zahlenebene-einheitskreis"><span class="std std-numref">Abb. 3.5</span></a>). Die reellen Zahlen (<span class="math notranslate nohighlight">\(b=0\)</span>) liegen darin auf der <span class="math notranslate nohighlight">\(1\)</span>-Achse, der <strong>reellen Achse</strong>. Die Vielfachen <span class="math notranslate nohighlight">\(b\,\mathrm{i}\)</span> von <span class="math notranslate nohighlight">\(\mathrm{i}\)</span> (<span class="math notranslate nohighlight">\(a=0\)</span>) liegen auf der <span class="math notranslate nohighlight">\(2\)</span>-Achse, der <strong>imaginären Achse</strong>.</p>
-<figure class="align-default" id="zahlenebene-einheitskreis">
-<a class="reference internal image-reference" href="../_images/zahlenebene_einheitskreis.svg"><img alt="../_images/zahlenebene_einheitskreis.svg" src="../_images/zahlenebene_einheitskreis.svg" style="width: 460px;" />
-</a>
-<figcaption>
-<p><span class="caption-number">Abb. 3.5: </span><span class="caption-text">Der Einheitskreis in der Gaußschen Zahlenebene. Die Multiplikation mit der Zahl <span class="math notranslate nohighlight">\(\cos\varphi+\mathrm{i}\,\sin\varphi\)</span> dreht um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>
-<span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#zahlenebene-einheitskreis" title="Link to this image">#</a></p>
-</figcaption>
-</figure>
-</section>
-<section id="drehungen-um-beliebige-winkel">
-<h2>Drehungen um beliebige Winkel<a class="headerlink" href="#drehungen-um-beliebige-winkel" title="Link to this heading">#</a></h2>
-<p>Nun können wir auch für jeden anderen Drehwinkel <span class="math notranslate nohighlight">\(\varphi\)</span> die passende Zahl angeben. Drehen wir <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> um <span class="math notranslate nohighlight">\(\varphi\)</span>, dann zeigt er auf den Punkt <span class="math notranslate nohighlight">\((\cos\varphi\,|\,\sin\varphi)\)</span> des Einheitskreises. Mit <a class="reference internal" href="#equation-chap03sec03-komplexe-zahl">(3.24)</a> ist das</p>
-<div class="math notranslate nohighlight" id="equation-chap03sec03-drehzahl">
-<span class="eqno">(3.25)<a class="headerlink" href="#equation-chap03sec03-drehzahl" title="Link to this equation">#</a></span>\[\mathbf{R}(\varphi)\cdot\vec{e}_1=\cos\varphi\cdot\vec{e}_1+\sin\varphi\cdot\vec{e}_2=(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\vec{e}_1.\]</div>
-<p>Für den zweiten Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_2=\mathrm{i}\cdot\vec{e}_1\)</span> erhalten wir mit <a class="reference internal" href="#equation-chap03sec03-i-quadrat">(3.20)</a></p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec03-16">
-<span class="eqno">(3.26)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec03-16" title="Link to this equation">#</a></span>\[(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\mathrm{i}\cdot\vec{e}_1=(-\sin\varphi+\mathrm{i}\,\cos\varphi)\cdot\vec{e}_1=-\sin\varphi\cdot\vec{e}_1+\cos\varphi\cdot\vec{e}_2.\]</div>
-<p>Das ist der Vektor zum Punkt <span class="math notranslate nohighlight">\((-\sin\varphi\,|\,\cos\varphi)\)</span>, also genau die zweite Spalte der Drehmatrix <a class="reference internal" href="chapter03_sec02.html#equation-chap03sec02-drehmatrix">(3.7)</a>. Die Skalarmultiplikation mit <span class="math notranslate nohighlight">\(\cos\varphi+\mathrm{i}\,\sin\varphi\)</span> bildet also beide Einheitsvektoren genauso ab wie die Drehmatrix <span class="math notranslate nohighlight">\(\mathbf{R}(\varphi)\)</span>. Nach dem Merksatz aus Abschnitt 3.1 ist sie deshalb dieselbe Abbildung.</p>
-<div class="admonition-merke-drehen-heiszt-multiplizieren admonition">
-<p class="admonition-title">Merke: Drehen heißt Multiplizieren</p>
-<p>Die Skalarmultiplikation mit der Zahl <span class="math notranslate nohighlight">\(\cos\varphi+\mathrm{i}\,\sin\varphi\)</span> dreht jeden Vektor der Ebene um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>.</p>
-</div>
-<p>Für <span class="math notranslate nohighlight">\(\varphi=\pi\)</span> ist das die Zahl <span class="math notranslate nohighlight">\(\cos\pi+\mathrm{i}\,\sin\pi=-1\)</span>, und für <span class="math notranslate nohighlight">\(\varphi=\tfrac{\pi}{2}\)</span> die Zahl <span class="math notranslate nohighlight">\(\cos\tfrac{\pi}{2}+\mathrm{i}\,\sin\tfrac{\pi}{2}=\mathrm{i}\)</span>. Damit haben wir für jeden Drehwinkel eine Zahl gefunden, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.</p>
-</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -568,30 +513,21 @@
         <p class="prev-next-title">3.2 Drehmatrix und Skalarmultiplikation</p>
       </div>
     </a>
+    <a class="right-next"
+       href="chapter03_sec04.html"
+       title="Nächste Seite">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">weiter</p>
+        <p class="prev-next-title">3.4 Die imaginäre Einheit</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
 </div>
                 </footer>
               
             </div>
             
             
-              
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
-                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
-
-
-  <div class="sidebar-secondary-item"><div
-    id="pst-page-navigation-heading-2"
-    class="page-toc tocsection onthispage">
-    <i class="fa-solid fa-list"></i> Inhalt
-  </div>
-  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
-    <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#die-imaginare-einheit">Die imaginäre Einheit</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#drehungen-um-beliebige-winkel">Drehungen um beliebige Winkel</a></li>
-</ul>
-  </nav></div>
-
-</div></div>
               
             
           </div>
