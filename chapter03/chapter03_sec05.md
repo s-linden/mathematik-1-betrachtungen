@@ -1,10 +1,19 @@
 # 3.5 Drehungen um beliebige Winkel
 
-Nun können wir auch für jeden anderen Drehwinkel $\varphi$ die passende Zahl angeben. Drehen wir $\vec{e}_1$ um $\varphi$, dann zeigt er auf den Punkt $(\cos\varphi\,|\,\sin\varphi)$ des Einheitskreises. Mit {eq}`chap03sec04_komplexe_zahl` ist das
+Nun können wir auch für jeden anderen Drehwinkel $\varphi$ die passende Zahl angeben. Drehen wir $\vec{e}_1$ um $\varphi$, dann zeigt er auf den Punkt $(\cos\varphi\,|\,\sin\varphi)$ des Einheitskreises ({numref}`Abb. %s <drehzahl_einheitskreis>`). Denn im rechtwinkligen Dreieck mit der Hypotenuse $1$ ist die Ankathete des Winkels $\varphi$ gleich $\cos\varphi$ und die Gegenkathete gleich $\sin\varphi$. Mit {eq}`chap03sec04_komplexe_zahl` ist das
 
 ```{math}
 :label: chap03sec05_drehzahl
 \mathbf{R}(\varphi)\cdot\vec{e}_1=\cos\varphi\cdot\vec{e}_1+\sin\varphi\cdot\vec{e}_2=(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\vec{e}_1.
+```
+
+```{figure} pics/drehzahl_einheitskreis.svg
+---
+width: 460px
+name: drehzahl_einheitskreis
+---
+Der Einheitskreis in der Gaußschen Zahlenebene. Die Multiplikation mit der Zahl $\cos\varphi+\mathrm{i}\,\sin\varphi$ dreht um den Winkel $\varphi$
+(Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
 Für den zweiten Einheitsvektor $\vec{e}_2=\mathrm{i}\cdot\vec{e}_1$ erhalten wir mit {eq}`chap03sec04_i_quadrat`
