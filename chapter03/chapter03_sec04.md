@@ -70,7 +70,7 @@ Wir wollen nun eine gemeinsame Operation finden, die beides vereint. Dazu führe
 
 ```{math}
 :label: chap03sec04_drehstreckung
-r\cdot\begin{pmatrix} \cos\varphi & -\sin\varphi \\ \sin\varphi & \cos\varphi \end{pmatrix}=\begin{pmatrix} a & -b \\ b & a \end{pmatrix}=a\cdot\mathbf{E}_{2}+b\cdot\mathbf{R}\qquad\text{mit}\qquad a=r\cdot\cos\varphi,\quad b=r\cdot\sin\varphi.
+r\cdot\begin{pmatrix} \cos\varphi & -\sin\varphi \\ \sin\varphi & \cos\varphi \end{pmatrix}=\begin{pmatrix} a & -b \\ b & a \end{pmatrix}=a\cdot\mathbf{E}_{2}+b\cdot\mathbf{R}.
 ```
 
-Eine solche Abbildung heißt **Drehstreckung**. Sie setzt sich aus nur zwei Bausteinen zusammen: der Einheitsmatrix $\mathbf{E}_{2}$, die nichts verändert, und der Vierteldrehung $\mathbf{R}$, für die $\mathbf{R}^2=(-1)\cdot\mathbf{E}_{2}$ gilt.
+Dabei ist $a=r\cdot\cos\varphi$ und $b=r\cdot\sin\varphi$. Eine solche Abbildung heißt **Drehstreckung**. Sie setzt sich aus nur zwei Bausteinen zusammen: der Einheitsmatrix $\mathbf{E}_{2}$, die nichts verändert, und der Vierteldrehung $\mathbf{R}$, für die $\mathbf{R}^2=(-1)\cdot\mathbf{E}_{2}$ gilt.
