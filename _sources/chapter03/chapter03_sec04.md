@@ -48,7 +48,7 @@ Was passiert, wenn wir die Vierteldrehung zweimal hintereinander ausführen? Zwe
 
 ```{math}
 :label: chap03sec04_r_quadrat
-\mathbf{R}^2=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=-\mathbf{E}_{2}.
+\mathbf{R}^2=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=(-1)\cdot\mathbf{E}_{2}.
 ```
 
 ```{figure} pics/vierteldrehung.svg
@@ -60,16 +60,18 @@ Die Vierteldrehung $\mathbf{R}$ dreht jeden Vektor um einen rechten Winkel. Zwei
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
-Die Matrix $-\mathbf{E}_{2}$ macht aus jedem Vektor $\vec{v}$ den Vektor $-\vec{v}$. Sie tut also mit der Ebene genau das, was die Multiplikation mit der Zahl $-1$ mit einem Vektor tut.
+Die Matrix $(-1)\cdot\mathbf{E}_{2}$ macht aus jedem Vektor $\vec{v}$ den Vektor $-\vec{v}$. Sie spiegelt die Ebene am Ursprung $\mathcal{O}$.
 
 ## Zahlen als Abbildungen
 
-Diesen Gedanken wollen wir ernst nehmen. Eine reelle Zahl $r$ ist natürlich keine Matrix, denn eine $(2\times 2)$-Matrix besteht aus vier Zahlen. Aber wir können darauf schauen, was die Zahl $r$ *tut*, wenn wir die Vektoren der Ebene mit ihr multiplizieren. Die Multiplikation mit $r$ streckt jeden Vektor um den Faktor $r$, in alle Richtungen gleich. Genau dasselbe bewirkt die Matrix $r\cdot\mathbf{E}_{2}$, denn es ist $(r\cdot\mathbf{E}_{2})\,\vec{x}=r\cdot\vec{x}$ für jeden Vektor $\vec{x}$. Die Multiplikation mit einer Zahl und die Matrix $r\cdot\mathbf{E}_{2}$ sind also dieselbe Abbildung. Zwei Zahlen nacheinander multiplizieren heißt dann, zwei solche Streckungen hintereinander auszuführen. Die Multiplikation mit $-1$ ist die Abbildung $-\mathbf{E}_{2}$, und die ist, wie wir gesehen haben, eine halbe Drehung.
+Wir haben in diesem Kapitel gesehen, dass sich Streckungen, Scherungen, Spiegelungen und Drehungen alle als Multiplikation mit einer Matrix schreiben lassen. Wir wollen nun konsequent sein und *alle* Transformationen von Vektoren als Matrixmultiplikationen auffassen, auch die Multiplikation eines Vektors mit einer Zahl. Multiplizieren wir einen Vektor mit einer reellen Zahl $r$, dann strecken wir ihn um den Faktor $r$, in alle Richtungen gleich. Dieselbe Abbildung beschreibt die Matrix $r\cdot\mathbf{E}_{2}$, denn es ist $(r\cdot\mathbf{E}_{2})\,\vec{x}=r\cdot\vec{x}$ für jeden Vektor $\vec{x}$. Die Spiegelung am Ursprung fassen wir also nicht mehr als Multiplikation mit $-1$ auf, sondern als Abbildung $(-1)\cdot\mathbf{E}_{2}$. Und zwei Zahlen nacheinander zu multiplizieren heißt, die zugehörigen Abbildungen hintereinander auszuführen: $(r\cdot\mathbf{E}_{2})(s\cdot\mathbf{E}_{2})=(r\cdot s)\cdot\mathbf{E}_{2}$.
 
-Nun fragen wir: Gibt es eine Zahl, die mit sich selbst multipliziert $-1$ ergibt? Unter den reellen Zahlen gibt es keine, denn das Quadrat einer reellen Zahl ist nie negativ. Aber wenn wir wieder nur darauf schauen, was die Multiplikation *tut*, gibt es eine Antwort: Wir suchen eine Abbildung, die zweimal hintereinander ausgeführt dasselbe bewirkt wie die Multiplikation mit $-1$, also eine halbe Drehung. Das ist die Vierteldrehung $\mathbf{R}$, denn nach Gleichung {eq}`chap03sec04_r_quadrat` ist $\mathbf{R}^2=-\mathbf{E}_{2}$.
+So gesehen beschreibt jede reelle Zahl $r$ eine Abbildung, nämlich $r\cdot\mathbf{E}_{2}$. Gelingt uns auf diese Weise auch die Vierteldrehung? Mit welcher Zahl $r$ ist $r\cdot\mathbf{E}_{2}=\mathbf{R}$? Mit keiner reellen Zahl. Die Matrix $r\cdot\mathbf{E}_{2}$ streckt alle Vektoren gleich und lässt deshalb jede Richtung unverändert, während die Vierteldrehung keine einzige Richtung festhält.
 
-```{admonition} Merke: Die Vierteldrehung ist eine „Wurzel aus −1“
-Die Multiplikation mit $-1$ ist eine halbe Drehung der Ebene. Die Vierteldrehung $\mathbf{R}$ ergibt zweimal angewendet eine halbe Drehung. In diesem Sinn ist $\mathbf{R}$ eine Wurzel aus $-1$.
+Wir wissen aber, was eine solche Zahl können müsste. Zweimal hintereinander ausgeführt ergibt die Vierteldrehung nach Gleichung {eq}`chap03sec04_r_quadrat` die Abbildung $(-1)\cdot\mathbf{E}_{2}$, und die gehört zur Zahl $-1$. Die gesuchte Zahl müsste also mit sich selbst multipliziert $-1$ ergeben. Eine reelle Zahl mit dieser Eigenschaft gibt es nicht, denn das Quadrat einer reellen Zahl ist nie negativ. Die Abbildung, die eine solche Zahl beschreiben würde, gibt es aber sehr wohl: die Vierteldrehung.
+
+```{admonition} Merke: Die Vierteldrehung verlangt eine „Wurzel aus −1“
+Jede reelle Zahl $r$ beschreibt eine Streckung $r\cdot\mathbf{E}_{2}$. Die Vierteldrehung $\mathbf{R}$ ist keine Streckung, aber zweimal angewendet ergibt sie $(-1)\cdot\mathbf{E}_{2}$. Eine Zahl, die die Vierteldrehung beschreibt, müsste deshalb mit sich selbst multipliziert $-1$ ergeben.
 ```
 
-(Auch die Vierteldrehung in die andere Richtung, also im Uhrzeigersinn, ergibt zweimal angewendet eine halbe Drehung. Ihre Matrix ist $-\mathbf{R}$, und auch für sie gilt $(-\mathbf{R})^2=-\mathbf{E}_{2}$. Es gibt also zwei solche Wurzeln, so wie $2$ und $-2$ beide Wurzeln aus $4$ sind.)
+(Auch die Vierteldrehung in die andere Richtung, also im Uhrzeigersinn, ergibt zweimal angewendet $(-1)\cdot\mathbf{E}_{2}$. Ihre Matrix ist $-\mathbf{R}$, und auch für sie gilt $(-\mathbf{R})^2=(-1)\cdot\mathbf{E}_{2}$. Es gibt also zwei solche „Wurzeln“, so wie $2$ und $-2$ beide Wurzeln aus $4$ sind.)
