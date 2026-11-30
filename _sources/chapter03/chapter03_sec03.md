@@ -78,7 +78,7 @@ Das Quadrat einer reellen Zahl ist aber nie negativ.
 
 ## Die imaginäre Einheit
 
-Wir brauchen also eine neue Zahl. Wir nennen sie $\mathrm{i}$, die **imaginäre Einheit**, und verlangen
+Keine reelle Zahl hat die Eigenschaft {eq}`chap03sec03_s_quadrat`. Aber *stellen wir uns doch mal eine Zahl vor*, die diese Eigenschaft hat. Wir nennen sie eine **imaginäre Einheit**. Wir kürzen sie daher mit dem Buchstaben $\mathrm{i}$ ab und können also schreiben:
 
 ```{math}
 :label: chap03sec03_i_quadrat
