@@ -1,4 +1,4 @@
-"""Abbildungen zu Kapitel 3 „Drehen durch Multiplizieren“ (Abb. 3.1 Einheitsquadrat, 3.2 halbe Drehung, 3.3 Vierteldrehung, 3.4 Zahlenebene).
+"""Abbildungen zu Kapitel 3 „Drehen durch Multiplizieren“ (Einheitsquadrat, gedrehte Einheitsvektoren, halbe Drehung, zweimal Vierteldrehung, Zahlenebene).
 Stil wie Kapitel 2: Achsen hellgrau mit den Namen 1 und 2, Ursprung O, STIX-Schrift.
 Bild des ersten Einheitsvektors (erste Spalte) blau, Bild des zweiten (zweite Spalte) rot.
 Aufruf: python3 matrizen_abbildungen.py"""
@@ -120,33 +120,30 @@ ax.text(-v[0] + 0.1, -v[1] + 0.02, r"$\mathbf{R}(\pi)\,\vec{v}=-\vec{v}$", color
 fig.savefig(os.path.join(ORDNER, "halbdrehung.svg"), transparent=True)
 
 
-# Abb. 3.3: Vierteldrehung am Einheitskreis: e1, R e1, R^2 e1 = -e1, R^3 e1
+# Abb.: Vektor v aus der halben Drehung zweimal um pi/2 gedreht
+GRUEN = "#2E7D32"
 fig = plt.figure(figsize=(6.0, 5.4))
 ax = fig.add_axes([0, 0, 1, 1])
 achsen(ax, (-1.75, 1.75), (-1.45, 1.55))
 t = np.linspace(0, 2 * np.pi, 400)
 ax.plot(np.cos(t), np.sin(t), "k", lw=0.8, ls=(0, (4, 3)))
-punkte = [(1, 0), (0, 1), (-1, 0), (0, -1)]
-namen = [r"$\vec{e}_1$", r"$\mathbf{R}(\pi/2)\,\vec{e}_1$", r"$\mathbf{R}^2(\pi/2)\,\vec{e}_1=-\vec{e}_1$", r"$\mathbf{R}^3(\pi/2)\,\vec{e}_1$"]
-koord = [r"$(1|0)$", r"$(0|1)$", r"$({-1}|0)$", r"$(0|{-1})$"]
-for k, (P, n, kd) in enumerate(zip(punkte, namen, koord)):
-    pfeil(ax, P, "k" if k == 0 else DGRAU, lw=1.6)
-    ax.plot(*P, "o", ms=5, mfc="white", mec="k", zorder=6)
-    if k == 0:
-        ax.text(0.5, 0.06, n, ha="center", va="bottom"); ax.text(1.06, 0.06, kd, ha="left", va="bottom", fontsize=13, color=GRAU)
-    elif k == 1:
-        ax.text(0.06, 0.5, n, ha="left", va="center"); ax.text(0.06, 1.08, kd, ha="left", va="bottom", fontsize=13, color=GRAU)
-    elif k == 2:
-        ax.text(-0.5, 0.06, n, ha="center", va="bottom"); ax.text(-1.06, -0.06, kd, ha="right", va="top", fontsize=13, color=GRAU)
-    else:
-        ax.text(0.06, -0.5, n, ha="left", va="center"); ax.text(0.06, -1.08, kd, ha="left", va="top", fontsize=13, color=GRAU)
-    a = k * np.pi / 2
-    bog = np.linspace(a + 0.2, a + np.pi / 2 - 0.2, 40)
-    ax.plot(1.22 * np.cos(bog), 1.22 * np.sin(bog), color=GRAU, lw=0.9)
-    ende = a + np.pi / 2 - 0.2
-    P2 = 1.22 * np.array([np.cos(ende), np.sin(ende)]); T = np.array([-np.sin(ende), np.cos(ende)])
-    ax.add_patch(FancyArrowPatch(P2 - 0.05 * T, P2, arrowstyle="->", mutation_scale=9, color=GRAU, lw=0.9))
-fig.savefig(os.path.join(ORDNER, "vierteldrehung.svg"), transparent=True)
+w = np.radians(55); r = 0.85
+for k, (name, ha, va, dx, dy) in enumerate([(r"$\vec{v}$", "left", "bottom", 0.05, 0.02),
+                                            (r"$\vec{v}\,'=\mathbf{R}(\pi/2)\,\vec{v}$", "right", "bottom", -0.05, 0.02),
+                                            (r"$\mathbf{R}^2(\pi/2)\,\vec{v}=-\vec{v}$", "left", "top", 0.08, 0.0)]):
+    a = w + k * np.pi / 2
+    P = r * np.array([np.cos(a), np.sin(a)])
+    pfeil(ax, P, GRUEN, lw=1.6)
+    ax.text(P[0] + dx, P[1] + dy, name, color=GRUEN, ha=ha, va=va)
+    if k < 2:
+        bog = np.linspace(a + 0.15, a + np.pi / 2 - 0.15, 40)
+        ax.plot(0.5 * np.cos(bog), 0.5 * np.sin(bog), color=GRAU, lw=0.9)
+        ende = a + np.pi / 2 - 0.15
+        P2 = 0.5 * np.array([np.cos(ende), np.sin(ende)]); T = np.array([-np.sin(ende), np.cos(ende)])
+        ax.add_patch(FancyArrowPatch(P2 - 0.04 * T, P2, arrowstyle="->", mutation_scale=9, color=GRAU, lw=0.9))
+        m = a + np.pi / 4
+        ax.text(0.68 * np.cos(m), 0.68 * np.sin(m), r"$\pi/2$", color=GRAU, ha="center", va="center", fontsize=13)
+fig.savefig(os.path.join(ORDNER, "zweimal_viertel.svg"), transparent=True)
 
 # Abb. 3.4: Gaußsche Zahlenebene mit Einheitskreis: 1, i, -1, -i und cos(phi) + i sin(phi)
 ROT2, BLAU2 = "#C62828", "#1565C0"
