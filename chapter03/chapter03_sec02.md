@@ -1,6 +1,6 @@
 # 3.2 Drehmatrix und Skalarmultiplikation
 
-Wir drehen nun die Punkte des Einheitskreises um den Ursprung $\mathcal{O}$. Einen Vektor der Ebene drehen wir um den Winkel $\varphi$, indem wir ihn mit der Drehmatrix
+Einen Vektor der Ebene drehen wir um den Winkel $\varphi$, indem wir ihn mit der Drehmatrix
 
 ```{math}
 :label: chap03sec02_drehmatrix
