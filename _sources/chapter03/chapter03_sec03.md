@@ -21,42 +21,50 @@ Wir wollen als Erstes den Fall anschauen, dass wir um $\tfrac{\pi}{2}$ drehen. D
 \mathbf{R}\!\left(\tfrac{\pi}{2}\right)=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}.
 ```
 
-Wir wenden sie auf den Punkt $(1|0)$ des Einheitskreises an, dann auf das Ergebnis, das wir erhalten, und so weiter, bis wir wieder bei $(1|0)$ angekommen sind:
-
-$$\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\begin{pmatrix} 1 \\ 0 \end{pmatrix}=\begin{pmatrix} 0 \\ 1 \end{pmatrix},\qquad\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\begin{pmatrix} 0 \\ 1 \end{pmatrix}=\begin{pmatrix} -1 \\ 0 \end{pmatrix},$$
-
-$$\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\begin{pmatrix} -1 \\ 0 \end{pmatrix}=\begin{pmatrix} 0 \\ -1 \end{pmatrix},\qquad\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\begin{pmatrix} 0 \\ -1 \end{pmatrix}=\begin{pmatrix} 1 \\ 0 \end{pmatrix}.$$
-
-Mit jeder Vierteldrehung wandert der Punkt einen Viertelkreis weiter ({numref}`Abb. %s <vierteldrehung>`). Nach zwei Vierteldrehungen ist er bei $(-1|0)$, nach vier Vierteldrehungen wieder am Ausgangspunkt.
-
-```{figure} pics/vierteldrehung.svg
----
-width: 420px
-name: vierteldrehung
----
-Die Vierteldrehung $\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$ am Einheitskreis: Zweimal angewendet, zeigt der Einheitsvektor $\vec{e}_1$ in die entgegengesetzte Richtung
-(Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
-```
-
-Das gilt natürlich auch für jeden Vektor $\vec{v}$. Die zweimalige Anwendung der Drehmatrix $\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$ entspricht also einer Drehung um $\pi$:
+Multiplizieren wir $\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$ mit einem Vektor $\vec{v}$, so erhalten wir den um $90^\circ$ gedrehten Vektor $\vec{v}\,'$:
 
 ```{math}
-:label: chap03sec03_zweimal
-\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\left(\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}\right)=\mathbf{R}^2\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}=-\vec{v}.
+:label: chap03sec03_v_strich
+\vec{v}\,'=\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}.
 ```
 
-Nach {eq}`chap03sec03_skalar_als_matrix` suchen wir also nach einer Zahl $s$ mit
+Wir suchen jetzt eine Zahl, deren Skalarmultiplikation mit einem Vektor einer Drehung um $\tfrac{\pi}{2}$ entspricht. Wir suchen also eine Zahl $s$ mit
 
 ```{math}
 :label: chap03sec03_s_gesucht
-\mathbf{R}\!\left(\tfrac{\pi}{2}\right)=s\cdot\mathbf{E}_{2}.
+\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}=s\cdot\mathbf{E}_{2}\cdot\vec{v}.
 ```
 
-Zweimal angewendet ergibt das $\mathbf{R}^2\!\left(\tfrac{\pi}{2}\right)=(s\cdot\mathbf{E}_{2})\cdot(s\cdot\mathbf{E}_{2})=s^2\cdot\mathbf{E}_{2}$. In Komponenten lautet dies, weil $\mathbf{R}^2\!\left(\tfrac{\pi}{2}\right)=\mathbf{R}(\pi)$ ist:
+Dazu führen wir die Drehung um $\tfrac{\pi}{2}$ auf etwas zurück, das wir schon kennen: Wenn wir den Vektor $\vec{v}\,'$ nochmal um $\tfrac{\pi}{2}$ drehen, erhalten wir insgesamt eine Drehung um $\pi$ und also $-\vec{v}$ ({numref}`Abb. %s <zweimal_viertel>`).
+
+```{figure} pics/zweimal_viertel.svg
+---
+width: 420px
+name: zweimal_viertel
+---
+Der Vektor $\vec{v}$ aus {numref}`Abb. %s <halbdrehung>` wird zweimal um $\tfrac{\pi}{2}$ gedreht und zeigt danach in die entgegengesetzte Richtung
+(Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
+```
+
+Die zweimalige Ausführung der Multiplikation mit $\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$ schreiben wir so:
 
 ```{math}
-:label: chap03sec03_komponenten
-\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=\begin{pmatrix} s^2 & 0 \\ 0 & s^2 \end{pmatrix}.
+:label: chap03sec03_zweimal
+\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}=\mathbf{R}^2\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}.
+```
+
+Die Drehung um $\pi$ können wir statt mit der Drehmatrix $\mathbf{R}(\pi)$ auch darstellen mit dem Quadrat der Drehmatrix $\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$:
+
+```{math}
+:label: chap03sec03_r_pi_quadrat
+\mathbf{R}(\pi)\cdot\vec{v}=\mathbf{R}^2\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}.
+```
+
+Die linke Seite dieser Gleichung können wir aber mit {eq}`chap03sec03_minus_eins` ersetzen durch $(-1)\cdot\mathbf{E}_{2}\cdot\vec{v}$. Und die rechte Seite können wir nach {eq}`chap03sec03_s_gesucht` ersetzen durch $s^2\cdot\mathbf{E}_{2}^2\cdot\vec{v}$:
+
+```{math}
+:label: chap03sec03_vergleich
+(-1)\cdot\mathbf{E}_{2}\cdot\vec{v}=s^2\cdot\mathbf{E}_{2}^2\cdot\vec{v}.
 ```
 
 Die Zahl, deren Skalarmultiplikation einer Drehung um $\tfrac{\pi}{2}$ in der Ebene entspricht, hat also die Eigenschaft
@@ -81,7 +89,7 @@ Wo liegt diese Zahl? Die reellen Zahlen liegen auf der $1$-Achse, die Zahl $1$ i
 
 $$\mathrm{i}\cdot\mathrm{i}=-1,\qquad\mathrm{i}\cdot(-1)=-\mathrm{i},\qquad\mathrm{i}\cdot(-\mathrm{i})=-\mathrm{i}^2=1.$$
 
-Das sind genau die vier Punkte aus {numref}`Abb. %s <vierteldrehung>`. Die $1$-Achse heißt nun **reelle Achse**, die $2$-Achse **imaginäre Achse**, und die Ebene heißt **Gaußsche Zahlenebene**. Jeder Punkt $(a|b)$ ist darin die **komplexe Zahl** $a+b\,\mathrm{i}$.
+Mit jeder Multiplikation mit $\mathrm{i}$ wandert der Punkt einen Viertelkreis weiter, über $\mathrm{i}$, $-1$ und $-\mathrm{i}$ zurück zu $1$ ({numref}`Abb. %s <zahlenebene_einheitskreis>`). Die $1$-Achse heißt nun **reelle Achse**, die $2$-Achse **imaginäre Achse**, und die Ebene heißt **Gaußsche Zahlenebene**. Jeder Punkt $(a|b)$ ist darin die **komplexe Zahl** $a+b\,\mathrm{i}$.
 
 ## Drehungen um beliebige Winkel
 
