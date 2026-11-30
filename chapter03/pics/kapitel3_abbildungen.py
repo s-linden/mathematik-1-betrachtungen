@@ -127,7 +127,7 @@ achsen(ax, (-1.75, 1.75), (-1.45, 1.55))
 t = np.linspace(0, 2 * np.pi, 400)
 ax.plot(np.cos(t), np.sin(t), "k", lw=0.8, ls=(0, (4, 3)))
 punkte = [(1, 0), (0, 1), (-1, 0), (0, -1)]
-namen = [r"$\vec{e}_1$", r"$\mathbf{R}(\pi/2)\,\vec{e}_1$", r"$\mathbf{R}(\pi/2)^2\vec{e}_1=-\vec{e}_1$", r"$\mathbf{R}(\pi/2)^3\vec{e}_1$"]
+namen = [r"$\vec{e}_1$", r"$\mathbf{R}(\pi/2)\,\vec{e}_1$", r"$\mathbf{R}^2(\pi/2)\,\vec{e}_1=-\vec{e}_1$", r"$\mathbf{R}^3(\pi/2)\,\vec{e}_1$"]
 koord = [r"$(1|0)$", r"$(0|1)$", r"$({-1}|0)$", r"$(0|{-1})$"]
 for k, (P, n, kd) in enumerate(zip(punkte, namen, koord)):
     pfeil(ax, P, "k" if k == 0 else DGRAU, lw=1.6)

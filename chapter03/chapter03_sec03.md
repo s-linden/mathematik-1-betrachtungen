@@ -4,7 +4,7 @@ Die Verbindung zwischen der Skalarmultiplikation {eq}`chap03sec02_skalarmultipli
 
 ```{math}
 :label: chap03sec03_skalar_als_matrix
-s\cdot\vec{x}=s\cdot\mathbf{E}_{2}\,\vec{x}.
+s\cdot\vec{x}=\left(s\cdot\mathbf{E}_{2}\right)\cdot\vec{x}.
 ```
 
 Für $s=-1$ ist die Skalarmultiplikation also die Multiplikation mit der Matrix
@@ -14,13 +14,14 @@ Für $s=-1$ ist die Skalarmultiplikation also die Multiplikation mit der Matrix
 (-1)\cdot\mathbf{E}_{2}=(-1)\cdot\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=\mathbf{R}(\pi).
 ```
 
-## Zwei Vierteldrehungen
+Wir wollen als Erstes den Fall anschauen, dass wir um $\tfrac{\pi}{2}$ drehen. Diese Drehung erhalten wir mit der Drehmatrix
 
-Die Drehung um $180^\circ$ können wir in zwei Drehungen um $90^\circ$ zerlegen. Für $\varphi=\tfrac{\pi}{2}$ erhalten wir aus der Drehmatrix {eq}`chap03sec02_drehmatrix` die Vierteldrehung
+```{math}
+:label: chap03sec03_r_pi_halbe
+\mathbf{R}\!\left(\tfrac{\pi}{2}\right)=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}.
+```
 
-$$\mathbf{R}\!\left(\tfrac{\pi}{2}\right)=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}.$$
-
-Wir wenden sie immer wieder auf den Punkt $(1|0)$ des Einheitskreises an:
+Wir wenden sie auf den Punkt $(1|0)$ des Einheitskreises an, dann auf das Ergebnis, das wir erhalten, und so weiter, bis wir wieder bei $(1|0)$ angekommen sind:
 
 $$\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\begin{pmatrix} 1 \\ 0 \end{pmatrix}=\begin{pmatrix} 0 \\ 1 \end{pmatrix},\qquad\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\begin{pmatrix} 0 \\ 1 \end{pmatrix}=\begin{pmatrix} -1 \\ 0 \end{pmatrix},$$
 
@@ -37,24 +38,35 @@ Die Vierteldrehung $\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$ am Einheitskreis: Z
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
-Das gilt für jeden Vektor, denn
+Das gilt natürlich auch für jeden Vektor $\vec{v}$. Die zweimalige Anwendung der Drehmatrix $\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$ entspricht also einer Drehung um $\pi$:
 
 ```{math}
-:label: chap03sec03_r_quadrat
-\mathbf{R}\!\left(\tfrac{\pi}{2}\right)^2=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=\mathbf{R}(\pi)=(-1)\cdot\mathbf{E}_{2}.
+:label: chap03sec03_zweimal
+\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\left(\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}\right)=\mathbf{R}^2\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}=-\vec{v}.
 ```
 
-## Eine Zahl für die Vierteldrehung
+Nach {eq}`chap03sec03_skalar_als_matrix` suchen wir also nach einer Zahl $s$ mit
 
-Nun suchen wir eine Zahl $q$, deren Skalarmultiplikation einen Vektor um $90^\circ$ dreht. Es müsste also $q\cdot\mathbf{E}_{2}=\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$ gelten. Zwei Hinweise zeigen uns, dass $q$ keine reelle Zahl sein kann.
+```{math}
+:label: chap03sec03_s_gesucht
+\mathbf{R}\!\left(\tfrac{\pi}{2}\right)=s\cdot\mathbf{E}_{2}.
+```
 
-Erstens: Die Matrix $q\cdot\mathbf{E}_{2}=\begin{pmatrix} q & 0 \\ 0 & q \end{pmatrix}$ bildet den Punkt $(1|0)$ auf den Punkt $(q|0)$ ab, und der liegt auf der $1$-Achse. Reelle Zahlen strecken, stauchen oder spiegeln einen Vektor, aber sie drehen ihn nicht aus seiner Geraden durch den Ursprung heraus.
+Zweimal angewendet ergibt das $\mathbf{R}^2\!\left(\tfrac{\pi}{2}\right)=(s\cdot\mathbf{E}_{2})\cdot(s\cdot\mathbf{E}_{2})=s^2\cdot\mathbf{E}_{2}$. In Komponenten lautet dies, weil $\mathbf{R}^2\!\left(\tfrac{\pi}{2}\right)=\mathbf{R}(\pi)$ ist:
 
-Zweitens: Zwei Vierteldrehungen ergeben nach Gleichung {eq}`chap03sec03_r_quadrat` die Skalarmultiplikation mit $-1$. Wegen $(q\cdot\mathbf{E}_{2})\,(q\cdot\mathbf{E}_{2})=(q\cdot q)\cdot\mathbf{E}_{2}$ müsste für die gesuchte Zahl also
+```{math}
+:label: chap03sec03_komponenten
+\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=\begin{pmatrix} s^2 & 0 \\ 0 & s^2 \end{pmatrix}.
+```
 
-$$q\cdot q=-1$$
+Die Zahl, deren Skalarmultiplikation einer Drehung um $\tfrac{\pi}{2}$ in der Ebene entspricht, hat also die Eigenschaft
 
-gelten. Das Quadrat einer reellen Zahl ist aber nie negativ.
+```{math}
+:label: chap03sec03_s_quadrat
+s^2=-1.
+```
+
+Das Quadrat einer reellen Zahl ist aber nie negativ.
 
 ## Die imaginäre Einheit
 
