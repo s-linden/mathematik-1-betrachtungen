@@ -1,4 +1,4 @@
-"""Abbildungen zu Kapitel 3 „Drehen durch Multiplizieren“ (Abb. 3.1 Einheitsquadrat, Abb. 3.2 Vierteldrehung).
+"""Abbildungen zu Kapitel 3 „Drehen durch Multiplizieren“ (Abb. 3.1 Einheitsquadrat, 3.2 halbe Drehung, 3.3 Vierteldrehung, 3.4 Zahlenebene).
 Stil wie Kapitel 2: Achsen hellgrau mit den Namen 1 und 2, Ursprung O, STIX-Schrift.
 Bild des ersten Einheitsvektors (erste Spalte) blau, Bild des zweiten (zweite Spalte) rot.
 Aufruf: python3 matrizen_abbildungen.py"""
@@ -62,7 +62,30 @@ ax.text(2.08, 1.0, r"$\mathbf{A}\,\vec{e}_1$", color=BLAU, ha="left", va="center
 ax.text(-1.08, 1.05, r"$\mathbf{A}\,\vec{e}_2$", color=ROT, ha="right", va="bottom")
 fig.savefig(os.path.join(ORDNER, "einheitsquadrat_bild.svg"), transparent=True)
 
-# Abb. 3.2: Vierteldrehung am Einheitskreis: e1, R e1, R^2 e1 = -e1, R^3 e1
+# Abb. 3.2: Halbe Drehung R(pi) am Einheitskreis: e1 -> -e1
+fig = plt.figure(figsize=(6.0, 5.4))
+ax = fig.add_axes([0, 0, 1, 1])
+achsen(ax, (-1.75, 1.75), (-1.45, 1.55))
+t = np.linspace(0, 2 * np.pi, 400)
+ax.plot(np.cos(t), np.sin(t), "k", lw=0.8, ls=(0, (4, 3)))
+pfeil(ax, (1, 0), "k", lw=1.6)
+pfeil(ax, (-1, 0), DGRAU, lw=1.6)
+for P in [(1, 0), (-1, 0)]:
+    ax.plot(*P, "o", ms=5, mfc="white", mec="k", zorder=6)
+ax.text(0.5, 0.06, r"$\vec{e}_1$", ha="center", va="bottom")
+ax.text(1.06, 0.06, r"$(1|0)$", ha="left", va="bottom", fontsize=13, color=GRAU)
+ax.text(-0.5, 0.06, r"$\mathbf{R}(\pi)\,\vec{e}_1=-\vec{e}_1$", ha="center", va="bottom")
+ax.text(-1.06, -0.06, r"$({-1}|0)$", ha="right", va="top", fontsize=13, color=GRAU)
+bog = np.linspace(0.2, np.pi - 0.2, 80)
+ax.plot(1.22 * np.cos(bog), 1.22 * np.sin(bog), color=GRAU, lw=0.9)
+ende = np.pi - 0.2
+P2 = 1.22 * np.array([np.cos(ende), np.sin(ende)]); T = np.array([-np.sin(ende), np.cos(ende)])
+ax.add_patch(FancyArrowPatch(P2 - 0.05 * T, P2, arrowstyle="->", mutation_scale=9, color=GRAU, lw=0.9))
+ax.text(1.32 * np.cos(1.1), 1.32 * np.sin(1.1), r"$\pi$", color=GRAU, ha="left", va="bottom")
+fig.savefig(os.path.join(ORDNER, "halbdrehung.svg"), transparent=True)
+
+
+# Abb. 3.3: Vierteldrehung am Einheitskreis: e1, R e1, R^2 e1 = -e1, R^3 e1
 fig = plt.figure(figsize=(6.0, 5.4))
 ax = fig.add_axes([0, 0, 1, 1])
 achsen(ax, (-1.75, 1.75), (-1.45, 1.55))
@@ -90,7 +113,7 @@ for k, (P, n, kd) in enumerate(zip(punkte, namen, koord)):
     ax.add_patch(FancyArrowPatch(P2 - 0.05 * T, P2, arrowstyle="->", mutation_scale=9, color=GRAU, lw=0.9))
 fig.savefig(os.path.join(ORDNER, "vierteldrehung.svg"), transparent=True)
 
-# Abb. 3.3: Gaußsche Zahlenebene mit Einheitskreis: 1, i, -1, -i und cos(phi) + i sin(phi)
+# Abb. 3.4: Gaußsche Zahlenebene mit Einheitskreis: 1, i, -1, -i und cos(phi) + i sin(phi)
 ROT2, BLAU2 = "#C62828", "#1565C0"
 phi = np.radians(30)
 fig = plt.figure(figsize=(6.6, 5.4))
