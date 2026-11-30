@@ -11,14 +11,46 @@ Für $s=-1$ ist die Skalarmultiplikation also die Multiplikation mit der Matrix
 
 ```{math}
 :label: chap03sec03_minus_eins
-(-1)\cdot\mathbf{E}_{2}=(-1)\cdot\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=\mathbf{R}\!\left(\tfrac{\pi}{2}\right)^2.
+(-1)\cdot\mathbf{E}_{2}=(-1)\cdot\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=\mathbf{R}(\pi).
 ```
 
-Nun suchen wir eine Zahl $q$, deren Multiplikation einen Vektor um $90^\circ$ dreht. Es müsste also $q\cdot\mathbf{E}_{2}=\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$ gelten. Zwei Hinweise zeigen uns, dass $q$ keine reelle Zahl sein kann.
+## Zwei Vierteldrehungen
+
+Die Drehung um $180^\circ$ können wir in zwei Drehungen um $90^\circ$ zerlegen. Für $\varphi=\tfrac{\pi}{2}$ erhalten wir aus der Drehmatrix {eq}`chap03sec02_drehmatrix` die Vierteldrehung
+
+$$\mathbf{R}\!\left(\tfrac{\pi}{2}\right)=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}.$$
+
+Wir wenden sie immer wieder auf den Punkt $(1|0)$ des Einheitskreises an:
+
+$$\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\begin{pmatrix} 1 \\ 0 \end{pmatrix}=\begin{pmatrix} 0 \\ 1 \end{pmatrix},\qquad\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\begin{pmatrix} 0 \\ 1 \end{pmatrix}=\begin{pmatrix} -1 \\ 0 \end{pmatrix},$$
+
+$$\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\begin{pmatrix} -1 \\ 0 \end{pmatrix}=\begin{pmatrix} 0 \\ -1 \end{pmatrix},\qquad\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\begin{pmatrix} 0 \\ -1 \end{pmatrix}=\begin{pmatrix} 1 \\ 0 \end{pmatrix}.$$
+
+Mit jeder Vierteldrehung wandert der Punkt einen Viertelkreis weiter ({numref}`Abb. %s <vierteldrehung>`). Nach zwei Vierteldrehungen ist er bei $(-1|0)$, nach vier Vierteldrehungen wieder am Ausgangspunkt.
+
+```{figure} pics/vierteldrehung.svg
+---
+width: 420px
+name: vierteldrehung
+---
+Die Vierteldrehung $\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$ am Einheitskreis: Zweimal angewendet, zeigt der Einheitsvektor $\vec{e}_1$ in die entgegengesetzte Richtung
+(Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
+```
+
+Das gilt für jeden Vektor, denn
+
+```{math}
+:label: chap03sec03_r_quadrat
+\mathbf{R}\!\left(\tfrac{\pi}{2}\right)^2=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=\mathbf{R}(\pi)=(-1)\cdot\mathbf{E}_{2}.
+```
+
+## Eine Zahl für die Vierteldrehung
+
+Nun suchen wir eine Zahl $q$, deren Skalarmultiplikation einen Vektor um $90^\circ$ dreht. Es müsste also $q\cdot\mathbf{E}_{2}=\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$ gelten. Zwei Hinweise zeigen uns, dass $q$ keine reelle Zahl sein kann.
 
 Erstens: Die Matrix $q\cdot\mathbf{E}_{2}=\begin{pmatrix} q & 0 \\ 0 & q \end{pmatrix}$ bildet den Punkt $(1|0)$ auf den Punkt $(q|0)$ ab, und der liegt auf der $1$-Achse. Reelle Zahlen strecken, stauchen oder spiegeln einen Vektor, aber sie drehen ihn nicht aus seiner Geraden durch den Ursprung heraus.
 
-Zweitens: Zwei Vierteldrehungen ergeben nach Gleichung {eq}`chap03sec03_minus_eins` die Multiplikation mit $-1$. Wegen $(q\cdot\mathbf{E}_{2})\,(q\cdot\mathbf{E}_{2})=(q\cdot q)\cdot\mathbf{E}_{2}$ müsste für die gesuchte Zahl also
+Zweitens: Zwei Vierteldrehungen ergeben nach Gleichung {eq}`chap03sec03_r_quadrat` die Skalarmultiplikation mit $-1$. Wegen $(q\cdot\mathbf{E}_{2})\,(q\cdot\mathbf{E}_{2})=(q\cdot q)\cdot\mathbf{E}_{2}$ müsste für die gesuchte Zahl also
 
 $$q\cdot q=-1$$
 
