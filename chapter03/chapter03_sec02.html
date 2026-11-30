@@ -436,7 +436,7 @@
 <h1>3.2 Drehmatrix und Skalarmultiplikation<a class="headerlink" href="#drehmatrix-und-skalarmultiplikation" title="Link to this heading">#</a></h1>
 <p>Einen Vektor der Ebene drehen wir um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>, indem wir ihn mit der Drehmatrix</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec02-drehmatrix">
-<span class="eqno">(3.8)<a class="headerlink" href="#equation-chap03sec02-drehmatrix" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\varphi)=\begin{pmatrix} \cos\varphi &amp; -\sin\varphi \\ \sin\varphi &amp; \cos\varphi \end{pmatrix}\end{split}\]</div>
+<span class="eqno">(3.7)<a class="headerlink" href="#equation-chap03sec02-drehmatrix" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\varphi)=\begin{pmatrix} \cos\varphi &amp; -\sin\varphi \\ \sin\varphi &amp; \cos\varphi \end{pmatrix}\end{split}\]</div>
 <p>multiplizieren. Ihre Spalten lesen wir mit dem Merksatz aus Abschnitt 3.1 am Einheitskreis ab: Der Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> zeigt auf den Punkt <span class="math notranslate nohighlight">\((1|0)\)</span> des Einheitskreises. Nach der Drehung zeigt er auf den Punkt <span class="math notranslate nohighlight">\((\cos\varphi\,|\,\sin\varphi)\)</span>. Der Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_2\)</span> zeigt auf den Punkt <span class="math notranslate nohighlight">\((0|1)\)</span>. Nach der Drehung zeigt er auf den Punkt <span class="math notranslate nohighlight">\((-\sin\varphi\,|\,\cos\varphi)\)</span> (<a class="reference internal" href="#drehung-einheitsvektoren"><span class="std std-numref">Abb. 3.2</span></a>).</p>
 <figure class="align-default" id="drehung-einheitsvektoren">
 <a class="reference internal image-reference" href="../_images/drehung_einheitsvektoren.svg"><img alt="../_images/drehung_einheitsvektoren.svg" src="../_images/drehung_einheitsvektoren.svg" style="width: 460px;" />
@@ -448,13 +448,13 @@
 </figure>
 <p>Für <span class="math notranslate nohighlight">\(\varphi=\pi\)</span>, also für eine Drehung um <span class="math notranslate nohighlight">\(180^\circ\)</span>, erhalten wir wegen <span class="math notranslate nohighlight">\(\cos\pi=-1\)</span> und <span class="math notranslate nohighlight">\(\sin\pi=0\)</span> die Matrix</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec02-r-pi">
-<span class="eqno">(3.9)<a class="headerlink" href="#equation-chap03sec02-r-pi" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\pi)=\begin{pmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}.\end{split}\]</div>
+<span class="eqno">(3.8)<a class="headerlink" href="#equation-chap03sec02-r-pi" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\pi)=\begin{pmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}.\end{split}\]</div>
 <p>Sie dreht den Punkt <span class="math notranslate nohighlight">\((1|0)\)</span> des Einheitskreises einen halben Kreis weiter auf den Punkt <span class="math notranslate nohighlight">\((-1|0)\)</span>:</p>
 <div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec02-3">
-<span class="eqno">(3.10)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec02-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\pi)\begin{pmatrix} 1 \\ 0 \end{pmatrix}=\begin{pmatrix} -1 \\ 0 \end{pmatrix}.\end{split}\]</div>
+<span class="eqno">(3.9)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec02-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\pi)\begin{pmatrix} 1 \\ 0 \end{pmatrix}=\begin{pmatrix} -1 \\ 0 \end{pmatrix}.\end{split}\]</div>
 <p>Das gilt nicht nur für diesen Punkt. Die Drehung um <span class="math notranslate nohighlight">\(180^\circ\)</span> macht aus jedem Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> den Vektor <span class="math notranslate nohighlight">\(-\vec{v}\)</span>. Dasselbe erhalten wir aber auch ohne Matrix, nämlich durch die Skalarmultiplikation des Vektors mit der Zahl <span class="math notranslate nohighlight">\(-1\)</span>:</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec02-skalarmultiplikation">
-<span class="eqno">(3.11)<a class="headerlink" href="#equation-chap03sec02-skalarmultiplikation" title="Link to this equation">#</a></span>\[(-1)\cdot\vec{v}=-\vec{v}.\]</div>
+<span class="eqno">(3.10)<a class="headerlink" href="#equation-chap03sec02-skalarmultiplikation" title="Link to this equation">#</a></span>\[(-1)\cdot\vec{v}=-\vec{v}.\]</div>
 <p>Das zeigt <a class="reference internal" href="#halbdrehung"><span class="std std-numref">Abb. 3.3</span></a> für den Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> und einen beliebigen Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span>.</p>
 <figure class="align-default" id="halbdrehung">
 <a class="reference internal image-reference" href="../_images/halbdrehung.svg"><img alt="../_images/halbdrehung.svg" src="../_images/halbdrehung.svg" style="width: 420px;" />
