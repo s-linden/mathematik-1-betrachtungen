@@ -1,9 +1,34 @@
-# 3. Matrizen als Abbildungen
+# 3. Drehen durch Multiplizieren
 
-In der Mathematikvorlesung begegnen uns Matrizen zuerst als rechteckige Zahlenschemata. Wir schreiben die Koeffizienten eines linearen Gleichungssystems hinein, addieren und multiplizieren Matrizen nach festen Regeln und berechnen Determinanten, Inverse und Eigenwerte. Das sind wichtige Rechentechniken. Sie verraten aber noch nicht, was eine Matrix eigentlich *tut*.
+Einen Vektor der Ebene drehen wir um den Winkel $\varphi$, indem wir ihn mit der Drehmatrix
 
-In diesem Kapitel betrachten wir Matrizen deshalb von einer anderen Seite: als Abbildungen, die die Punkte der Ebene verschieben. Eine Matrix streckt, schert, spiegelt oder dreht die Ebene. Aus diesem Blickwinkel bekommen die bekannten Rechengrößen eine anschauliche Bedeutung. Die Determinante sagt uns, wie stark eine Matrix Flächen vergrößert oder verkleinert und ob sie die Ebene umklappt. Die Eigenvektoren zeigen uns die Richtungen, die eine Matrix unverändert lässt, und an ihnen erkennen wir, was die Symmetrie einer Matrix bedeutet.
+```{math}
+:label: chap03sec00_drehmatrix
+\mathbf{D}(\varphi)=\begin{pmatrix} \cos\varphi & -\sin\varphi \\ \sin\varphi & \cos\varphi \end{pmatrix}
+```
 
-Am Ende des Kapitels stoßen wir auf eine Matrix, deren Quadrat $-1$ ist. Sie beschreibt eine Drehung um einen Viertelkreis. Damit haben wir eine anschauliche Antwort auf eine Frage, die zunächst unlösbar scheint: Welche Zahl ergibt mit sich selbst multipliziert $-1$? Diese Antwort führt uns direkt zur imaginären Einheit und zur Gaußschen Zahlenebene.
+multiplizieren. Ihre Spalten können wir am Einheitskreis ablesen: Der Einheitsvektor in Richtung der $1$-Achse landet nach der Drehung auf dem Punkt $(\cos\varphi\,|\,\sin\varphi)$ des Einheitskreises, und der Einheitsvektor in Richtung der $2$-Achse landet auf dem Punkt $(-\sin\varphi\,|\,\cos\varphi)$.
 
-Wir beschränken uns in diesem Kapitel auf $(2\times 2)$-Matrizen, also auf Abbildungen der Ebene. Hier lässt sich alles zeichnen. Die Gedanken lassen sich aber ohne Weiteres auf den Raum und auf $(3\times 3)$-Matrizen übertragen.
+Für $\varphi=\tfrac{\pi}{2}$ erhalten wir die Vierteldrehung $\mathbf{R}=\mathbf{D}\!\left(\tfrac{\pi}{2}\right)$. Zweimal hintereinander angewendet dreht sie jeden Vektor um $180^\circ$ ({numref}`Abb. %s <vierteldrehung>`):
+
+```{math}
+:label: chap03sec00_r_quadrat
+\mathbf{R}^2=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}.
+```
+
+```{figure} pics/vierteldrehung.svg
+---
+width: 420px
+name: vierteldrehung
+---
+Die Vierteldrehung $\mathbf{R}$ dreht jeden Vektor um einen rechten Winkel. Zweimal angewendet, zeigt der Vektor in die entgegengesetzte Richtung: $\mathbf{R}^2\vec{v}=-\vec{v}$
+(Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
+```
+
+Die Drehung um $180^\circ$ macht aus jedem Vektor $\vec{v}$ den Vektor $-\vec{v}$. Dasselbe erhalten wir aber auch ohne Matrix, nämlich durch die Skalarmultiplikation des Vektors mit der Zahl $-1$:
+
+$$(-1)\cdot\vec{v}=-\vec{v}.$$
+
+Für die Drehung um $180^\circ$ gibt es also eine Zahl, deren Multiplikation die Drehung bedeutet.
+
+Wir fragen uns nun, ob wir auch für andere Drehwinkel Zahlen finden können, deren Multiplikation die Drehung um diesen Winkel bedeutet.
