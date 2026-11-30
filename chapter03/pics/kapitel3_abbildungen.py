@@ -1,5 +1,6 @@
-"""Abbildung zu Kapitel 3 „Drehen durch Multiplizieren“ (Vierteldrehung).
+"""Abbildungen zu Kapitel 3 „Drehen durch Multiplizieren“ (Abb. 3.1 Einheitsquadrat, Abb. 3.2 Vierteldrehung).
 Stil wie Kapitel 2: Achsen hellgrau mit den Namen 1 und 2, Ursprung O, STIX-Schrift.
+Bild des ersten Einheitsvektors (erste Spalte) blau, Bild des zweiten (zweite Spalte) rot.
 Aufruf: python3 matrizen_abbildungen.py"""
 import os
 import numpy as np
@@ -33,7 +34,35 @@ def pfeil(ax, ende, farbe, lw=2.0, start=(0, 0), ms=14, zorder=4):
                                  color=farbe, lw=lw, shrinkA=0, shrinkB=0, zorder=zorder))
 
 
-# Abb. 3.1: Vierteldrehung R: v, Rv, R^2 v = -v, R^3 v
+def quadrat_und_bild(ax, A, fuellung=True, quadrat=True):
+    Q = np.array([[0, 0], [1, 0], [1, 1], [0, 1]])
+    if quadrat:
+        ax.add_patch(Polygon(Q, closed=True, fill=False, ec=GRAU, lw=0.9, ls=(0, (4, 3)), zorder=2))
+    B = Q @ A.T
+    ax.add_patch(Polygon(B, closed=True, fc=FUELLUNG if fuellung else "none", ec=DGRAU, lw=1.0, zorder=1))
+    pfeil(ax, A[:, 0], BLAU)
+    pfeil(ax, A[:, 1], ROT)
+
+
+# Abb. 3.1: Das Einheitsquadrat und sein Bild; das Gitter wird mit abgebildet
+A = np.array([[2.0, -1.0], [1.0, 1.0]])
+fig = plt.figure(figsize=(6.4, 5.2))
+ax = fig.add_axes([0, 0, 1, 1])
+achsen(ax, (-1.9, 3.0), (-1.0, 3.0))
+for k in range(-3, 5):
+    for (p, q) in [((k, -3), (k, 5)), ((-3, k), (5, k))]:
+        P = A @ np.array(p); R = A @ np.array(q)
+        ax.plot([P[0], R[0]], [P[1], R[1]], color="#E6E6E6", lw=0.7, zorder=0)
+quadrat_und_bild(ax, A)
+pfeil(ax, (1, 0), BLAU, lw=1.0, ms=10)
+pfeil(ax, (0, 1), ROT, lw=1.0, ms=10)
+ax.text(0.5, -0.08, r"$\vec{e}_1$", color=BLAU, ha="center", va="top")
+ax.text(-0.08, 0.5, r"$\vec{e}_2$", color=ROT, ha="right", va="center")
+ax.text(2.08, 1.0, r"$\mathbf{A}\,\vec{e}_1$", color=BLAU, ha="left", va="center")
+ax.text(-1.08, 1.05, r"$\mathbf{A}\,\vec{e}_2$", color=ROT, ha="right", va="bottom")
+fig.savefig(os.path.join(ORDNER, "einheitsquadrat_bild.svg"), transparent=True)
+
+# Abb. 3.2: Vierteldrehung R: v, Rv, R^2 v = -v, R^3 v
 R = np.array([[0.0, -1.0], [1.0, 0.0]])
 v = np.array([1.5, 0.6])
 fig = plt.figure(figsize=(6.4, 5.4))
