@@ -62,30 +62,56 @@ ax.text(2.08, 1.0, r"$\mathbf{A}\,\vec{e}_1$", color=BLAU, ha="left", va="center
 ax.text(-1.08, 1.05, r"$\mathbf{A}\,\vec{e}_2$", color=ROT, ha="right", va="bottom")
 fig.savefig(os.path.join(ORDNER, "einheitsquadrat_bild.svg"), transparent=True)
 
-# Abb. 3.2: Vierteldrehung R: v, Rv, R^2 v = -v, R^3 v
-R = np.array([[0.0, -1.0], [1.0, 0.0]])
-v = np.array([1.5, 0.6])
-fig = plt.figure(figsize=(6.4, 5.4))
+# Abb. 3.2: Vierteldrehung am Einheitskreis: e1, R e1, R^2 e1 = -e1, R^3 e1
+fig = plt.figure(figsize=(6.0, 5.4))
 ax = fig.add_axes([0, 0, 1, 1])
-achsen(ax, (-2.9, 2.5), (-2.0, 2.2))
-r = np.hypot(*v); w0 = np.arctan2(v[1], v[0])
+achsen(ax, (-1.75, 1.75), (-1.45, 1.55))
 t = np.linspace(0, 2 * np.pi, 400)
-ax.plot(r * np.cos(t), r * np.sin(t), color=HELL, lw=0.8, ls=(0, (4, 3)))
-farben = [DGRAU, DGRAU, DGRAU, DGRAU]
-namen = [r"$\vec{v}$", r"$\mathbf{R}\,\vec{v}$", r"$\mathbf{R}^2\vec{v}=-\vec{v}$", r"$\mathbf{R}^3\vec{v}$"]
-lagen = [("left", "bottom"), ("left", "bottom"), ("right", "top"), ("left", "top")]
-w = v.copy()
-for k in range(4):
-    pfeil(ax, w, DGRAU if k else "k", lw=1.6)
-    ax.text(w[0] * 1.08 + (0.05 if lagen[k][0] == "left" else -0.05), w[1] * 1.08, namen[k],
-            ha=lagen[k][0], va=lagen[k][1], fontsize=14)
-    a = w0 + k * np.pi / 2
-    bog = np.linspace(a + 0.12, a + np.pi / 2 - 0.12, 40)
-    ax.plot(0.7 * np.cos(bog), 0.7 * np.sin(bog), color=GRAU, lw=0.9)
-    ende = a + np.pi / 2 - 0.12
-    P = 0.7 * np.array([np.cos(ende), np.sin(ende)]); T = np.array([-np.sin(ende), np.cos(ende)])
-    ax.add_patch(FancyArrowPatch(P - 0.05 * T, P, arrowstyle="->", mutation_scale=9, color=GRAU, lw=0.9))
-    w = R @ w
+ax.plot(np.cos(t), np.sin(t), "k", lw=0.8, ls=(0, (4, 3)))
+punkte = [(1, 0), (0, 1), (-1, 0), (0, -1)]
+namen = [r"$\vec{e}_1$", r"$\mathbf{R}\,\vec{e}_1$", r"$\mathbf{R}^2\vec{e}_1=-\vec{e}_1$", r"$\mathbf{R}^3\vec{e}_1$"]
+koord = [r"$(1|0)$", r"$(0|1)$", r"$({-1}|0)$", r"$(0|{-1})$"]
+for k, (P, n, kd) in enumerate(zip(punkte, namen, koord)):
+    pfeil(ax, P, "k" if k == 0 else DGRAU, lw=1.6)
+    ax.plot(*P, "o", ms=5, mfc="white", mec="k", zorder=6)
+    if k == 0:
+        ax.text(0.5, 0.06, n, ha="center", va="bottom"); ax.text(1.06, 0.06, kd, ha="left", va="bottom", fontsize=13, color=GRAU)
+    elif k == 1:
+        ax.text(0.06, 0.5, n, ha="left", va="center"); ax.text(0.06, 1.08, kd, ha="left", va="bottom", fontsize=13, color=GRAU)
+    elif k == 2:
+        ax.text(-0.5, 0.06, n, ha="center", va="bottom"); ax.text(-1.06, -0.06, kd, ha="right", va="top", fontsize=13, color=GRAU)
+    else:
+        ax.text(0.06, -0.5, n, ha="left", va="center"); ax.text(0.06, -1.08, kd, ha="left", va="top", fontsize=13, color=GRAU)
+    a = k * np.pi / 2
+    bog = np.linspace(a + 0.2, a + np.pi / 2 - 0.2, 40)
+    ax.plot(1.22 * np.cos(bog), 1.22 * np.sin(bog), color=GRAU, lw=0.9)
+    ende = a + np.pi / 2 - 0.2
+    P2 = 1.22 * np.array([np.cos(ende), np.sin(ende)]); T = np.array([-np.sin(ende), np.cos(ende)])
+    ax.add_patch(FancyArrowPatch(P2 - 0.05 * T, P2, arrowstyle="->", mutation_scale=9, color=GRAU, lw=0.9))
 fig.savefig(os.path.join(ORDNER, "vierteldrehung.svg"), transparent=True)
 
+# Abb. 3.3: Gaußsche Zahlenebene mit Einheitskreis: 1, i, -1, -i und cos(phi) + i sin(phi)
+ROT2, BLAU2 = "#C62828", "#1565C0"
+phi = np.radians(30)
+fig = plt.figure(figsize=(6.6, 5.4))
+ax = fig.add_axes([0, 0, 1, 1])
+achsen(ax, (-1.75, 2.35), (-1.45, 1.55), namen=("", ""))
+ax.text(2.2, -0.1, "reelle Achse", color=HELL, ha="right", va="top", fontsize=14)
+ax.text(-0.1, 1.4, "imaginäre Achse", color=HELL, ha="right", va="top", fontsize=14)
+ax.plot(np.cos(t), np.sin(t), "k", lw=0.8, ls=(0, (4, 3)))
+for P, n, ha, va, dx, dy in [((1, 0), "$1$", "left", "top", 0.05, -0.05), ((0, 1), r"$\mathrm{i}$", "left", "bottom", 0.06, 0.04),
+                              ((-1, 0), "$-1$", "right", "top", -0.05, -0.05), ((0, -1), r"$-\mathrm{i}$", "left", "top", 0.06, -0.04)]:
+    ax.plot(*P, "o", ms=5, mfc="k", mec="k", zorder=6)
+    ax.text(P[0] + dx, P[1] + dy, n, ha=ha, va=va)
+C, S = np.cos(phi), np.sin(phi)
+ax.plot([0, C], [0, S], "k", lw=1.0)
+ax.plot([0, C], [0, 0], color=ROT2, lw=2.2, zorder=5)
+ax.plot([C, C], [0, S], color=BLAU2, lw=2.2, zorder=5)
+ax.add_patch(Arc((0, 0), 0.5, 0.5, theta1=0, theta2=np.degrees(phi), color=GRAU, lw=0.8))
+ax.text(0.36 * np.cos(phi / 2), 0.36 * np.sin(phi / 2), r"$\varphi$", color=GRAU, ha="center", va="center")
+ax.plot(C, S, "o", ms=5, mfc="white", mec="k", zorder=6)
+ax.text(C + 0.06, S + 0.04, r"$\cos\varphi+\mathrm{i}\,\sin\varphi$", ha="left", va="bottom", fontsize=14)
+ax.text(C / 2, -0.06, r"$\cos\varphi$", ha="center", va="top", color=ROT2, fontsize=13)
+ax.text(C + 0.05, S / 2, r"$\sin\varphi$", ha="left", va="center", color=BLAU2, fontsize=13)
+fig.savefig(os.path.join(ORDNER, "zahlenebene_einheitskreis.svg"), transparent=True)
 print("ok")
