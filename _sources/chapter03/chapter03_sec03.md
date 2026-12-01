@@ -32,13 +32,34 @@ Setzen wir hierin {eq}`chap03sec03_i_mal_e1` ein, so können wir also jeden Vekt
 \vec{v}=a\cdot\vec{e}_1+b\cdot\mathrm{i}\cdot\vec{e}_1=(a+b\,\mathrm{i})\cdot\vec{e}_1.
 ```
 
-Jeder Vektor der Ebene ist also ein Vielfaches des einen Einheitsvektors $\vec{e}_1$, und der Faktor ist die Zahl $a+b\,\mathrm{i}$. Eine solche Zahl heißt **komplexe Zahl**. Zu jedem Vektor gehört genau eine komplexe Zahl und umgekehrt. Man kann daher die komplexe Zahl $a+b\,\mathrm{i}$ einfach als den Punkt $(a|b)$ in die Ebene zeichnen ({numref}`Abb. %s <zahlenebene_einheitskreis>`). Diese Ebene wird die **Gaußsche Zahlenebene** genannt. Die reellen Zahlen ($b=0$) liegen darin auf der $1$-Achse, sie wird die **reelle Achse** genannt. Die Vielfachen $b\,\mathrm{i}$ von $\mathrm{i}$ ($a=0$) liegen auf der $2$-Achse, sie wird die **imaginäre Achse** genannt.
+Jeder Vektor der Ebene ist also ein Vielfaches des einen Einheitsvektors $\vec{e}_1$, und der Faktor ist die Zahl $a+b\,\mathrm{i}$. Eine solche Zahl heißt **komplexe Zahl**. Die Zahl $a$ nennen wir ihren *Realteil*, die Zahl $b$ ihren *Imaginärteil*. Komplexe Zahlen werden oft mit einem kleinen $z$ bezeichnet:
+
+```{math}
+:label: chap03sec03_normaldarstellung
+\require{mathtools}
+\underset{\substack{\big\uparrow\\[2pt] \mathclap{\text{komplexe Zahl}}}}{z}
+\qquad=\qquad
+\underset{\substack{\color{#C62828}\big\uparrow\\[2pt] \mathclap{\color{#C62828}\text{Realteil}}}}{\color{#C62828}a}
+\qquad+\qquad
+\underset{\substack{\color{#1565C0}\big\uparrow\\[2pt] \mathclap{\color{#1565C0}\text{Imaginärteil}}}}{\color{#1565C0}b}\cdot\mathrm{i}.
+```
+
+Diese Darstellung einer komplexen Zahl heißt *Normaldarstellung*. Für den Realteil und den Imaginärteil einer solchen komplexen Zahl {eq}`chap03sec03_normaldarstellung` schreibt man auch:
+
+```{math}
+:label: chap03sec03_re_im
+\mathrm{Re}(z)=a,\qquad \mathrm{Im}(z)=b.
+```
+
+Eine solche komplexe Zahl $z$ können wir dann als Punkt mit den Koordinaten $(a|b)$ in die Ebene eintragen ({numref}`Abb. %s <zahlenebene_einheitskreis>`), in der wir in $1$-Richtung den Realteil auftragen und in $2$-Richtung den Imaginärteil.
+
+Diese Ebene wird die *Gaußsche Zahlenebene* genannt.
 
 ```{figure} pics/zahlenebene_einheitskreis.svg
 ---
 width: 460px
 name: zahlenebene_einheitskreis
 ---
-Die komplexe Zahl $a+b\,\mathrm{i}$ als Punkt $(a|b)$ in der Gaußschen Zahlenebene, mit dem Einheitskreis
+Die komplexe Zahl $a+b\,\mathrm{i}$ als Punkt $(a|b)$ in der Gaußschen Zahlenebene
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
