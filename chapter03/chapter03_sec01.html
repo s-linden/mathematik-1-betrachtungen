@@ -450,23 +450,22 @@
 <p>Für <span class="math notranslate nohighlight">\(\varphi=\pi\)</span>, also für eine Drehung um <span class="math notranslate nohighlight">\(180^\circ\)</span>, erhalten wir wegen <span class="math notranslate nohighlight">\(\cos\pi=-1\)</span> und <span class="math notranslate nohighlight">\(\sin\pi=0\)</span> die Matrix</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec01-r-pi">
 <span class="eqno">(3.2)<a class="headerlink" href="#equation-chap03sec01-r-pi" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}_{\pi}=\begin{pmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}.\end{split}\]</div>
-<p>Sie dreht den Punkt <span class="math notranslate nohighlight">\((1|0)\)</span> des Einheitskreises einen halben Kreis weiter auf den Punkt <span class="math notranslate nohighlight">\((-1|0)\)</span>:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec01-3">
-<span class="eqno">(3.3)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec01-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}_{\pi}\begin{pmatrix} 1 \\ 0 \end{pmatrix}=\begin{pmatrix} -1 \\ 0 \end{pmatrix}.\end{split}\]</div>
-<p>Das gilt nicht nur für diesen Punkt. Die Drehung um <span class="math notranslate nohighlight">\(180^\circ\)</span> macht aus jedem Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> den Vektor <span class="math notranslate nohighlight">\(-\vec{v}\)</span>. Dasselbe erhalten wir aber auch ohne Matrix, nämlich durch die Skalarmultiplikation des Vektors mit der Zahl <span class="math notranslate nohighlight">\(-1\)</span>:</p>
+<p>Sie dreht jeden Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> um <span class="math notranslate nohighlight">\(\pi=180^\circ\)</span>. Das Ergebnis dieser Drehung ist <span class="math notranslate nohighlight">\(-\vec{v}\)</span>:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec01-r-pi-v">
+<span class="eqno">(3.3)<a class="headerlink" href="#equation-chap03sec01-r-pi-v" title="Link to this equation">#</a></span>\[\mathbf{R}_{\pi}\cdot\vec{v}=-\vec{v}.\]</div>
+<p>Dasselbe erhalten wir aber auch ohne Matrix, nämlich durch die Skalarmultiplikation des Vektors mit der Zahl <span class="math notranslate nohighlight">\(-1\)</span>:</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec01-skalarmultiplikation">
 <span class="eqno">(3.4)<a class="headerlink" href="#equation-chap03sec01-skalarmultiplikation" title="Link to this equation">#</a></span>\[(-1)\cdot\vec{v}=-\vec{v}.\]</div>
-<p>Das zeigt <a class="reference internal" href="#halbdrehung"><span class="std std-numref">Abb. 3.2</span></a> für den Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> und einen beliebigen Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span>.</p>
+<p>Das zeigt <a class="reference internal" href="#halbdrehung"><span class="std std-numref">Abb. 3.2</span></a> für einen beliebigen Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span>.</p>
 <figure class="align-default" id="halbdrehung">
 <a class="reference internal image-reference" href="../_images/halbdrehung.svg"><img alt="../_images/halbdrehung.svg" src="../_images/halbdrehung.svg" style="width: 420px;" />
 </a>
 <figcaption>
-<p><span class="caption-number">Abb. 3.2: </span><span class="caption-text">Die Drehung <span class="math notranslate nohighlight">\(\mathbf{R}_{\pi}\)</span> am Einheitskreis: Der Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> und ein beliebiger Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> (grün) zeigen danach in die entgegengesetzte Richtung
+<p><span class="caption-number">Abb. 3.2: </span><span class="caption-text">Die Drehung <span class="math notranslate nohighlight">\(\mathbf{R}_{\pi}\)</span>: Ein beliebiger Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> zeigt danach in die entgegengesetzte Richtung
 <span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#halbdrehung" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>Für die Drehung um <span class="math notranslate nohighlight">\(180^\circ\)</span> gibt es also eine Zahl <span class="math notranslate nohighlight">\(s=-1\)</span>, deren Skalarmultiplikation die Drehung bedeutet.</p>
-<p>Wir fragen uns nun, ob wir auch für andere Drehwinkel Zahlen finden können, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.</p>
+<p>Wir haben in <a class="reference internal" href="#equation-chap03sec01-r-pi-v">(3.3)</a> und <a class="reference internal" href="#equation-chap03sec01-skalarmultiplikation">(3.4)</a> also zwei verschiedene Operationen gefunden, die einen Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> um <span class="math notranslate nohighlight">\(\pi\)</span> drehen: Zum einen die Matrixmultiplikation von <span class="math notranslate nohighlight">\(\vec{v}\)</span> mit der Matrix <span class="math notranslate nohighlight">\(\mathbf{R}_{\pi}\)</span>, zum anderen die Skalarmultiplikation von <span class="math notranslate nohighlight">\(\vec{v}\)</span> mit <span class="math notranslate nohighlight">\(-1\)</span>. Wir fragen uns nun, ob wir auch für andere Drehwinkel Zahlen finden können, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.</p>
 <p>Wir suchen also für jeden Winkel <span class="math notranslate nohighlight">\(\varphi\)</span> eine Zahl <span class="math notranslate nohighlight">\(s\)</span>, sodass gilt:</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec01-s-allgemein">
 <span class="eqno">(3.5)<a class="headerlink" href="#equation-chap03sec01-s-allgemein" title="Link to this equation">#</a></span>\[\mathbf{R}_{\varphi}\cdot\vec{v}=s\cdot\vec{v}.\]</div>

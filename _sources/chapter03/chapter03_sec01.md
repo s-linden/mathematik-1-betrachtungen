@@ -25,31 +25,32 @@ Für $\varphi=\pi$, also für eine Drehung um $180^\circ$, erhalten wir wegen $\
 \mathbf{R}_{\pi}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}.
 ```
 
-Sie dreht den Punkt $(1|0)$ des Einheitskreises einen halben Kreis weiter auf den Punkt $(-1|0)$:
+Sie dreht jeden Vektor $\vec{v}$ um $\pi=180^\circ$. Das Ergebnis dieser Drehung ist $-\vec{v}$:
 
-$$\mathbf{R}_{\pi}\begin{pmatrix} 1 \\ 0 \end{pmatrix}=\begin{pmatrix} -1 \\ 0 \end{pmatrix}.$$
+```{math}
+:label: chap03sec01_r_pi_v
+\mathbf{R}_{\pi}\cdot\vec{v}=-\vec{v}.
+```
 
-Das gilt nicht nur für diesen Punkt. Die Drehung um $180^\circ$ macht aus jedem Vektor $\vec{v}$ den Vektor $-\vec{v}$. Dasselbe erhalten wir aber auch ohne Matrix, nämlich durch die Skalarmultiplikation des Vektors mit der Zahl $-1$:
+Dasselbe erhalten wir aber auch ohne Matrix, nämlich durch die Skalarmultiplikation des Vektors mit der Zahl $-1$:
 
 ```{math}
 :label: chap03sec01_skalarmultiplikation
 (-1)\cdot\vec{v}=-\vec{v}.
 ```
 
-Das zeigt {numref}`Abb. %s <halbdrehung>` für den Einheitsvektor $\vec{e}_1$ und einen beliebigen Vektor $\vec{v}$.
+Das zeigt {numref}`Abb. %s <halbdrehung>` für einen beliebigen Vektor $\vec{v}$.
 
 ```{figure} pics/halbdrehung.svg
 ---
 width: 420px
 name: halbdrehung
 ---
-Die Drehung $\mathbf{R}_{\pi}$ am Einheitskreis: Der Einheitsvektor $\vec{e}_1$ und ein beliebiger Vektor $\vec{v}$ (grün) zeigen danach in die entgegengesetzte Richtung
+Die Drehung $\mathbf{R}_{\pi}$: Ein beliebiger Vektor $\vec{v}$ zeigt danach in die entgegengesetzte Richtung
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
-Für die Drehung um $180^\circ$ gibt es also eine Zahl $s=-1$, deren Skalarmultiplikation die Drehung bedeutet.
-
-Wir fragen uns nun, ob wir auch für andere Drehwinkel Zahlen finden können, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.
+Wir haben in {eq}`chap03sec01_r_pi_v` und {eq}`chap03sec01_skalarmultiplikation` also zwei verschiedene Operationen gefunden, die einen Vektor $\vec{v}$ um $\pi$ drehen: Zum einen die Matrixmultiplikation von $\vec{v}$ mit der Matrix $\mathbf{R}_{\pi}$, zum anderen die Skalarmultiplikation von $\vec{v}$ mit $-1$. Wir fragen uns nun, ob wir auch für andere Drehwinkel Zahlen finden können, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.
 
 Wir suchen also für jeden Winkel $\varphi$ eine Zahl $s$, sodass gilt:
 
