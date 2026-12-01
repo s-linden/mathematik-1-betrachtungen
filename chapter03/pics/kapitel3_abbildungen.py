@@ -100,19 +100,20 @@ fig.savefig(os.path.join(ORDNER, "zweimal_viertel.svg"), transparent=True)
 # Abb. 3.4: Gaußsche Zahlenebene mit Einheitskreis: 1, i, -1, -i und a + b i
 ROT2, BLAU2 = "#C62828", "#1565C0"
 
-def zahlenebene(punkt, kath1, kath2, datei):
+def zahlenebene(punkt, kath1, kath2, datei, kreis=True, r=1.0):
     phi = np.radians(30)
     fig = plt.figure(figsize=(6.6, 5.4))
     ax = fig.add_axes([0, 0, 1, 1])
     achsen(ax, (-1.75, 2.35), (-1.45, 1.55), namen=("", ""))
-    ax.text(2.2, -0.1, "reelle Achse", color=HELL, ha="right", va="top", fontsize=14)
-    ax.text(-0.1, 1.4, "imaginäre Achse", color=HELL, ha="right", va="top", fontsize=14)
-    ax.plot(np.cos(t), np.sin(t), "k", lw=0.8, ls=(0, (4, 3)))
+    ax.text(2.2, -0.1, r"$\mathrm{Re}(z)$", color=HELL, ha="right", va="top", fontsize=14)
+    ax.text(-0.1, 1.4, r"$\mathrm{Im}(z)$", color=HELL, ha="right", va="top", fontsize=14)
+    if kreis:
+        ax.plot(np.cos(t), np.sin(t), "k", lw=0.8, ls=(0, (4, 3)))
     for P, n, ha, va, dx, dy in [((1, 0), "$1$", "left", "top", 0.05, -0.05), ((0, 1), r"$\mathrm{i}$", "left", "bottom", 0.06, 0.04),
                                   ((-1, 0), "$-1$", "right", "top", -0.05, -0.05), ((0, -1), r"$-\mathrm{i}$", "left", "top", 0.06, -0.04)]:
         ax.plot(*P, "o", ms=5, mfc="k", mec="k", zorder=6)
         ax.text(P[0] + dx, P[1] + dy, n, ha=ha, va=va)
-    C, S = np.cos(phi), np.sin(phi)
+    C, S = r * np.cos(phi), r * np.sin(phi)
     ax.plot([0, C], [0, S], "k", lw=1.0)
     ax.plot([0, C], [0, 0], color=ROT2, lw=2.2, zorder=5)
     ax.plot([C, C], [0, S], color=BLAU2, lw=2.2, zorder=5)
@@ -125,7 +126,7 @@ def zahlenebene(punkt, kath1, kath2, datei):
     fig.savefig(os.path.join(ORDNER, datei), transparent=True)
 
 
-zahlenebene(r"$a+b\,\mathrm{i}$", r"$a$", r"$b$", "zahlenebene_einheitskreis.svg")
+zahlenebene(r"$a+b\,\mathrm{i}$", r"$a$", r"$b$", "zahlenebene_einheitskreis.svg", kreis=False, r=1.5)
 # Abb. 3.6: dieselbe Zeichnung mit cos(phi) + i sin(phi)
 zahlenebene(r"$\cos\varphi+\mathrm{i}\,\sin\varphi$", r"$\cos\varphi$", r"$\sin\varphi$", "drehzahl_einheitskreis.svg")
 print("ok")

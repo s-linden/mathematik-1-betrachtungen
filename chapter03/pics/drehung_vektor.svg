@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-01T14:41:32.278507</dc:date>
+    <dc:date>2026-12-01T14:50:40.983147</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -34,7 +34,7 @@ z
     <path d="M 256.594721 158.02473 
 C 254.437258 152.097148 251.007443 146.713417 246.547013 142.252987 
 C 242.086583 137.792557 236.702852 134.362742 230.77527 132.205279 
-" clip-path="url(#p73e41a3971)" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pa08658e9a7)" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 20.512165 172.8 
@@ -308,27 +308,27 @@ z
    <g id="patch_5">
     <path d="M 216 172.8 
 Q 265.29359 154.8586 312.906207 137.529025 
-" clip-path="url(#p73e41a3971)" style="fill: none; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#pa08658e9a7)" style="fill: none; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
     <path d="M 306.686272 136.813199 
 L 312.906207 137.529025 
 L 308.601585 142.075477 
 z
-" clip-path="url(#p73e41a3971)" style="fill: #2e7d32; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#pa08658e9a7)" style="fill: #2e7d32; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="patch_6">
     <path d="M 216 172.8 
 Q 233.9414 123.50641 251.270975 75.893793 
-" clip-path="url(#p73e41a3971)" style="fill: none; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#pa08658e9a7)" style="fill: none; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
     <path d="M 246.724523 80.198415 
 L 251.270975 75.893793 
 L 251.986801 82.113728 
 z
-" clip-path="url(#p73e41a3971)" style="fill: #2e7d32; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#pa08658e9a7)" style="fill: #2e7d32; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p73e41a3971">
+  <clipPath id="pa08658e9a7">
    <rect x="0" y="18.514286" width="432" height="222.171429"/>
   </clipPath>
  </defs>
