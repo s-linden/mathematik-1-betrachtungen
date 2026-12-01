@@ -1,4 +1,4 @@
-# 3.5 Die Eulersche Darstellung
+# 3.5 Die Darstellung komplexer Zahlen in Exponentialform
 
 Sei $z_1$ eine komplexe Zahl mit Betrag $1$ und Argument $\varphi$:
 
@@ -51,7 +51,7 @@ einführen. Gleichung {eq}`chap03sec05_winkel_addieren` lautet dann:
 d(\varphi)\cdot d(\psi)=d(\varphi+\psi).
 ```
 
-Wir kennen aber bereits Funktionen mit dieser Eigenschaft {eq}`chap03sec05_d_eigenschaft`, nämlich Potenzfunktionen:
+Wir kennen aber bereits Funktionen mit dieser Eigenschaft {eq}`chap03sec05_d_eigenschaft`, nämlich Exponentialfunktionen:
 
 ```{math}
 :label: chap03sec05_potenzgesetz
@@ -114,7 +114,7 @@ Die gesuchte Basis ist also die Eulersche Zahl $e$, und {eq}`chap03sec05_winkel_
 z=r\cdot e^{\mathrm{i}\varphi}.
 ```
 
-Diese Darstellung heißt *Eulersche Darstellung* der komplexen Zahl $z$.
+Diese Darstellung heißt *Exponentialform* (oder *Eulersche Darstellung*) der komplexen Zahl $z$.
 
 ```{admonition} Merke: Drehen heißt Multiplizieren mit $e^{\mathrm{i}\varphi}$
 Die Skalarmultiplikation mit der Zahl $e^{\mathrm{i}\varphi}$ dreht jeden Vektor der Ebene um den Winkel $\varphi$.
