@@ -84,7 +84,7 @@ Beide Seiten müssen gleich sein. Also muss gelten:
 
 ```{math}
 :label: chap03sec05_ln_q
-\mathrm{i}=\ln q
+\mathrm{i}=\ln q.
 ```
 
 Wir wenden auf beiden Seiten die $e$-Funktion an und erhalten:
