@@ -2,7 +2,7 @@
 # Learn more at https://jupyterbook.org/customize/config.html
 
 title: "Mathematik: Betrachtungen"
-author: Sebastian Linden
+author: Dr. Sebastian Linden
 copyright: "2026. Dieses Skript steht unter der CC BY-NC-SA 4.0-Lizenz"
 logo: images/logo-sl.png
 only_build_toc_files: true
@@ -32,6 +32,7 @@ sphinx:
     nummerierung: _ext/   # Abbildungen, Tabellen und Formeln kapitelweise nummerieren (Abb. 2.1, Tab. 6.1, (7.3))
   config:
     language: de
+    templates_path: ["_templates"]   # eigene Fußzeile (author.html: Name mit ORCID-Link)
     html_static_path: ["_static"]
     togglebutton_hint: ""       # kein "Click to show" an aufklappbaren Kästen
     togglebutton_hint_hide: ""  # kein "Click to hide"
