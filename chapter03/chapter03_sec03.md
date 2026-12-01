@@ -53,10 +53,6 @@ Diese Darstellung einer komplexen Zahl heißt *Normaldarstellung*. Für den Real
 
 Eine solche komplexe Zahl $z$ können wir dann als Punkt mit den Koordinaten $(a|b)$ in die Ebene eintragen ({numref}`Abb. %s <zahlenebene_einheitskreis>`), in der wir in $1$-Richtung den Realteil auftragen und in $2$-Richtung den Imaginärteil.
 
-Diese Ebene wird die *Gaußsche Zahlenebene* genannt.
-
-Der Vektor $\vec{v}$, sein Endpunkt $(a|b)$ und die komplexe Zahl $z=a+b\,\mathrm{i}$ beschreiben also dasselbe. Ab jetzt sprechen wir deshalb nicht mehr von Vektoren, sondern von Punkten in der Gaußschen Zahlenebene.
-
 ```{figure} pics/zahlenebene_einheitskreis.svg
 ---
 width: 460px
@@ -65,3 +61,7 @@ name: zahlenebene_einheitskreis
 Die komplexe Zahl $a+b\,\mathrm{i}$ als Punkt $(a|b)$ in der Gaußschen Zahlenebene
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
+
+Diese Ebene wird die *Gaußsche Zahlenebene* genannt.
+
+Der Vektor $\vec{v}$, sein Endpunkt $(a|b)$ und die komplexe Zahl $z=a+b\,\mathrm{i}$ beschreiben also dasselbe. Ab jetzt sprechen wir deshalb nicht mehr von Vektoren, sondern von Punkten in der Gaußschen Zahlenebene. Das ist für den Moment praktischer für uns.
