@@ -70,14 +70,14 @@ Dazu leiten wir beide Seiten von {eq}`chap03sec05_ansatz` nach $\varphi$ ab. Fü
 
 ```{math}
 :label: chap03sec05_ableitung_d
-d'(\varphi)=-\sin\varphi+\mathrm{i}\cdot\cos\varphi=\mathrm{i}\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi)=\mathrm{i}\cdot d(\varphi),
+\frac{\mathrm{d}}{\mathrm{d}\varphi}\,d(\varphi)=-\sin\varphi+\mathrm{i}\cdot\cos\varphi=\mathrm{i}\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi)=\mathrm{i}\cdot d(\varphi),
 ```
 
 und für die rechte Seite
 
 ```{math}
 :label: chap03sec05_ableitung_potenz
-\left(q^{\varphi}\right)'=\ln q\cdot q^{\varphi}=\ln q\cdot d(\varphi).
+\frac{\mathrm{d}}{\mathrm{d}\varphi}\,q^{\varphi}=\ln q\cdot q^{\varphi}=\ln q\cdot d(\varphi).
 ```
 
 Durch Vergleich von {eq}`chap03sec05_ableitung_d` und {eq}`chap03sec05_ableitung_potenz` sehen wir, dass
