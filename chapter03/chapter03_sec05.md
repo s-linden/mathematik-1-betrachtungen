@@ -1,17 +1,17 @@
 # 3.5 Die Darstellung komplexer Zahlen in Exponentialform
 
-Sei $z_1$ eine komplexe Zahl mit Betrag $1$ und Argument $\varphi$:
+Sei $z$ eine komplexe Zahl mit Betrag $1$ und Argument $\varphi$:
 
 ```{math}
 :label: chap03sec05_z1
-z_1=\cos\varphi+\mathrm{i}\cdot\sin\varphi.
+z=\cos\varphi+\mathrm{i}\cdot\sin\varphi.
 ```
 
 Wenn wir sie um $\psi$ drehen wollen, müssen wir sie nach {eq}`chap03sec04_drehung_v` mit $\cos\psi+\mathrm{i}\cdot\sin\psi$ multiplizieren:
 
 ```{math}
 :label: chap03sec05_z1_gedreht_produkt
-z_{1,\mathrm{gedreht}}=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi).
+z_{\mathrm{gedreht}}=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi).
 ```
 
 ```{figure} pics/z1_gedreht.svg
@@ -19,15 +19,15 @@ z_{1,\mathrm{gedreht}}=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot(\cos\varphi+\math
 width: 460px
 name: z1_gedreht
 ---
-Die Zahl $z_1$ auf dem Einheitskreis mit dem Argument $\varphi$ und die um den Winkel $\psi$ weitergedrehte Zahl $z_{1,\mathrm{gedreht}}$
+Die Zahl $z$ auf dem Einheitskreis mit dem Argument $\varphi$ und die um den Winkel $\psi$ weitergedrehte Zahl $z_{\mathrm{gedreht}}$
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
-Aus {numref}`Abb. %s <z1_gedreht>` ist klar, dass $z_{1,\mathrm{gedreht}}$ das Argument $\varphi+\psi$ hat:
+Aus {numref}`Abb. %s <z1_gedreht>` ist klar, dass $z_{\mathrm{gedreht}}$ das Argument $\varphi+\psi$ hat:
 
 ```{math}
 :label: chap03sec05_z1_gedreht_winkel
-z_{1,\mathrm{gedreht}}=\cos(\varphi+\psi)+\mathrm{i}\cdot\sin(\varphi+\psi).
+z_{\mathrm{gedreht}}=\cos(\varphi+\psi)+\mathrm{i}\cdot\sin(\varphi+\psi).
 ```
 
 Gleichsetzen von {eq}`chap03sec05_z1_gedreht_produkt` und {eq}`chap03sec05_z1_gedreht_winkel` ergibt:

@@ -173,7 +173,7 @@ m = phi + psi / 2
 ax.text(0.98 * np.cos(m), 0.98 * np.sin(m), r"$\psi$", color=GRAU, ha="center", va="center")
 fig.savefig(os.path.join(ORDNER, "zahlenebene_polar.svg"), transparent=True)
 
-# z_1 auf dem Einheitskreis und um psi weitergedreht
+# z auf dem Einheitskreis und um psi weitergedreht
 phi, psi = np.radians(30), np.radians(75)
 fig = plt.figure(figsize=(6.6, 5.4))
 ax = fig.add_axes([0, 0, 1, 1])
@@ -191,8 +191,8 @@ ax.plot([0, Z1[0]], [0, Z1[1]], "k", lw=1.2)
 ax.plot([0, Z2[0]], [0, Z2[1]], color=GRUEN, lw=1.6)
 for P in (Z1, Z2):
     ax.plot(*P, "o", ms=5, mfc="white", mec="k", zorder=7)
-ax.text(Z1[0] + 0.06, Z1[1] + 0.04, r"$z_1$", ha="left", va="bottom", fontsize=14)
-ax.text(Z2[0] - 0.06, Z2[1] + 0.06, r"$z_{1,\mathrm{gedreht}}$", color=GRUEN, ha="right", va="bottom", fontsize=14)
+ax.text(Z1[0] + 0.06, Z1[1] + 0.04, r"$z$", ha="left", va="bottom", fontsize=14)
+ax.text(Z2[0] - 0.06, Z2[1] + 0.06, r"$z_{\mathrm{gedreht}}$", color=GRUEN, ha="right", va="bottom", fontsize=14)
 ax.add_patch(Arc((0, 0), 0.5, 0.5, theta1=0, theta2=np.degrees(phi), color=GRAU, lw=0.8))
 ax.text(0.36 * np.cos(phi / 2), 0.36 * np.sin(phi / 2), r"$\varphi$", color=GRAU, ha="center", va="center")
 ax.add_patch(Arc((0, 0), 0.9, 0.9, theta1=np.degrees(phi), theta2=np.degrees(phi + psi), color=GRAU, lw=0.8))
