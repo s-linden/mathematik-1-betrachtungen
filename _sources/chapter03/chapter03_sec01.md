@@ -50,3 +50,10 @@ Die Drehung $\mathbf{R}(\pi)$ am Einheitskreis: Der Einheitsvektor $\vec{e}_1$ u
 Für die Drehung um $180^\circ$ gibt es also eine Zahl $s=-1$, deren Skalarmultiplikation die Drehung bedeutet.
 
 Wir fragen uns nun, ob wir auch für andere Drehwinkel Zahlen finden können, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.
+
+Wir suchen also für jeden Winkel $\varphi$ eine Zahl $s$, sodass gilt:
+
+```{math}
+:label: chap03sec01_s_allgemein
+\mathbf{R}(\varphi)\cdot\vec{v}=s\cdot\vec{v}.
+```
