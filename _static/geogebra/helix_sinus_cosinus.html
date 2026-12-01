@@ -191,6 +191,9 @@ function build(a) {
   api.registerObjectUpdateListener("α", "onPhi");
   onPhi();
   view(0,0,1);
+  // Algebra-Ansicht sicher ausblenden (nur 3D-Grafik)
+  api.setPerspective("T");
+  setTimeout(() => api.setPerspective("T"), 300);
 }
 
 // eigener Schieberegler für φ (der GeoGebra-Schieberegler ist in der 3D-Ansicht nicht sichtbar)
