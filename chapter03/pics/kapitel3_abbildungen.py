@@ -111,8 +111,15 @@ def zahlenebene(punkt, kath1, kath2, datei, kreis=True, r=1.0):
         ax.plot(np.cos(t), np.sin(t), "k", lw=0.8, ls=(0, (4, 3)))
     for P, n, ha, va, dx, dy in [((1, 0), "$1$", "left", "top", 0.05, -0.05), ((0, 1), r"$\mathrm{i}$", "left", "bottom", 0.06, 0.04),
                                   ((-1, 0), "$-1$", "right", "top", -0.05, -0.05), ((0, -1), r"$-\mathrm{i}$", "left", "top", 0.06, -0.04)]:
-        ax.plot(*P, "o", ms=5, mfc="k", mec="k", zorder=6)
-        ax.text(P[0] + dx, P[1] + dy, n, ha=ha, va=va)
+        if kreis:
+            ax.plot(*P, "o", ms=5, mfc="k", mec="k", zorder=6)
+            ax.text(P[0] + dx, P[1] + dy, n, ha=ha, va=va)
+        elif P[1] == 0:
+            ax.plot([P[0], P[0]], [-0.05, 0.05], color=DGRAU, lw=1.0, zorder=6)
+            ax.text(P[0], -0.09, n, ha="center", va="top")
+        else:
+            ax.plot([-0.05, 0.05], [P[1], P[1]], color=DGRAU, lw=1.0, zorder=6)
+            ax.text(-0.09, P[1], n, ha="right", va="center")
     C, S = r * np.cos(phi), r * np.sin(phi)
     ax.plot([0, C], [0, S], "k", lw=1.0)
     ax.plot([0, C], [0, 0], color=ROT2, lw=2.2, zorder=5)
