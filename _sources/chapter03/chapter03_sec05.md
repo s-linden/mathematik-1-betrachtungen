@@ -113,5 +113,5 @@ z=r\cdot \mathrm{e}^{\mathrm{i}\varphi}.
 Diese Darstellung heißt *Exponentialform* (oder *Eulersche Darstellung*) der komplexen Zahl $z$.
 
 ```{admonition} Merke: Drehen heißt Multiplizieren mit $\mathrm{e}^{\mathrm{i}\varphi}$
-Die Skalarmultiplikation mit der Zahl $\mathrm{e}^{\mathrm{i}\varphi}$ dreht jeden Vektor der Ebene um den Winkel $\varphi$.
+Die Multiplikation mit der Zahl $\mathrm{e}^{\mathrm{i}\varphi}$ dreht jeden Punkt der Gaußschen Zahlenebene um den Winkel $\varphi$ um den Ursprung.
 ```
