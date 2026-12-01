@@ -454,10 +454,7 @@
 <span class="eqno">(3.26)<a class="headerlink" href="#equation-chap03sec05-z1" title="Link to this equation">#</a></span>\[z_1=\cos\varphi+\mathrm{i}\cdot\sin\varphi.\]</div>
 <p>Wenn wir sie um <span class="math notranslate nohighlight">\(\psi\)</span> drehen wollen, müssen wir sie nach <a class="reference internal" href="chapter03_sec04.html#equation-chap03sec04-drehung-v">(3.24)</a> mit <span class="math notranslate nohighlight">\(\cos\psi+\mathrm{i}\cdot\sin\psi\)</span> multiplizieren:</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec05-z1-gedreht-produkt">
-<span class="eqno">(3.27)<a class="headerlink" href="#equation-chap03sec05-z1-gedreht-produkt" title="Link to this equation">#</a></span>\[\begin{split}\begin{aligned}
-z_{1,\mathrm{gedreht}}&amp;=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot z_1\\
-&amp;=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi).
-\end{aligned}\end{split}\]</div>
+<span class="eqno">(3.27)<a class="headerlink" href="#equation-chap03sec05-z1-gedreht-produkt" title="Link to this equation">#</a></span>\[z_{1,\mathrm{gedreht}}=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi).\]</div>
 <figure class="align-default" id="z1-gedreht">
 <a class="reference internal image-reference" href="../_images/z1_gedreht.svg"><img alt="../_images/z1_gedreht.svg" src="../_images/z1_gedreht.svg" style="width: 460px;" />
 </a>
@@ -480,28 +477,29 @@ z_{1,\mathrm{gedreht}}&amp;=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot z_1\\
 <span class="eqno">(3.31)<a class="headerlink" href="#equation-chap03sec05-d-eigenschaft" title="Link to this equation">#</a></span>\[d(\varphi)\cdot d(\psi)=d(\varphi+\psi).\]</div>
 <p>Wir kennen aber bereits Funktionen mit dieser Eigenschaft <a class="reference internal" href="#equation-chap03sec05-d-eigenschaft">(3.31)</a>, nämlich Exponentialfunktionen:</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec05-potenzgesetz">
-<span class="eqno">(3.32)<a class="headerlink" href="#equation-chap03sec05-potenzgesetz" title="Link to this equation">#</a></span>\[b^{\varphi}\cdot b^{\psi}=b^{\varphi+\psi}.\]</div>
+<span class="eqno">(3.32)<a class="headerlink" href="#equation-chap03sec05-potenzgesetz" title="Link to this equation">#</a></span>\[q^{\varphi}\cdot q^{\psi}=q^{\varphi+\psi}.\]</div>
 <p>Es liegt also nahe, <span class="math notranslate nohighlight">\(d(\varphi)=\cos\varphi+\mathrm{i}\cdot\sin\varphi\)</span> als eine Potenz mit dem Exponenten <span class="math notranslate nohighlight">\(\varphi\)</span> zu schreiben:</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec05-ansatz">
-<span class="eqno">(3.33)<a class="headerlink" href="#equation-chap03sec05-ansatz" title="Link to this equation">#</a></span>\[\cos\varphi+\mathrm{i}\cdot\sin\varphi=b^{k\cdot\varphi},\]</div>
-<p>wo wir im Exponenten noch einen Faktor <span class="math notranslate nohighlight">\(k\)</span> erlauben müssen, denn <a class="reference internal" href="#equation-chap03sec05-potenzgesetz">(3.32)</a> gilt noch allgemeiner:</p>
-<div class="math notranslate nohighlight" id="equation-chap03sec05-potenzgesetz-k">
-<span class="eqno">(3.34)<a class="headerlink" href="#equation-chap03sec05-potenzgesetz-k" title="Link to this equation">#</a></span>\[b^{k\varphi}\cdot b^{k\psi}=b^{k(\varphi+\psi)}.\]</div>
-<p>Aber was müssen wir als Basis <span class="math notranslate nohighlight">\(b\)</span> wählen?</p>
+<span class="eqno">(3.33)<a class="headerlink" href="#equation-chap03sec05-ansatz" title="Link to this equation">#</a></span>\[\cos\varphi+\mathrm{i}\cdot\sin\varphi=q^{\varphi}.\]</div>
+<p>Aber was müssen wir als Basis <span class="math notranslate nohighlight">\(q\)</span> wählen?</p>
 <section id="die-basis-finden">
 <h2>Die Basis finden<a class="headerlink" href="#die-basis-finden" title="Link to this heading">#</a></h2>
 <p>Dazu leiten wir beide Seiten von <a class="reference internal" href="#equation-chap03sec05-ansatz">(3.33)</a> nach <span class="math notranslate nohighlight">\(\varphi\)</span> ab. Für die linke Seite erhalten wir mit <a class="reference internal" href="chapter03_sec03.html#equation-chap03sec03-i-quadrat">(3.15)</a></p>
 <div class="math notranslate nohighlight" id="equation-chap03sec05-ableitung-d">
-<span class="eqno">(3.35)<a class="headerlink" href="#equation-chap03sec05-ableitung-d" title="Link to this equation">#</a></span>\[d'(\varphi)=-\sin\varphi+\mathrm{i}\cdot\cos\varphi=\mathrm{i}\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi)=\mathrm{i}\cdot d(\varphi),\]</div>
-<p>und für die rechte Seite mit der Kettenregel</p>
+<span class="eqno">(3.34)<a class="headerlink" href="#equation-chap03sec05-ableitung-d" title="Link to this equation">#</a></span>\[d'(\varphi)=-\sin\varphi+\mathrm{i}\cdot\cos\varphi=\mathrm{i}\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi)=\mathrm{i}\cdot d(\varphi),\]</div>
+<p>und für die rechte Seite</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec05-ableitung-potenz">
-<span class="eqno">(3.36)<a class="headerlink" href="#equation-chap03sec05-ableitung-potenz" title="Link to this equation">#</a></span>\[\left(b^{k\varphi}\right)'=k\cdot\ln b\cdot b^{k\varphi}.\]</div>
-<p>Beide Funktionen haben an der Stelle <span class="math notranslate nohighlight">\(\varphi=0\)</span> den Wert <span class="math notranslate nohighlight">\(1\)</span>, denn <span class="math notranslate nohighlight">\(d(0)=\cos 0+\mathrm{i}\cdot\sin 0=1\)</span> und <span class="math notranslate nohighlight">\(b^{0}=1\)</span>. Wenn sie sich außerdem nach derselben Regel ändern, sind sie gleich. Das ist nach <a class="reference internal" href="#equation-chap03sec05-ableitung-d">(3.35)</a> und <a class="reference internal" href="#equation-chap03sec05-ableitung-potenz">(3.36)</a> der Fall, wenn</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec05-12">
-<span class="eqno">(3.37)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec05-12" title="Link to this equation">#</a></span>\[k\cdot\ln b=\mathrm{i}.\]</div>
-<p>Am einfachsten erreichen wir das mit der Eulerschen Zahl <span class="math notranslate nohighlight">\(b=e\)</span>, denn <span class="math notranslate nohighlight">\(\ln e=1\)</span>, und mit <span class="math notranslate nohighlight">\(k=\mathrm{i}\)</span>. Damit erhalten wir die <strong>Eulersche Formel</strong></p>
+<span class="eqno">(3.35)<a class="headerlink" href="#equation-chap03sec05-ableitung-potenz" title="Link to this equation">#</a></span>\[\left(q^{\varphi}\right)'=\ln q\cdot q^{\varphi}=\ln q\cdot d(\varphi).\]</div>
+<p>Durch Vergleich von <a class="reference internal" href="#equation-chap03sec05-ableitung-d">(3.34)</a> und <a class="reference internal" href="#equation-chap03sec05-ableitung-potenz">(3.35)</a> sehen wir, dass</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec05-ln-q">
+<span class="eqno">(3.36)<a class="headerlink" href="#equation-chap03sec05-ln-q" title="Link to this equation">#</a></span>\[\mathrm{i}=\ln q\]</div>
+<p>sein muss. Wir wenden auf beiden Seiten die <span class="math notranslate nohighlight">\(e\)</span>-Funktion an und erhalten:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec05-q">
+<span class="eqno">(3.37)<a class="headerlink" href="#equation-chap03sec05-q" title="Link to this equation">#</a></span>\[q=e^{\mathrm{i}}.\]</div>
+<p>Dieses <span class="math notranslate nohighlight">\(q\)</span> setzen wir in <a class="reference internal" href="#equation-chap03sec05-ansatz">(3.33)</a> ein und erhalten mit <span class="math notranslate nohighlight">\(\left(e^{\mathrm{i}}\right)^{\varphi}=e^{\mathrm{i}\varphi}\)</span>:</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec05-euler">
-<span class="eqno">(3.38)<a class="headerlink" href="#equation-chap03sec05-euler" title="Link to this equation">#</a></span>\[e^{\mathrm{i}\varphi}=\cos\varphi+\mathrm{i}\cdot\sin\varphi.\]</div>
+<span class="eqno">(3.38)<a class="headerlink" href="#equation-chap03sec05-euler" title="Link to this equation">#</a></span>\[\cos\varphi+\mathrm{i}\cdot\sin\varphi=e^{\mathrm{i}\varphi}.\]</div>
+<p>Diese Gleichung heißt <strong>Eulersche Formel</strong>.</p>
 <p>Gleichung <a class="reference internal" href="#equation-chap03sec05-winkel-addieren">(3.29)</a> ist nichts anderes als das Potenzgesetz <span class="math notranslate nohighlight">\(e^{\mathrm{i}\varphi}\cdot e^{\mathrm{i}\psi}=e^{\mathrm{i}(\varphi+\psi)}\)</span>. Mit der Polardarstellung <a class="reference internal" href="chapter03_sec04.html#equation-chap03sec04-polardarstellung">(3.23)</a> können wir jede komplexe Zahl schreiben als</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec05-euler-darstellung">
 <span class="eqno">(3.39)<a class="headerlink" href="#equation-chap03sec05-euler-darstellung" title="Link to this equation">#</a></span>\[z=r\cdot e^{\mathrm{i}\varphi}.\]</div>

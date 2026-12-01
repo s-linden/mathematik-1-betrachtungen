@@ -11,10 +11,7 @@ Wenn wir sie um $\psi$ drehen wollen, müssen wir sie nach {eq}`chap03sec04_dreh
 
 ```{math}
 :label: chap03sec05_z1_gedreht_produkt
-\begin{aligned}
-z_{1,\mathrm{gedreht}}&=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot z_1\\
-&=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi).
-\end{aligned}
+z_{1,\mathrm{gedreht}}=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi).
 ```
 
 ```{figure} pics/z1_gedreht.svg
@@ -55,24 +52,17 @@ Wir kennen aber bereits Funktionen mit dieser Eigenschaft {eq}`chap03sec05_d_eig
 
 ```{math}
 :label: chap03sec05_potenzgesetz
-b^{\varphi}\cdot b^{\psi}=b^{\varphi+\psi}.
+q^{\varphi}\cdot q^{\psi}=q^{\varphi+\psi}.
 ```
 
 Es liegt also nahe, $d(\varphi)=\cos\varphi+\mathrm{i}\cdot\sin\varphi$ als eine Potenz mit dem Exponenten $\varphi$ zu schreiben:
 
 ```{math}
 :label: chap03sec05_ansatz
-\cos\varphi+\mathrm{i}\cdot\sin\varphi=b^{k\cdot\varphi},
+\cos\varphi+\mathrm{i}\cdot\sin\varphi=q^{\varphi}.
 ```
 
-wo wir im Exponenten noch einen Faktor $k$ erlauben müssen, denn {eq}`chap03sec05_potenzgesetz` gilt noch allgemeiner:
-
-```{math}
-:label: chap03sec05_potenzgesetz_k
-b^{k\varphi}\cdot b^{k\psi}=b^{k(\varphi+\psi)}.
-```
-
-Aber was müssen wir als Basis $b$ wählen?
+Aber was müssen wir als Basis $q$ wählen?
 
 ## Die Basis finden
 
@@ -83,23 +73,35 @@ Dazu leiten wir beide Seiten von {eq}`chap03sec05_ansatz` nach $\varphi$ ab. Fü
 d'(\varphi)=-\sin\varphi+\mathrm{i}\cdot\cos\varphi=\mathrm{i}\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi)=\mathrm{i}\cdot d(\varphi),
 ```
 
-und für die rechte Seite mit der Kettenregel
+und für die rechte Seite
 
 ```{math}
 :label: chap03sec05_ableitung_potenz
-\left(b^{k\varphi}\right)'=k\cdot\ln b\cdot b^{k\varphi}.
+\left(q^{\varphi}\right)'=\ln q\cdot q^{\varphi}=\ln q\cdot d(\varphi).
 ```
 
-Beide Funktionen haben an der Stelle $\varphi=0$ den Wert $1$, denn $d(0)=\cos 0+\mathrm{i}\cdot\sin 0=1$ und $b^{0}=1$. Wenn sie sich außerdem nach derselben Regel ändern, sind sie gleich. Das ist nach {eq}`chap03sec05_ableitung_d` und {eq}`chap03sec05_ableitung_potenz` der Fall, wenn
+Durch Vergleich von {eq}`chap03sec05_ableitung_d` und {eq}`chap03sec05_ableitung_potenz` sehen wir, dass
 
-$$k\cdot\ln b=\mathrm{i}.$$
+```{math}
+:label: chap03sec05_ln_q
+\mathrm{i}=\ln q
+```
 
-Am einfachsten erreichen wir das mit der Eulerschen Zahl $b=e$, denn $\ln e=1$, und mit $k=\mathrm{i}$. Damit erhalten wir die **Eulersche Formel**
+sein muss. Wir wenden auf beiden Seiten die $e$-Funktion an und erhalten:
+
+```{math}
+:label: chap03sec05_q
+q=e^{\mathrm{i}}.
+```
+
+Dieses $q$ setzen wir in {eq}`chap03sec05_ansatz` ein und erhalten mit $\left(e^{\mathrm{i}}\right)^{\varphi}=e^{\mathrm{i}\varphi}$:
 
 ```{math}
 :label: chap03sec05_euler
-e^{\mathrm{i}\varphi}=\cos\varphi+\mathrm{i}\cdot\sin\varphi.
+\cos\varphi+\mathrm{i}\cdot\sin\varphi=e^{\mathrm{i}\varphi}.
 ```
+
+Diese Gleichung heißt **Eulersche Formel**.
 
 Gleichung {eq}`chap03sec05_winkel_addieren` ist nichts anderes als das Potenzgesetz $e^{\mathrm{i}\varphi}\cdot e^{\mathrm{i}\psi}=e^{\mathrm{i}(\varphi+\psi)}$. Mit der Polardarstellung {eq}`chap03sec04_polardarstellung` können wir jede komplexe Zahl schreiben als
 
