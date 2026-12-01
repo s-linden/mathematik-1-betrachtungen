@@ -103,7 +103,7 @@ Dieses $q$ setzen wir in {eq}`chap03sec05_ansatz` ein und erhalten mit $\left(e^
 
 Diese Gleichung heißt **Eulersche Formel**.
 
-Gleichung {eq}`chap03sec05_winkel_addieren` ist nichts anderes als das Potenzgesetz $e^{\mathrm{i}\varphi}\cdot e^{\mathrm{i}\psi}=e^{\mathrm{i}(\varphi+\psi)}$. Mit der Polardarstellung {eq}`chap03sec04_polardarstellung` können wir jede komplexe Zahl schreiben als
+Mit der Polardarstellung {eq}`chap03sec04_polardarstellung` können wir jede komplexe Zahl schreiben als
 
 ```{math}
 :label: chap03sec05_euler_darstellung
