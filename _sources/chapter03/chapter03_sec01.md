@@ -1,51 +1,52 @@
-# 3.1 Die Spalten einer Matrix
+# 3.1 Drehmatrix und Skalarmultiplikation
 
-Wir arbeiten wieder mit einem kartesischen Koordinatensystem mit den Achsen $1$ und $2$ und dem Ursprung $\mathcal{O}$. Jeden Punkt $P\,(x|y)$ der Ebene beschreiben wir durch seinen Ortsvektor, also den Pfeil vom Ursprung zum Punkt $P$:
-
-$$\vec{x}=\begin{pmatrix} x \\ y \end{pmatrix}.$$
-
-Eine $(2\times 2)$-Matrix $\mathbf{A}$ macht aus jedem solchen Vektor einen neuen Vektor. Wir multiplizieren dazu die Matrix mit dem Vektor, „Zeile mal Spalte“:
+Einen Vektor der Ebene drehen wir um den Winkel $\varphi$, indem wir ihn mit der Drehmatrix
 
 ```{math}
-:label: chap03sec01_matrix_mal_vektor
-\mathbf{A}\,\vec{x}=\begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix}=\begin{pmatrix} a\cdot x+b\cdot y \\ c\cdot x+d\cdot y \end{pmatrix}.
+:label: chap03sec01_drehmatrix
+\mathbf{R}(\varphi)=\begin{pmatrix} \cos\varphi & -\sin\varphi \\ \sin\varphi & \cos\varphi \end{pmatrix}
 ```
 
-Der Punkt $P$ wird also auf einen neuen Punkt abgebildet, dessen Ortsvektor $\mathbf{A}\,\vec{x}$ ist. Das gilt für jeden Punkt der Ebene. Die Matrix $\mathbf{A}$ ist damit eine *Abbildung*: Sie verschiebt alle Punkte der Ebene an neue Orte.
+multiplizieren ({numref}`Abb. %s <drehung_vektor>`).
 
-## Wohin gehen die Einheitsvektoren?
-
-Um zu verstehen, was eine Matrix mit der Ebene macht, müssen wir zum Glück nicht alle Punkte einzeln ausrechnen. Es reicht, zwei Vektoren zu betrachten, nämlich die beiden Einheitsvektoren
-
-$$\vec{e}_1=\begin{pmatrix} 1 \\ 0 \end{pmatrix}\qquad\text{und}\qquad\vec{e}_2=\begin{pmatrix} 0 \\ 1 \end{pmatrix}.$$
-
-Sie zeigen vom Ursprung aus genau ein Stück nach rechts und genau ein Stück nach oben. Setzen wir sie in Formel {eq}`chap03sec01_matrix_mal_vektor` ein, erhalten wir
-
-$$\mathbf{A}\,\vec{e}_1=\begin{pmatrix} {\color{#1565C0}a} \\ {\color{#1565C0}c} \end{pmatrix}\qquad\text{und}\qquad\mathbf{A}\,\vec{e}_2=\begin{pmatrix} {\color{#C62828}b} \\ {\color{#C62828}d} \end{pmatrix}.$$
-
-Das Bild von $\vec{e}_1$ ist also die erste Spalte der Matrix, und das Bild von $\vec{e}_2$ ist die zweite Spalte:
-
-$$\mathbf{A}=\begin{pmatrix} {\color{#1565C0}a} & {\color{#C62828}b} \\ {\color{#1565C0}c} & {\color{#C62828}d} \end{pmatrix}.$$
-
-```{admonition} Merke: Die Spalten einer Matrix sind die Bilder der Einheitsvektoren
-In der ersten Spalte einer Matrix steht, wohin die Matrix den Einheitsvektor $\vec{e}_1$ abbildet. In der zweiten Spalte steht, wohin sie den Einheitsvektor $\vec{e}_2$ abbildet.
-```
-
-```{figure} pics/einheitsquadrat_bild.svg
+```{figure} pics/drehung_vektor.svg
 ---
-width: 460px
-name: einheitsquadrat_bild
+width: 440px
+name: drehung_vektor
 ---
-Die Matrix $\mathbf{A}$ aus Formel {eq}`chap03sec01_beispielmatrix` bildet die Einheitsvektoren $\vec{e}_1$ und $\vec{e}_2$ auf ihre beiden Spalten ab
+Drehung eines Vektors $\vec{v}$ um den Winkel $\varphi$
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
-Ein Beispiel zeigt {numref}`Abb. %s <einheitsquadrat_bild>` mit der Matrix
+Für $\varphi=\pi$, also für eine Drehung um $180^\circ$, erhalten wir wegen $\cos\pi=-1$ und $\sin\pi=0$ die Matrix
 
 ```{math}
-:label: chap03sec01_beispielmatrix
-\mathbf{A}=\begin{pmatrix} {\color{#1565C0}2} & {\color{#C62828}-1} \\ {\color{#1565C0}1} & {\color{#C62828}1} \end{pmatrix}.
+:label: chap03sec01_r_pi
+\mathbf{R}(\pi)=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}.
 ```
 
-Der Einheitsvektor $\vec{e}_1$ wird auf den blauen Pfeil $(2|1)$ abgebildet, der Einheitsvektor $\vec{e}_2$ auf den roten Pfeil $(-1|1)$.
+Sie dreht den Punkt $(1|0)$ des Einheitskreises einen halben Kreis weiter auf den Punkt $(-1|0)$:
 
+$$\mathbf{R}(\pi)\begin{pmatrix} 1 \\ 0 \end{pmatrix}=\begin{pmatrix} -1 \\ 0 \end{pmatrix}.$$
+
+Das gilt nicht nur für diesen Punkt. Die Drehung um $180^\circ$ macht aus jedem Vektor $\vec{v}$ den Vektor $-\vec{v}$. Dasselbe erhalten wir aber auch ohne Matrix, nämlich durch die Skalarmultiplikation des Vektors mit der Zahl $-1$:
+
+```{math}
+:label: chap03sec01_skalarmultiplikation
+(-1)\cdot\vec{v}=-\vec{v}.
+```
+
+Das zeigt {numref}`Abb. %s <halbdrehung>` für den Einheitsvektor $\vec{e}_1$ und einen beliebigen Vektor $\vec{v}$.
+
+```{figure} pics/halbdrehung.svg
+---
+width: 420px
+name: halbdrehung
+---
+Die Drehung $\mathbf{R}(\pi)$ am Einheitskreis: Der Einheitsvektor $\vec{e}_1$ und ein beliebiger Vektor $\vec{v}$ (grün) zeigen danach in die entgegengesetzte Richtung
+(Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
+```
+
+Für die Drehung um $180^\circ$ gibt es also eine Zahl $s=-1$, deren Skalarmultiplikation die Drehung bedeutet.
+
+Wir fragen uns nun, ob wir auch für andere Drehwinkel Zahlen finden können, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.

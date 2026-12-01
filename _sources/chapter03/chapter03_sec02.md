@@ -1,52 +1,77 @@
-# 3.2 Drehmatrix und Skalarmultiplikation
+# 3.2 Drehung um $\pi/2$ als Skalarmultiplikation
 
-Einen Vektor der Ebene drehen wir um den Winkel $\varphi$, indem wir ihn mit der Drehmatrix
-
-```{math}
-:label: chap03sec02_drehmatrix
-\mathbf{R}(\varphi)=\begin{pmatrix} \cos\varphi & -\sin\varphi \\ \sin\varphi & \cos\varphi \end{pmatrix}
-```
-
-multiplizieren. Ihre Spalten lesen wir mit dem Merksatz aus Abschnitt 3.1 am Einheitskreis ab: Der Einheitsvektor $\vec{e}_1$ zeigt auf den Punkt $(1|0)$ des Einheitskreises. Nach der Drehung zeigt er auf den Punkt $(\cos\varphi\,|\,\sin\varphi)$. Der Einheitsvektor $\vec{e}_2$ zeigt auf den Punkt $(0|1)$. Nach der Drehung zeigt er auf den Punkt $(-\sin\varphi\,|\,\cos\varphi)$ ({numref}`Abb. %s <drehung_einheitsvektoren>`).
-
-```{figure} pics/drehung_einheitsvektoren.svg
----
-width: 460px
-name: drehung_einheitsvektoren
----
-Drehung der Einheitsvektoren $\vec{e}_1$ (blau) und $\vec{e}_2$ (rot) um den Winkel $\varphi$
-(Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
-```
-
-Für $\varphi=\pi$, also für eine Drehung um $180^\circ$, erhalten wir wegen $\cos\pi=-1$ und $\sin\pi=0$ die Matrix
+Die Verbindung zwischen der Skalarmultiplikation {eq}`chap03sec01_skalarmultiplikation` und der Multiplikation mit einer Matrix sehen wir, wenn wir die Skalarmultiplikation als Matrixmultiplikation auffassen:
 
 ```{math}
-:label: chap03sec02_r_pi
-\mathbf{R}(\pi)=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}.
+:label: chap03sec02_skalar_als_matrix
+s\cdot\vec{x}=\left(s\cdot\mathbf{E}_{2}\right)\cdot\vec{x}.
 ```
 
-Sie dreht den Punkt $(1|0)$ des Einheitskreises einen halben Kreis weiter auf den Punkt $(-1|0)$:
-
-$$\mathbf{R}(\pi)\begin{pmatrix} 1 \\ 0 \end{pmatrix}=\begin{pmatrix} -1 \\ 0 \end{pmatrix}.$$
-
-Das gilt nicht nur für diesen Punkt. Die Drehung um $180^\circ$ macht aus jedem Vektor $\vec{v}$ den Vektor $-\vec{v}$. Dasselbe erhalten wir aber auch ohne Matrix, nämlich durch die Skalarmultiplikation des Vektors mit der Zahl $-1$:
+Für $s=-1$ ist die Skalarmultiplikation also die Multiplikation mit der Matrix
 
 ```{math}
-:label: chap03sec02_skalarmultiplikation
-(-1)\cdot\vec{v}=-\vec{v}.
+:label: chap03sec02_minus_eins
+(-1)\cdot\mathbf{E}_{2}=(-1)\cdot\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}=\mathbf{R}(\pi).
 ```
 
-Das zeigt {numref}`Abb. %s <halbdrehung>` für den Einheitsvektor $\vec{e}_1$ und einen beliebigen Vektor $\vec{v}$.
+Wir wollen als Erstes den Fall anschauen, dass wir um $\tfrac{\pi}{2}$ drehen. Diese Drehung erhalten wir mit der Drehmatrix
 
-```{figure} pics/halbdrehung.svg
+```{math}
+:label: chap03sec02_r_pi_halbe
+\mathbf{R}\!\left(\tfrac{\pi}{2}\right)=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}.
+```
+
+Multiplizieren wir $\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$ mit einem Vektor $\vec{v}$, so erhalten wir den um $90^\circ$ gedrehten Vektor $\vec{v}\,'$:
+
+```{math}
+:label: chap03sec02_v_strich
+\vec{v}\,'=\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}.
+```
+
+Wir suchen jetzt eine Zahl, deren Skalarmultiplikation mit einem Vektor einer Drehung um $\tfrac{\pi}{2}$ entspricht. Wir suchen also eine Zahl $s$ mit
+
+```{math}
+:label: chap03sec02_s_gesucht
+\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}=s\cdot\mathbf{E}_{2}\cdot\vec{v}.
+```
+
+Dazu führen wir die Drehung um $\tfrac{\pi}{2}$ auf etwas zurück, das wir schon kennen: Wenn wir den Vektor $\vec{v}\,'$ nochmal um $\tfrac{\pi}{2}$ drehen, erhalten wir insgesamt eine Drehung um $\pi$ und also $-\vec{v}$ ({numref}`Abb. %s <zweimal_viertel>`).
+
+```{figure} pics/zweimal_viertel.svg
 ---
 width: 420px
-name: halbdrehung
+name: zweimal_viertel
 ---
-Die Drehung $\mathbf{R}(\pi)$ am Einheitskreis: Der Einheitsvektor $\vec{e}_1$ und ein beliebiger Vektor $\vec{v}$ (grün) zeigen danach in die entgegengesetzte Richtung
+Der Vektor $\vec{v}$ aus {numref}`Abb. %s <halbdrehung>` wird zweimal um $\tfrac{\pi}{2}$ gedreht und zeigt danach in die entgegengesetzte Richtung
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
-Für die Drehung um $180^\circ$ gibt es also eine Zahl $s=-1$, deren Skalarmultiplikation die Drehung bedeutet.
+Die zweimalige Ausführung der Multiplikation mit $\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$ schreiben wir so:
 
-Wir fragen uns nun, ob wir auch für andere Drehwinkel Zahlen finden können, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.
+```{math}
+:label: chap03sec02_zweimal
+\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}=\mathbf{R}^2\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}.
+```
+
+Die Drehung um $\pi$ können wir statt mit der Drehmatrix $\mathbf{R}(\pi)$ also auch darstellen mit dem Quadrat der Drehmatrix $\mathbf{R}\!\left(\tfrac{\pi}{2}\right)$:
+
+```{math}
+:label: chap03sec02_r_pi_quadrat
+\mathbf{R}(\pi)\cdot\vec{v}=\mathbf{R}^2\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}.
+```
+
+Die linke Seite dieser Gleichung können wir aber mit {eq}`chap03sec02_minus_eins` ersetzen durch $(-1)\cdot\mathbf{E}_{2}\cdot\vec{v}$. Und die rechte Seite können wir nach {eq}`chap03sec02_s_gesucht` ersetzen durch $s^2\cdot\mathbf{E}_{2}^2\cdot\vec{v}$:
+
+```{math}
+:label: chap03sec02_vergleich
+(-1)\cdot\mathbf{E}_{2}\cdot\vec{v}=s^2\cdot\mathbf{E}_{2}^2\cdot\vec{v}.
+```
+
+Die Zahl, deren Skalarmultiplikation einer Drehung um $\tfrac{\pi}{2}$ in der Ebene entspricht, hat also die Eigenschaft
+
+```{math}
+:label: chap03sec02_s_quadrat
+s^2=-1.
+```
+
+Das Quadrat einer reellen Zahl ist aber nie negativ.

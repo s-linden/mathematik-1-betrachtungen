@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>3.2 Drehmatrix und Skalarmultiplikation &#8212; Mathematik: Betrachtungen</title>
+    <title>3.2 Drehung um \(\pi/2\) als Skalarmultiplikation &#8212; Mathematik: Betrachtungen</title>
   
   
   
@@ -68,8 +68,8 @@
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Stichwortverzeichnis" href="../genindex.html" />
     <link rel="search" title="Suche" href="../search.html" />
-    <link rel="next" title="3.3 Drehung um \(\pi/2\) als Skalarmultiplikation" href="chapter03_sec03.html" />
-    <link rel="prev" title="3.1 Die Spalten einer Matrix" href="chapter03_sec01.html" />
+    <link rel="next" title="3.3 Die imaginäre Einheit" href="chapter03_sec03.html" />
+    <link rel="prev" title="3.1 Drehmatrix und Skalarmultiplikation" href="chapter03_sec01.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="de"/>
   <meta name="docsearch:version" content="" />
@@ -233,11 +233,10 @@
 </ul>
 </details></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="chapter03_sec00.html">3. Komplexe Zahlen als Drehungen in der Ebene verstehen</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
-<li class="toctree-l2"><a class="reference internal" href="chapter03_sec01.html">3.1 Die Spalten einer Matrix</a></li>
-<li class="toctree-l2 current active"><a class="current reference internal" href="#">3.2 Drehmatrix und Skalarmultiplikation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="chapter03_sec03.html">3.3 Drehung um <span class="math notranslate nohighlight">\(\pi/2\)</span> als Skalarmultiplikation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="chapter03_sec04.html">3.4 Die imaginäre Einheit</a></li>
-<li class="toctree-l2"><a class="reference internal" href="chapter03_sec05.html">3.5 Drehungen um beliebige Winkel</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter03_sec01.html">3.1 Drehmatrix und Skalarmultiplikation</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">3.2 Drehung um <span class="math notranslate nohighlight">\(\pi/2\)</span> als Skalarmultiplikation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter03_sec03.html">3.3 Die imaginäre Einheit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter03_sec04.html">3.4 Drehungen um beliebige Winkel</a></li>
 </ul>
 </details></li>
 </ul>
@@ -420,7 +419,7 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>3.2 Drehmatrix und Skalarmultiplikation</h1>
+    <h1>3.2 Drehung um \pi/2 als Skalarmultiplikation</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -434,40 +433,45 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="drehmatrix-und-skalarmultiplikation">
-<h1>3.2 Drehmatrix und Skalarmultiplikation<a class="headerlink" href="#drehmatrix-und-skalarmultiplikation" title="Link to this heading">#</a></h1>
-<p>Einen Vektor der Ebene drehen wir um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>, indem wir ihn mit der Drehmatrix</p>
-<div class="math notranslate nohighlight" id="equation-chap03sec02-drehmatrix">
-<span class="eqno">(3.7)<a class="headerlink" href="#equation-chap03sec02-drehmatrix" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\varphi)=\begin{pmatrix} \cos\varphi &amp; -\sin\varphi \\ \sin\varphi &amp; \cos\varphi \end{pmatrix}\end{split}\]</div>
-<p>multiplizieren. Ihre Spalten lesen wir mit dem Merksatz aus Abschnitt 3.1 am Einheitskreis ab: Der Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> zeigt auf den Punkt <span class="math notranslate nohighlight">\((1|0)\)</span> des Einheitskreises. Nach der Drehung zeigt er auf den Punkt <span class="math notranslate nohighlight">\((\cos\varphi\,|\,\sin\varphi)\)</span>. Der Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_2\)</span> zeigt auf den Punkt <span class="math notranslate nohighlight">\((0|1)\)</span>. Nach der Drehung zeigt er auf den Punkt <span class="math notranslate nohighlight">\((-\sin\varphi\,|\,\cos\varphi)\)</span> (<a class="reference internal" href="#drehung-einheitsvektoren"><span class="std std-numref">Abb. 3.2</span></a>).</p>
-<figure class="align-default" id="drehung-einheitsvektoren">
-<a class="reference internal image-reference" href="../_images/drehung_einheitsvektoren.svg"><img alt="../_images/drehung_einheitsvektoren.svg" src="../_images/drehung_einheitsvektoren.svg" style="width: 460px;" />
+  <section class="tex2jax_ignore mathjax_ignore" id="drehung-um-pi-2-als-skalarmultiplikation">
+<h1>3.2 Drehung um <span class="math notranslate nohighlight">\(\pi/2\)</span> als Skalarmultiplikation<a class="headerlink" href="#drehung-um-pi-2-als-skalarmultiplikation" title="Link to this heading">#</a></h1>
+<p>Die Verbindung zwischen der Skalarmultiplikation <a class="reference internal" href="chapter03_sec01.html#equation-chap03sec01-skalarmultiplikation">(3.4)</a> und der Multiplikation mit einer Matrix sehen wir, wenn wir die Skalarmultiplikation als Matrixmultiplikation auffassen:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec02-skalar-als-matrix">
+<span class="eqno">(3.5)<a class="headerlink" href="#equation-chap03sec02-skalar-als-matrix" title="Link to this equation">#</a></span>\[s\cdot\vec{x}=\left(s\cdot\mathbf{E}_{2}\right)\cdot\vec{x}.\]</div>
+<p>Für <span class="math notranslate nohighlight">\(s=-1\)</span> ist die Skalarmultiplikation also die Multiplikation mit der Matrix</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec02-minus-eins">
+<span class="eqno">(3.6)<a class="headerlink" href="#equation-chap03sec02-minus-eins" title="Link to this equation">#</a></span>\[\begin{split}(-1)\cdot\mathbf{E}_{2}=(-1)\cdot\begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}=\begin{pmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}=\mathbf{R}(\pi).\end{split}\]</div>
+<p>Wir wollen als Erstes den Fall anschauen, dass wir um <span class="math notranslate nohighlight">\(\tfrac{\pi}{2}\)</span> drehen. Diese Drehung erhalten wir mit der Drehmatrix</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec02-r-pi-halbe">
+<span class="eqno">(3.7)<a class="headerlink" href="#equation-chap03sec02-r-pi-halbe" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}\!\left(\tfrac{\pi}{2}\right)=\begin{pmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{pmatrix}.\end{split}\]</div>
+<p>Multiplizieren wir <span class="math notranslate nohighlight">\(\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\)</span> mit einem Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span>, so erhalten wir den um <span class="math notranslate nohighlight">\(90^\circ\)</span> gedrehten Vektor <span class="math notranslate nohighlight">\(\vec{v}\,'\)</span>:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec02-v-strich">
+<span class="eqno">(3.8)<a class="headerlink" href="#equation-chap03sec02-v-strich" title="Link to this equation">#</a></span>\[\vec{v}\,'=\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}.\]</div>
+<p>Wir suchen jetzt eine Zahl, deren Skalarmultiplikation mit einem Vektor einer Drehung um <span class="math notranslate nohighlight">\(\tfrac{\pi}{2}\)</span> entspricht. Wir suchen also eine Zahl <span class="math notranslate nohighlight">\(s\)</span> mit</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec02-s-gesucht">
+<span class="eqno">(3.9)<a class="headerlink" href="#equation-chap03sec02-s-gesucht" title="Link to this equation">#</a></span>\[\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}=s\cdot\mathbf{E}_{2}\cdot\vec{v}.\]</div>
+<p>Dazu führen wir die Drehung um <span class="math notranslate nohighlight">\(\tfrac{\pi}{2}\)</span> auf etwas zurück, das wir schon kennen: Wenn wir den Vektor <span class="math notranslate nohighlight">\(\vec{v}\,'\)</span> nochmal um <span class="math notranslate nohighlight">\(\tfrac{\pi}{2}\)</span> drehen, erhalten wir insgesamt eine Drehung um <span class="math notranslate nohighlight">\(\pi\)</span> und also <span class="math notranslate nohighlight">\(-\vec{v}\)</span> (<a class="reference internal" href="#zweimal-viertel"><span class="std std-numref">Abb. 3.3</span></a>).</p>
+<figure class="align-default" id="zweimal-viertel">
+<a class="reference internal image-reference" href="../_images/zweimal_viertel.svg"><img alt="../_images/zweimal_viertel.svg" src="../_images/zweimal_viertel.svg" style="width: 420px;" />
 </a>
 <figcaption>
-<p><span class="caption-number">Abb. 3.2: </span><span class="caption-text">Drehung der Einheitsvektoren <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> (blau) und <span class="math notranslate nohighlight">\(\vec{e}_2\)</span> (rot) um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>
-<span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#drehung-einheitsvektoren" title="Link to this image">#</a></p>
+<p><span class="caption-number">Abb. 3.3: </span><span class="caption-text">Der Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> aus <a class="reference internal" href="chapter03_sec01.html#halbdrehung"><span class="std std-numref">Abb. 3.2</span></a> wird zweimal um <span class="math notranslate nohighlight">\(\tfrac{\pi}{2}\)</span> gedreht und zeigt danach in die entgegengesetzte Richtung
+<span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#zweimal-viertel" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>Für <span class="math notranslate nohighlight">\(\varphi=\pi\)</span>, also für eine Drehung um <span class="math notranslate nohighlight">\(180^\circ\)</span>, erhalten wir wegen <span class="math notranslate nohighlight">\(\cos\pi=-1\)</span> und <span class="math notranslate nohighlight">\(\sin\pi=0\)</span> die Matrix</p>
-<div class="math notranslate nohighlight" id="equation-chap03sec02-r-pi">
-<span class="eqno">(3.8)<a class="headerlink" href="#equation-chap03sec02-r-pi" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\pi)=\begin{pmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}.\end{split}\]</div>
-<p>Sie dreht den Punkt <span class="math notranslate nohighlight">\((1|0)\)</span> des Einheitskreises einen halben Kreis weiter auf den Punkt <span class="math notranslate nohighlight">\((-1|0)\)</span>:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec02-3">
-<span class="eqno">(3.9)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec02-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\pi)\begin{pmatrix} 1 \\ 0 \end{pmatrix}=\begin{pmatrix} -1 \\ 0 \end{pmatrix}.\end{split}\]</div>
-<p>Das gilt nicht nur für diesen Punkt. Die Drehung um <span class="math notranslate nohighlight">\(180^\circ\)</span> macht aus jedem Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> den Vektor <span class="math notranslate nohighlight">\(-\vec{v}\)</span>. Dasselbe erhalten wir aber auch ohne Matrix, nämlich durch die Skalarmultiplikation des Vektors mit der Zahl <span class="math notranslate nohighlight">\(-1\)</span>:</p>
-<div class="math notranslate nohighlight" id="equation-chap03sec02-skalarmultiplikation">
-<span class="eqno">(3.10)<a class="headerlink" href="#equation-chap03sec02-skalarmultiplikation" title="Link to this equation">#</a></span>\[(-1)\cdot\vec{v}=-\vec{v}.\]</div>
-<p>Das zeigt <a class="reference internal" href="#halbdrehung"><span class="std std-numref">Abb. 3.3</span></a> für den Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> und einen beliebigen Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span>.</p>
-<figure class="align-default" id="halbdrehung">
-<a class="reference internal image-reference" href="../_images/halbdrehung.svg"><img alt="../_images/halbdrehung.svg" src="../_images/halbdrehung.svg" style="width: 420px;" />
-</a>
-<figcaption>
-<p><span class="caption-number">Abb. 3.3: </span><span class="caption-text">Die Drehung <span class="math notranslate nohighlight">\(\mathbf{R}(\pi)\)</span> am Einheitskreis: Der Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> und ein beliebiger Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> (grün) zeigen danach in die entgegengesetzte Richtung
-<span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#halbdrehung" title="Link to this image">#</a></p>
-</figcaption>
-</figure>
-<p>Für die Drehung um <span class="math notranslate nohighlight">\(180^\circ\)</span> gibt es also eine Zahl <span class="math notranslate nohighlight">\(s=-1\)</span>, deren Skalarmultiplikation die Drehung bedeutet.</p>
-<p>Wir fragen uns nun, ob wir auch für andere Drehwinkel Zahlen finden können, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.</p>
+<p>Die zweimalige Ausführung der Multiplikation mit <span class="math notranslate nohighlight">\(\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\)</span> schreiben wir so:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec02-zweimal">
+<span class="eqno">(3.10)<a class="headerlink" href="#equation-chap03sec02-zweimal" title="Link to this equation">#</a></span>\[\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}=\mathbf{R}^2\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}.\]</div>
+<p>Die Drehung um <span class="math notranslate nohighlight">\(\pi\)</span> können wir statt mit der Drehmatrix <span class="math notranslate nohighlight">\(\mathbf{R}(\pi)\)</span> also auch darstellen mit dem Quadrat der Drehmatrix <span class="math notranslate nohighlight">\(\mathbf{R}\!\left(\tfrac{\pi}{2}\right)\)</span>:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec02-r-pi-quadrat">
+<span class="eqno">(3.11)<a class="headerlink" href="#equation-chap03sec02-r-pi-quadrat" title="Link to this equation">#</a></span>\[\mathbf{R}(\pi)\cdot\vec{v}=\mathbf{R}^2\!\left(\tfrac{\pi}{2}\right)\cdot\vec{v}.\]</div>
+<p>Die linke Seite dieser Gleichung können wir aber mit <a class="reference internal" href="#equation-chap03sec02-minus-eins">(3.6)</a> ersetzen durch <span class="math notranslate nohighlight">\((-1)\cdot\mathbf{E}_{2}\cdot\vec{v}\)</span>. Und die rechte Seite können wir nach <a class="reference internal" href="#equation-chap03sec02-s-gesucht">(3.9)</a> ersetzen durch <span class="math notranslate nohighlight">\(s^2\cdot\mathbf{E}_{2}^2\cdot\vec{v}\)</span>:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec02-vergleich">
+<span class="eqno">(3.12)<a class="headerlink" href="#equation-chap03sec02-vergleich" title="Link to this equation">#</a></span>\[(-1)\cdot\mathbf{E}_{2}\cdot\vec{v}=s^2\cdot\mathbf{E}_{2}^2\cdot\vec{v}.\]</div>
+<p>Die Zahl, deren Skalarmultiplikation einer Drehung um <span class="math notranslate nohighlight">\(\tfrac{\pi}{2}\)</span> in der Ebene entspricht, hat also die Eigenschaft</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec02-s-quadrat">
+<span class="eqno">(3.13)<a class="headerlink" href="#equation-chap03sec02-s-quadrat" title="Link to this equation">#</a></span>\[s^2=-1.\]</div>
+<p>Das Quadrat einer reellen Zahl ist aber nie negativ.</p>
 </section>
 
     <script type="text/x-thebe-config">
@@ -506,7 +510,7 @@
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">zurück</p>
-        <p class="prev-next-title">3.1 Die Spalten einer Matrix</p>
+        <p class="prev-next-title">3.1 Drehmatrix und Skalarmultiplikation</p>
       </div>
     </a>
     <a class="right-next"
@@ -514,7 +518,7 @@
        title="Nächste Seite">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">weiter</p>
-        <p class="prev-next-title">3.3 Drehung um <span class="math notranslate nohighlight">\(\pi/2\)</span> als Skalarmultiplikation</p>
+        <p class="prev-next-title">3.3 Die imaginäre Einheit</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>

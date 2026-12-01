@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>3.1 Die Spalten einer Matrix &#8212; Mathematik: Betrachtungen</title>
+    <title>3.1 Drehmatrix und Skalarmultiplikation &#8212; Mathematik: Betrachtungen</title>
   
   
   
@@ -68,7 +68,7 @@
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Stichwortverzeichnis" href="../genindex.html" />
     <link rel="search" title="Suche" href="../search.html" />
-    <link rel="next" title="3.2 Drehmatrix und Skalarmultiplikation" href="chapter03_sec02.html" />
+    <link rel="next" title="3.2 Drehung um \(\pi/2\) als Skalarmultiplikation" href="chapter03_sec02.html" />
     <link rel="prev" title="3. Komplexe Zahlen als Drehungen in der Ebene verstehen" href="chapter03_sec00.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="de"/>
@@ -157,10 +157,6 @@
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Auf dieser Seite">
-      <span class="fa-solid fa-outdent"></span>
-    </button>
-  
 </div>
 
     </header>
@@ -237,11 +233,10 @@
 </ul>
 </details></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="chapter03_sec00.html">3. Komplexe Zahlen als Drehungen in der Ebene verstehen</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
-<li class="toctree-l2 current active"><a class="current reference internal" href="#">3.1 Die Spalten einer Matrix</a></li>
-<li class="toctree-l2"><a class="reference internal" href="chapter03_sec02.html">3.2 Drehmatrix und Skalarmultiplikation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="chapter03_sec03.html">3.3 Drehung um <span class="math notranslate nohighlight">\(\pi/2\)</span> als Skalarmultiplikation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="chapter03_sec04.html">3.4 Die imaginäre Einheit</a></li>
-<li class="toctree-l2"><a class="reference internal" href="chapter03_sec05.html">3.5 Drehungen um beliebige Winkel</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">3.1 Drehmatrix und Skalarmultiplikation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter03_sec02.html">3.2 Drehung um <span class="math notranslate nohighlight">\(\pi/2\)</span> als Skalarmultiplikation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter03_sec03.html">3.3 Die imaginäre Einheit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter03_sec04.html">3.4 Drehungen um beliebige Winkel</a></li>
 </ul>
 </details></li>
 </ul>
@@ -413,9 +408,7 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <span class="fa-solid fa-list"></span>
-</button>
+
 </div></div>
       
     </div>
@@ -426,19 +419,11 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>3.1 Die Spalten einer Matrix</h1>
+    <h1>3.1 Drehmatrix und Skalarmultiplikation</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
             
-            <div>
-                <h2> Inhalt </h2>
-            </div>
-            <nav aria-label="Page">
-                <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#wohin-gehen-die-einheitsvektoren">Wohin gehen die Einheitsvektoren?</a></li>
-</ul>
-            </nav>
         </div>
     </div>
 </div>
@@ -448,43 +433,40 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="die-spalten-einer-matrix">
-<h1>3.1 Die Spalten einer Matrix<a class="headerlink" href="#die-spalten-einer-matrix" title="Link to this heading">#</a></h1>
-<p>Wir arbeiten wieder mit einem kartesischen Koordinatensystem mit den Achsen <span class="math notranslate nohighlight">\(1\)</span> und <span class="math notranslate nohighlight">\(2\)</span> und dem Ursprung <span class="math notranslate nohighlight">\(\mathcal{O}\)</span>. Jeden Punkt <span class="math notranslate nohighlight">\(P\,(x|y)\)</span> der Ebene beschreiben wir durch seinen Ortsvektor, also den Pfeil vom Ursprung zum Punkt <span class="math notranslate nohighlight">\(P\)</span>:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec01-1">
-<span class="eqno">(3.1)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec01-1" title="Link to this equation">#</a></span>\[\begin{split}\vec{x}=\begin{pmatrix} x \\ y \end{pmatrix}.\end{split}\]</div>
-<p>Eine <span class="math notranslate nohighlight">\((2\times 2)\)</span>-Matrix <span class="math notranslate nohighlight">\(\mathbf{A}\)</span> macht aus jedem solchen Vektor einen neuen Vektor. Wir multiplizieren dazu die Matrix mit dem Vektor, „Zeile mal Spalte“:</p>
-<div class="math notranslate nohighlight" id="equation-chap03sec01-matrix-mal-vektor">
-<span class="eqno">(3.2)<a class="headerlink" href="#equation-chap03sec01-matrix-mal-vektor" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A}\,\vec{x}=\begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix}=\begin{pmatrix} a\cdot x+b\cdot y \\ c\cdot x+d\cdot y \end{pmatrix}.\end{split}\]</div>
-<p>Der Punkt <span class="math notranslate nohighlight">\(P\)</span> wird also auf einen neuen Punkt abgebildet, dessen Ortsvektor <span class="math notranslate nohighlight">\(\mathbf{A}\,\vec{x}\)</span> ist. Das gilt für jeden Punkt der Ebene. Die Matrix <span class="math notranslate nohighlight">\(\mathbf{A}\)</span> ist damit eine <em>Abbildung</em>: Sie verschiebt alle Punkte der Ebene an neue Orte.</p>
-<section id="wohin-gehen-die-einheitsvektoren">
-<h2>Wohin gehen die Einheitsvektoren?<a class="headerlink" href="#wohin-gehen-die-einheitsvektoren" title="Link to this heading">#</a></h2>
-<p>Um zu verstehen, was eine Matrix mit der Ebene macht, müssen wir zum Glück nicht alle Punkte einzeln ausrechnen. Es reicht, zwei Vektoren zu betrachten, nämlich die beiden Einheitsvektoren</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec01-3">
-<span class="eqno">(3.3)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec01-3" title="Link to this equation">#</a></span>\[\begin{split}\vec{e}_1=\begin{pmatrix} 1 \\ 0 \end{pmatrix}\qquad\text{und}\qquad\vec{e}_2=\begin{pmatrix} 0 \\ 1 \end{pmatrix}.\end{split}\]</div>
-<p>Sie zeigen vom Ursprung aus genau ein Stück nach rechts und genau ein Stück nach oben. Setzen wir sie in Formel <a class="reference internal" href="#equation-chap03sec01-matrix-mal-vektor">(3.2)</a> ein, erhalten wir</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec01-4">
-<span class="eqno">(3.4)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec01-4" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A}\,\vec{e}_1=\begin{pmatrix} {\color{#1565C0}a} \\ {\color{#1565C0}c} \end{pmatrix}\qquad\text{und}\qquad\mathbf{A}\,\vec{e}_2=\begin{pmatrix} {\color{#C62828}b} \\ {\color{#C62828}d} \end{pmatrix}.\end{split}\]</div>
-<p>Das Bild von <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> ist also die erste Spalte der Matrix, und das Bild von <span class="math notranslate nohighlight">\(\vec{e}_2\)</span> ist die zweite Spalte:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec01-5">
-<span class="eqno">(3.5)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec01-5" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A}=\begin{pmatrix} {\color{#1565C0}a} &amp; {\color{#C62828}b} \\ {\color{#1565C0}c} &amp; {\color{#C62828}d} \end{pmatrix}.\end{split}\]</div>
-<div class="admonition-merke-die-spalten-einer-matrix-sind-die-bilder-der-einheitsvektoren admonition">
-<p class="admonition-title">Merke: Die Spalten einer Matrix sind die Bilder der Einheitsvektoren</p>
-<p>In der ersten Spalte einer Matrix steht, wohin die Matrix den Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> abbildet. In der zweiten Spalte steht, wohin sie den Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_2\)</span> abbildet.</p>
-</div>
-<figure class="align-default" id="einheitsquadrat-bild">
-<a class="reference internal image-reference" href="../_images/einheitsquadrat_bild.svg"><img alt="../_images/einheitsquadrat_bild.svg" src="../_images/einheitsquadrat_bild.svg" style="width: 460px;" />
+  <section class="tex2jax_ignore mathjax_ignore" id="drehmatrix-und-skalarmultiplikation">
+<h1>3.1 Drehmatrix und Skalarmultiplikation<a class="headerlink" href="#drehmatrix-und-skalarmultiplikation" title="Link to this heading">#</a></h1>
+<p>Einen Vektor der Ebene drehen wir um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>, indem wir ihn mit der Drehmatrix</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec01-drehmatrix">
+<span class="eqno">(3.1)<a class="headerlink" href="#equation-chap03sec01-drehmatrix" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\varphi)=\begin{pmatrix} \cos\varphi &amp; -\sin\varphi \\ \sin\varphi &amp; \cos\varphi \end{pmatrix}\end{split}\]</div>
+<p>multiplizieren (<a class="reference internal" href="#drehung-vektor"><span class="std std-numref">Abb. 3.1</span></a>).</p>
+<figure class="align-default" id="drehung-vektor">
+<a class="reference internal image-reference" href="../_images/drehung_vektor.svg"><img alt="../_images/drehung_vektor.svg" src="../_images/drehung_vektor.svg" style="width: 440px;" />
 </a>
 <figcaption>
-<p><span class="caption-number">Abb. 3.1: </span><span class="caption-text">Die Matrix <span class="math notranslate nohighlight">\(\mathbf{A}\)</span> aus Formel <a class="reference internal" href="#equation-chap03sec01-beispielmatrix">(3.6)</a> bildet die Einheitsvektoren <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> und <span class="math notranslate nohighlight">\(\vec{e}_2\)</span> auf ihre beiden Spalten ab
-<span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#einheitsquadrat-bild" title="Link to this image">#</a></p>
+<p><span class="caption-number">Abb. 3.1: </span><span class="caption-text">Drehung eines Vektors <span class="math notranslate nohighlight">\(\vec{v}\)</span> um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>
+<span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#drehung-vektor" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>Ein Beispiel zeigt <a class="reference internal" href="#einheitsquadrat-bild"><span class="std std-numref">Abb. 3.1</span></a> mit der Matrix</p>
-<div class="math notranslate nohighlight" id="equation-chap03sec01-beispielmatrix">
-<span class="eqno">(3.6)<a class="headerlink" href="#equation-chap03sec01-beispielmatrix" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{A}=\begin{pmatrix} {\color{#1565C0}2} &amp; {\color{#C62828}-1} \\ {\color{#1565C0}1} &amp; {\color{#C62828}1} \end{pmatrix}.\end{split}\]</div>
-<p>Der Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> wird auf den blauen Pfeil <span class="math notranslate nohighlight">\((2|1)\)</span> abgebildet, der Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_2\)</span> auf den roten Pfeil <span class="math notranslate nohighlight">\((-1|1)\)</span>.</p>
-</section>
+<p>Für <span class="math notranslate nohighlight">\(\varphi=\pi\)</span>, also für eine Drehung um <span class="math notranslate nohighlight">\(180^\circ\)</span>, erhalten wir wegen <span class="math notranslate nohighlight">\(\cos\pi=-1\)</span> und <span class="math notranslate nohighlight">\(\sin\pi=0\)</span> die Matrix</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec01-r-pi">
+<span class="eqno">(3.2)<a class="headerlink" href="#equation-chap03sec01-r-pi" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\pi)=\begin{pmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}.\end{split}\]</div>
+<p>Sie dreht den Punkt <span class="math notranslate nohighlight">\((1|0)\)</span> des Einheitskreises einen halben Kreis weiter auf den Punkt <span class="math notranslate nohighlight">\((-1|0)\)</span>:</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec01-3">
+<span class="eqno">(3.3)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec01-3" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}(\pi)\begin{pmatrix} 1 \\ 0 \end{pmatrix}=\begin{pmatrix} -1 \\ 0 \end{pmatrix}.\end{split}\]</div>
+<p>Das gilt nicht nur für diesen Punkt. Die Drehung um <span class="math notranslate nohighlight">\(180^\circ\)</span> macht aus jedem Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> den Vektor <span class="math notranslate nohighlight">\(-\vec{v}\)</span>. Dasselbe erhalten wir aber auch ohne Matrix, nämlich durch die Skalarmultiplikation des Vektors mit der Zahl <span class="math notranslate nohighlight">\(-1\)</span>:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec01-skalarmultiplikation">
+<span class="eqno">(3.4)<a class="headerlink" href="#equation-chap03sec01-skalarmultiplikation" title="Link to this equation">#</a></span>\[(-1)\cdot\vec{v}=-\vec{v}.\]</div>
+<p>Das zeigt <a class="reference internal" href="#halbdrehung"><span class="std std-numref">Abb. 3.2</span></a> für den Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> und einen beliebigen Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span>.</p>
+<figure class="align-default" id="halbdrehung">
+<a class="reference internal image-reference" href="../_images/halbdrehung.svg"><img alt="../_images/halbdrehung.svg" src="../_images/halbdrehung.svg" style="width: 420px;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Abb. 3.2: </span><span class="caption-text">Die Drehung <span class="math notranslate nohighlight">\(\mathbf{R}(\pi)\)</span> am Einheitskreis: Der Einheitsvektor <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> und ein beliebiger Vektor <span class="math notranslate nohighlight">\(\vec{v}\)</span> (grün) zeigen danach in die entgegengesetzte Richtung
+<span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#halbdrehung" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Für die Drehung um <span class="math notranslate nohighlight">\(180^\circ\)</span> gibt es also eine Zahl <span class="math notranslate nohighlight">\(s=-1\)</span>, deren Skalarmultiplikation die Drehung bedeutet.</p>
+<p>Wir fragen uns nun, ob wir auch für andere Drehwinkel Zahlen finden können, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.</p>
 </section>
 
     <script type="text/x-thebe-config">
@@ -531,7 +513,7 @@
        title="Nächste Seite">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">weiter</p>
-        <p class="prev-next-title">3.2 Drehmatrix und Skalarmultiplikation</p>
+        <p class="prev-next-title">3.2 Drehung um <span class="math notranslate nohighlight">\(\pi/2\)</span> als Skalarmultiplikation</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -541,23 +523,6 @@
             </div>
             
             
-              
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
-                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
-
-
-  <div class="sidebar-secondary-item"><div
-    id="pst-page-navigation-heading-2"
-    class="page-toc tocsection onthispage">
-    <i class="fa-solid fa-list"></i> Inhalt
-  </div>
-  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
-    <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#wohin-gehen-die-einheitsvektoren">Wohin gehen die Einheitsvektoren?</a></li>
-</ul>
-  </nav></div>
-
-</div></div>
               
             
           </div>
