@@ -136,10 +136,69 @@ def zahlenebene(punkt, kath1, kath2, datei, kreis=True, r=1.0, hyp=None):
 
 
 zahlenebene(r"$a+b\,\mathrm{i}$", r"$a$", r"$b$", "zahlenebene_einheitskreis.svg", kreis=False, r=1.5)
-# Polardarstellung: Abstand r und Winkel phi
-zahlenebene(r"$z$", r"$r\,\cos\varphi$", r"$r\,\sin\varphi$", "zahlenebene_polar.svg", kreis=False, r=1.5, hyp=r"$r$")
-# dieselbe Zeichnung mit cos(phi) + i sin(phi) am Einheitskreis
-zahlenebene(r"$\cos\varphi+\mathrm{i}\,\sin\varphi$", r"$\cos\varphi$", r"$\sin\varphi$", "drehzahl_einheitskreis.svg")
+
+# Polardarstellung: Betrag r und Argument phi (fett), dazu die Drehung um psi
+GRUEN = "#2E7D32"
+fig = plt.figure(figsize=(6.6, 5.0))
+ax = fig.add_axes([0, 0, 1, 1])
+achsen(ax, (-1.75, 2.35), (-0.55, 1.95), namen=("", ""))
+ax.text(2.2, -0.1, r"$\mathrm{Re}(z)$", color=HELL, ha="right", va="top", fontsize=14)
+ax.text(-0.1, 1.8, r"$\mathrm{Im}(z)$", color=HELL, ha="right", va="top", fontsize=14)
+for P, n in [((1, 0), "$1$"), ((-1, 0), "$-1$"), ((0, 1), r"$\mathrm{i}$")]:
+    if P[1] == 0:
+        ax.plot([P[0], P[0]], [-0.05, 0.05], color=DGRAU, lw=1.0, zorder=6)
+        ax.text(P[0], -0.09, n, ha="center", va="top")
+    else:
+        ax.plot([-0.05, 0.05], [P[1], P[1]], color=DGRAU, lw=1.0, zorder=6)
+        ax.text(-0.09, P[1], n, ha="right", va="center")
+phi, psi, r = np.radians(30), np.radians(75), 1.5
+C, S = r * np.cos(phi), r * np.sin(phi)
+ax.plot([0, C], [0, 0], color=ROT2, lw=2.2, zorder=5)
+ax.plot([C, C], [0, S], color=BLAU2, lw=2.2, zorder=5)
+ax.plot([0, C], [0, S], "k", lw=2.4, zorder=5)
+ax.add_patch(Arc((0, 0), 0.6, 0.6, theta1=0, theta2=np.degrees(phi), color="k", lw=1.8))
+ax.text(0.42 * np.cos(phi / 2), 0.42 * np.sin(phi / 2), r"$\mathbfit{\varphi}$", ha="center", va="center", fontsize=15)
+ax.text(C / 2 - 0.02, S / 2 + 0.06, r"$\mathbfit{r}$", ha="right", va="bottom", fontsize=16)
+ax.plot(C, S, "o", ms=5, mfc="white", mec="k", zorder=7)
+ax.text(C + 0.06, S + 0.04, r"$z$", ha="left", va="bottom", fontsize=14)
+ax.text(C / 2, -0.06, r"$r\,\cos\varphi$", ha="center", va="top", color=ROT2, fontsize=13)
+ax.text(C + 0.05, S / 2, r"$r\,\sin\varphi$", ha="left", va="center", color=BLAU2, fontsize=13)
+# gedrehter Vektor
+G = r * np.array([np.cos(phi + psi), np.sin(phi + psi)])
+pfeil(ax, G, GRUEN, lw=1.6)
+ax.plot(*G, "o", ms=5, mfc="white", mec="k", zorder=7)
+ax.text(G[0] - 0.08, G[1] + 0.02, r"$(\cos\psi+\mathrm{i}\,\sin\psi)\cdot z$", color=GRUEN, ha="right", va="bottom", fontsize=13)
+ax.add_patch(Arc((0, 0), 1.7, 1.7, theta1=np.degrees(phi), theta2=np.degrees(phi + psi), color=GRAU, lw=0.9))
+m = phi + psi / 2
+ax.text(0.98 * np.cos(m), 0.98 * np.sin(m), r"$\psi$", color=GRAU, ha="center", va="center")
+fig.savefig(os.path.join(ORDNER, "zahlenebene_polar.svg"), transparent=True)
+
+# z_1 auf dem Einheitskreis und um psi weitergedreht
+phi, psi = np.radians(30), np.radians(75)
+fig = plt.figure(figsize=(6.6, 5.4))
+ax = fig.add_axes([0, 0, 1, 1])
+achsen(ax, (-1.75, 2.35), (-1.45, 1.55), namen=("", ""))
+ax.text(2.2, -0.1, r"$\mathrm{Re}(z)$", color=HELL, ha="right", va="top", fontsize=14)
+ax.text(-0.1, 1.4, r"$\mathrm{Im}(z)$", color=HELL, ha="right", va="top", fontsize=14)
+ax.plot(np.cos(t), np.sin(t), "k", lw=0.8, ls=(0, (4, 3)))
+for P, n, ha, va, dx, dy in [((1, 0), "$1$", "left", "top", 0.05, -0.05), ((0, 1), r"$\mathrm{i}$", "left", "bottom", 0.06, 0.04),
+                              ((-1, 0), "$-1$", "right", "top", -0.05, -0.05), ((0, -1), r"$-\mathrm{i}$", "left", "top", 0.06, -0.04)]:
+    ax.plot(*P, "o", ms=5, mfc="k", mec="k", zorder=6)
+    ax.text(P[0] + dx, P[1] + dy, n, ha=ha, va=va)
+Z1 = np.array([np.cos(phi), np.sin(phi)])
+Z2 = np.array([np.cos(phi + psi), np.sin(phi + psi)])
+ax.plot([0, Z1[0]], [0, Z1[1]], "k", lw=1.2)
+ax.plot([0, Z2[0]], [0, Z2[1]], color=GRUEN, lw=1.6)
+for P in (Z1, Z2):
+    ax.plot(*P, "o", ms=5, mfc="white", mec="k", zorder=7)
+ax.text(Z1[0] + 0.06, Z1[1] + 0.04, r"$z_1$", ha="left", va="bottom", fontsize=14)
+ax.text(Z2[0] - 0.06, Z2[1] + 0.06, r"$z_{1,\mathrm{gedreht}}$", color=GRUEN, ha="right", va="bottom", fontsize=14)
+ax.add_patch(Arc((0, 0), 0.5, 0.5, theta1=0, theta2=np.degrees(phi), color=GRAU, lw=0.8))
+ax.text(0.36 * np.cos(phi / 2), 0.36 * np.sin(phi / 2), r"$\varphi$", color=GRAU, ha="center", va="center")
+ax.add_patch(Arc((0, 0), 0.9, 0.9, theta1=np.degrees(phi), theta2=np.degrees(phi + psi), color=GRAU, lw=0.8))
+m = phi + psi / 2
+ax.text(0.58 * np.cos(m), 0.58 * np.sin(m), r"$\psi$", color=GRAU, ha="center", va="center")
+fig.savefig(os.path.join(ORDNER, "z1_gedreht.svg"), transparent=True)
 # Abb.: Drehung in n kleinen Schritten (1 + i phi/n)^n nähert sich cos(phi) + i sin(phi)
 phi = 2.0
 fig = plt.figure(figsize=(6.4, 5.0))
