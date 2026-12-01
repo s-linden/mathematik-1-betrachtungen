@@ -66,7 +66,7 @@ Aber was müssen wir als Basis $q$ wählen?
 
 ## Die Basis finden
 
-Dazu leiten wir beide Seiten von {eq}`chap03sec05_ansatz` nach $\varphi$ ab. Für die linke Seite erhalten wir mit {eq}`chap03sec03_i_quadrat`
+Dazu leiten wir beide Seiten von {eq}`chap03sec05_ansatz` nach $\varphi$ ab. Für die linke Seite erhalten wir mit $\mathrm{i}^2=-1$:
 
 ```{math}
 :label: chap03sec05_ableitung_d
