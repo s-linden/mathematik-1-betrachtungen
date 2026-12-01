@@ -4,7 +4,7 @@ Nun können wir auch für jeden anderen Drehwinkel $\varphi$ die passende Zahl a
 
 ```{math}
 :label: chap03sec04_drehzahl
-\mathbf{R}(\varphi)\cdot\vec{e}_1=\cos\varphi\cdot\vec{e}_1+\sin\varphi\cdot\vec{e}_2=(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\vec{e}_1.
+\mathbf{R}_{\varphi}\cdot\vec{e}_1=\cos\varphi\cdot\vec{e}_1+\sin\varphi\cdot\vec{e}_2=(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\vec{e}_1.
 ```
 
 ```{figure} pics/drehzahl_einheitskreis.svg
@@ -22,7 +22,7 @@ $$(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot(a+b\,\mathrm{i})\cdot\vec{e}_1=\big
 
 Die Drehmatrix {eq}`chap03sec01_drehmatrix` liefert denselben Vektor:
 
-$$\mathbf{R}(\varphi)\cdot\begin{pmatrix} a \\ b \end{pmatrix}=\begin{pmatrix} a\cos\varphi-b\sin\varphi \\ a\sin\varphi+b\cos\varphi \end{pmatrix}.$$
+$$\mathbf{R}_{\varphi}\cdot\begin{pmatrix} a \\ b \end{pmatrix}=\begin{pmatrix} a\cos\varphi-b\sin\varphi \\ a\sin\varphi+b\cos\varphi \end{pmatrix}.$$
 
 ```{admonition} Merke: Drehen heißt Multiplizieren
 Die Skalarmultiplikation mit der Zahl $\cos\varphi+\mathrm{i}\,\sin\varphi$ dreht jeden Vektor der Ebene um den Winkel $\varphi$.

@@ -47,7 +47,7 @@ ax.plot(np.cos(t), np.sin(t), "k", lw=0.8, ls=(0, (4, 3)))
 pfeil(ax, v, GRUEN, lw=1.6)
 pfeil(ax, w, GRUEN, lw=1.6)
 ax.text(v[0] + 0.05, v[1] - 0.02, r"$\vec{v}$", color=GRUEN, ha="left", va="center")
-ax.text(w[0] - 0.06, w[1] - 0.02, r"$\mathbf{R}(\varphi)\,\vec{v}$", color=GRUEN, ha="right", va="center")
+ax.text(w[0] - 0.06, w[1] - 0.02, r"$\mathbf{R}_{\varphi}\,\vec{v}$", color=GRUEN, ha="right", va="center")
 ax.add_patch(Arc((0, 0), 0.7, 0.7, theta1=np.degrees(alpha), theta2=np.degrees(alpha + phi), color=GRAU, lw=0.8))
 m = alpha + phi / 2
 ax.text(0.47 * np.cos(m), 0.47 * np.sin(m), r"$\varphi$", color=GRAU, ha="center", va="center")
@@ -65,7 +65,7 @@ pfeil(ax, (-1, 0), DGRAU, lw=1.6)
 for P in [(1, 0), (-1, 0)]:
     ax.plot(*P, "o", ms=5, mfc="white", mec="k", zorder=6)
 ax.text(0.5, 0.06, r"$\vec{e}_1$", ha="center", va="bottom")
-ax.text(-0.5, 0.06, r"$\mathbf{R}(\pi)\,\vec{e}_1=-\vec{e}_1$", ha="center", va="bottom")
+ax.text(-0.5, 0.06, r"$\mathbf{R}_{\pi}\,\vec{e}_1=-\vec{e}_1$", ha="center", va="bottom")
 bog = np.linspace(0.2, np.pi - 0.2, 80)
 ax.plot(1.22 * np.cos(bog), 1.22 * np.sin(bog), color=GRAU, lw=0.9)
 ende = np.pi - 0.2
@@ -77,7 +77,7 @@ w = np.radians(55); v = 0.85 * np.array([np.cos(w), np.sin(w)])
 pfeil(ax, v, GRUEN, lw=1.6)
 pfeil(ax, -v, GRUEN, lw=1.6)
 ax.text(v[0] + 0.05, v[1] + 0.02, r"$\vec{v}$", color=GRUEN, ha="left", va="bottom")
-ax.text(-v[0] + 0.1, -v[1] + 0.02, r"$\mathbf{R}(\pi)\,\vec{v}=-\vec{v}$", color=GRUEN, ha="left", va="center")
+ax.text(-v[0] + 0.1, -v[1] + 0.02, r"$\mathbf{R}_{\pi}\,\vec{v}=-\vec{v}$", color=GRUEN, ha="left", va="center")
 fig.savefig(os.path.join(ORDNER, "halbdrehung.svg"), transparent=True)
 
 
@@ -90,8 +90,8 @@ t = np.linspace(0, 2 * np.pi, 400)
 ax.plot(np.cos(t), np.sin(t), "k", lw=0.8, ls=(0, (4, 3)))
 w = np.radians(55); r = 0.85
 for k, (name, ha, va, dx, dy) in enumerate([(r"$\vec{v}$", "left", "bottom", 0.05, 0.02),
-                                            (r"$\vec{v}\,'=\mathbf{R}(\pi/2)\,\vec{v}$", "right", "bottom", -0.05, 0.02),
-                                            (r"$\mathbf{R}^2(\pi/2)\,\vec{v}=-\vec{v}$", "left", "top", 0.08, 0.0)]):
+                                            (r"$\vec{v}\,'=\mathbf{R}_{\pi/2}\,\vec{v}$", "right", "bottom", -0.05, 0.02),
+                                            (r"$\mathbf{R}_{\pi/2}^2\,\vec{v}=-\vec{v}$", "left", "top", 0.08, 0.0)]):
     a = w + k * np.pi / 2
     P = r * np.array([np.cos(a), np.sin(a)])
     pfeil(ax, P, GRUEN, lw=1.6)
