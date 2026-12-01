@@ -70,7 +70,7 @@ Dazu leiten wir beide Seiten von {eq}`chap03sec05_ansatz` nach $\varphi$ ab. Fü
 
 ```{math}
 :label: chap03sec05_ableitung_d
-\frac{\mathrm{d}}{\mathrm{d}\varphi}\,d(\varphi)=-\sin\varphi+\mathrm{i}\cdot\cos\varphi=\mathrm{i}\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi)=\mathrm{i}\cdot d(\varphi),
+\frac{\mathrm{d}}{\mathrm{d}\varphi}\left(\cos\varphi+\mathrm{i}\cdot\sin\varphi\right)=-\sin\varphi+\mathrm{i}\cdot\cos\varphi=\mathrm{i}\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi)=\mathrm{i}\cdot d(\varphi),
 ```
 
 und für die rechte Seite
