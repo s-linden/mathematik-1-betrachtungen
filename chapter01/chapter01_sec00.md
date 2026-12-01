@@ -1,4 +1,4 @@
-# 1. Aussagenlogik
+# 1. Schlüsse richtig ziehen
 
 Mathematik ist eine strukturierte Art des Denkens. Wir gehen von Annahmen aus und ziehen daraus Schritt für Schritt logische Schlüsse. Jeder Schluss führt zu einer neuen Aussage, die wieder Ausgangspunkt für den nächsten Schluss sein kann. So entsteht eine Kette von Schlüssen, an deren Ende ein Ergebnis steht.
 

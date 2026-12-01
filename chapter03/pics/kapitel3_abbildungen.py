@@ -1,4 +1,4 @@
-"""Abbildungen zu Kapitel 3 „Drehen durch Multiplizieren“ (Einheitsquadrat, gedrehte Einheitsvektoren, halbe Drehung, zweimal Vierteldrehung, Zahlenebene).
+"""Abbildungen zu Kapitel 3 „Komplexe Zahlen als Drehungen in der Ebene verstehen“ (Einheitsquadrat, gedrehte Einheitsvektoren, halbe Drehung, zweimal Vierteldrehung, Zahlenebene).
 Stil wie Kapitel 2: Achsen hellgrau mit den Namen 1 und 2, Ursprung O, STIX-Schrift.
 Bild des ersten Einheitsvektors (erste Spalte) blau, Bild des zweiten (zweite Spalte) rot.
 Aufruf: python3 matrizen_abbildungen.py"""
