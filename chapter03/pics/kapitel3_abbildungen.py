@@ -100,7 +100,7 @@ fig.savefig(os.path.join(ORDNER, "zweimal_viertel.svg"), transparent=True)
 # Abb. 3.4: Gaußsche Zahlenebene mit Einheitskreis: 1, i, -1, -i und a + b i
 ROT2, BLAU2 = "#C62828", "#1565C0"
 
-def zahlenebene(punkt, kath1, kath2, datei, kreis=True, r=1.0):
+def zahlenebene(punkt, kath1, kath2, datei, kreis=True, r=1.0, hyp=None):
     phi = np.radians(30)
     fig = plt.figure(figsize=(6.6, 5.4))
     ax = fig.add_axes([0, 0, 1, 1])
@@ -130,10 +130,14 @@ def zahlenebene(punkt, kath1, kath2, datei, kreis=True, r=1.0):
     ax.text(C + 0.06, S + 0.04, punkt, ha="left", va="bottom", fontsize=14)
     ax.text(C / 2, -0.06, kath1, ha="center", va="top", color=ROT2, fontsize=13)
     ax.text(C + 0.05, S / 2, kath2, ha="left", va="center", color=BLAU2, fontsize=13)
+    if hyp:
+        ax.text(C / 2 - 0.05, S / 2 + 0.05, hyp, ha="right", va="bottom", fontsize=14)
     fig.savefig(os.path.join(ORDNER, datei), transparent=True)
 
 
 zahlenebene(r"$a+b\,\mathrm{i}$", r"$a$", r"$b$", "zahlenebene_einheitskreis.svg", kreis=False, r=1.5)
-# Abb. 3.6: dieselbe Zeichnung mit cos(phi) + i sin(phi)
+# Polardarstellung: Abstand r und Winkel phi
+zahlenebene(r"$z$", r"$r\,\cos\varphi$", r"$r\,\sin\varphi$", "zahlenebene_polar.svg", kreis=False, r=1.5, hyp=r"$r$")
+# dieselbe Zeichnung mit cos(phi) + i sin(phi) am Einheitskreis
 zahlenebene(r"$\cos\varphi+\mathrm{i}\,\sin\varphi$", r"$\cos\varphi$", r"$\sin\varphi$", "drehzahl_einheitskreis.svg")
 print("ok")
