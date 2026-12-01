@@ -140,4 +140,29 @@ zahlenebene(r"$a+b\,\mathrm{i}$", r"$a$", r"$b$", "zahlenebene_einheitskreis.svg
 zahlenebene(r"$z$", r"$r\,\cos\varphi$", r"$r\,\sin\varphi$", "zahlenebene_polar.svg", kreis=False, r=1.5, hyp=r"$r$")
 # dieselbe Zeichnung mit cos(phi) + i sin(phi) am Einheitskreis
 zahlenebene(r"$\cos\varphi+\mathrm{i}\,\sin\varphi$", r"$\cos\varphi$", r"$\sin\varphi$", "drehzahl_einheitskreis.svg")
+# Abb.: Drehung in n kleinen Schritten (1 + i phi/n)^n nähert sich cos(phi) + i sin(phi)
+phi = 2.0
+fig = plt.figure(figsize=(6.4, 5.0))
+ax = fig.add_axes([0, 0, 1, 1])
+achsen(ax, (-1.75, 1.85), (-0.55, 2.0), namen=("", ""))
+ax.text(1.7, -0.1, r"$\mathrm{Re}(z)$", color=HELL, ha="right", va="top", fontsize=14)
+ax.text(-0.1, 1.85, r"$\mathrm{Im}(z)$", color=HELL, ha="right", va="top", fontsize=14)
+ax.plot(np.cos(t), np.sin(t), lw=0.6, ls=(0, (4, 3)), color=HELL)
+bog = np.linspace(0, phi, 200)
+ax.plot(np.cos(bog), np.sin(bog), "k", lw=1.6, zorder=4)
+for n, farbe, ms in [(3, ROT, 4.5), (8, BLAU, 3.5)]:
+    z = (1 + 1j * phi / n) ** np.arange(n + 1)
+    ax.plot(z.real, z.imag, "-o", color=farbe, lw=1.1, ms=ms, zorder=5)
+zn = (1 + 1j * phi / 3) ** 3
+ax.text(zn.real - 0.06, zn.imag, r"$\left(1+\mathrm{i}\,\frac{\varphi}{3}\right)^3$", color=ROT, ha="right", va="center", fontsize=13)
+zn = (1 + 1j * phi / 8) ** 8
+ax.text(zn.real - 0.06, zn.imag, r"$\left(1+\mathrm{i}\,\frac{\varphi}{8}\right)^8$", color=BLAU, ha="right", va="center", fontsize=13)
+ax.plot(np.cos(phi), np.sin(phi), "o", ms=5, mfc="white", mec="k", zorder=7)
+ax.text(np.cos(phi) - 0.02, np.sin(phi) - 0.1, r"$\cos\varphi+\mathrm{i}\,\sin\varphi$", ha="right", va="top", fontsize=13)
+ax.plot(1, 0, "o", ms=5, mfc="k", mec="k", zorder=7)
+ax.text(1.04, -0.06, "$1$", ha="left", va="top")
+ax.add_patch(Arc((0, 0), 0.5, 0.5, theta1=0, theta2=np.degrees(phi), color=GRAU, lw=0.8))
+ax.text(0.33 * np.cos(phi / 2), 0.33 * np.sin(phi / 2), r"$\varphi$", color=GRAU, ha="center", va="center")
+fig.savefig(os.path.join(ORDNER, "euler_schritte.svg"), transparent=True)
+
 print("ok")
