@@ -80,14 +80,14 @@ und für die rechte Seite
 \frac{\mathrm{d}}{\mathrm{d}\varphi}\,q^{\varphi}=\ln q\cdot q^{\varphi}=\ln q\cdot d(\varphi).
 ```
 
-Durch Vergleich von {eq}`chap03sec05_ableitung_d` und {eq}`chap03sec05_ableitung_potenz` sehen wir, dass
+Beide Seiten müssen gleich sein. Also muss gelten:
 
 ```{math}
 :label: chap03sec05_ln_q
 \mathrm{i}=\ln q
 ```
 
-sein muss. Wir wenden auf beiden Seiten die $e$-Funktion an und erhalten:
+Wir wenden auf beiden Seiten die $e$-Funktion an und erhalten:
 
 ```{math}
 :label: chap03sec05_q
