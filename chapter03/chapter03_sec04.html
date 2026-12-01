@@ -447,32 +447,22 @@
 <a class="reference internal image-reference" href="../_images/zahlenebene_polar.svg"><img alt="../_images/zahlenebene_polar.svg" src="../_images/zahlenebene_polar.svg" style="width: 460px;" />
 </a>
 <figcaption>
-<p><span class="caption-number">Abb. 3.5: </span><span class="caption-text">Die komplexe Zahl <span class="math notranslate nohighlight">\(z\)</span> mit dem Abstand <span class="math notranslate nohighlight">\(r\)</span> vom Ursprung und dem Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>
+<p><span class="caption-number">Abb. 3.5: </span><span class="caption-text">Die komplexe Zahl <span class="math notranslate nohighlight">\(z\)</span> mit dem Betrag <span class="math notranslate nohighlight">\(r\)</span> und dem Argument <span class="math notranslate nohighlight">\(\varphi\)</span> und ihre Drehung um den Winkel <span class="math notranslate nohighlight">\(\psi\)</span> (grün)
 <span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#zahlenebene-polar" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>Nun können wir auch für jeden anderen Drehwinkel <span class="math notranslate nohighlight">\(\varphi\)</span> die passende Zahl angeben. Drehen wir <span class="math notranslate nohighlight">\(\vec{e}_1\)</span> um <span class="math notranslate nohighlight">\(\varphi\)</span>, dann zeigt er auf den Punkt <span class="math notranslate nohighlight">\((\cos\varphi\,|\,\sin\varphi)\)</span> des Einheitskreises (<a class="reference internal" href="#drehzahl-einheitskreis"><span class="std std-numref">Abb. 3.6</span></a>). Denn im rechtwinkligen Dreieck mit der Hypotenuse <span class="math notranslate nohighlight">\(1\)</span> ist die Ankathete des Winkels <span class="math notranslate nohighlight">\(\varphi\)</span> gleich <span class="math notranslate nohighlight">\(\cos\varphi\)</span> und die Gegenkathete gleich <span class="math notranslate nohighlight">\(\sin\varphi\)</span>. Mit <a class="reference internal" href="chapter03_sec03.html#equation-chap03sec03-komplexe-zahl">(3.19)</a> ist das</p>
-<div class="math notranslate nohighlight" id="equation-chap03sec04-drehzahl">
-<span class="eqno">(3.24)<a class="headerlink" href="#equation-chap03sec04-drehzahl" title="Link to this equation">#</a></span>\[\mathbf{R}_{\varphi}\cdot\vec{e}_1=\cos\varphi\cdot\vec{e}_1+\sin\varphi\cdot\vec{e}_2=(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot\vec{e}_1.\]</div>
-<figure class="align-default" id="drehzahl-einheitskreis">
-<a class="reference internal image-reference" href="../_images/drehzahl_einheitskreis.svg"><img alt="../_images/drehzahl_einheitskreis.svg" src="../_images/drehzahl_einheitskreis.svg" style="width: 460px;" />
-</a>
-<figcaption>
-<p><span class="caption-number">Abb. 3.6: </span><span class="caption-text">Der Einheitskreis in der Gaußschen Zahlenebene. Die Multiplikation mit der Zahl <span class="math notranslate nohighlight">\(\cos\varphi+\mathrm{i}\,\sin\varphi\)</span> dreht um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>
-<span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#drehzahl-einheitskreis" title="Link to this image">#</a></p>
-</figcaption>
-</figure>
-<p>Gilt das für jeden Vektor? Ein beliebiger Vektor ist nach <a class="reference internal" href="chapter03_sec03.html#equation-chap03sec03-komplexe-zahl">(3.19)</a> <span class="math notranslate nohighlight">\(\vec{v}=(a+b\,\mathrm{i})\cdot\vec{e}_1\)</span>. Multiplizieren wir ihn mit <span class="math notranslate nohighlight">\(\cos\varphi+\mathrm{i}\,\sin\varphi\)</span>, erhalten wir mit <a class="reference internal" href="chapter03_sec03.html#equation-chap03sec03-i-quadrat">(3.15)</a>:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec04-4">
-<span class="eqno">(3.25)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec04-4" title="Link to this equation">#</a></span>\[(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot(a+b\,\mathrm{i})\cdot\vec{e}_1=\big((a\cos\varphi-b\sin\varphi)+\mathrm{i}\,(a\sin\varphi+b\cos\varphi)\big)\cdot\vec{e}_1.\]</div>
+<p>Nun drehen wir den Vektor <span class="math notranslate nohighlight">\(\vec{v}=z\cdot\vec{e}_1=(a+b\,\mathrm{i})\cdot\vec{e}_1\)</span> um einen beliebigen Winkel <span class="math notranslate nohighlight">\(\psi\)</span> (<a class="reference internal" href="#zahlenebene-polar"><span class="std std-numref">Abb. 3.5</span></a>). Für <span class="math notranslate nohighlight">\(\psi=\pi\)</span> haben wir in Abschnitt 3.1 die Zahl <span class="math notranslate nohighlight">\(-1=\cos\pi+\mathrm{i}\,\sin\pi\)</span> gefunden, für <span class="math notranslate nohighlight">\(\psi=\tfrac{\pi}{2}\)</span> in Abschnitt 3.3 die Zahl <span class="math notranslate nohighlight">\(\mathrm{i}=\cos\tfrac{\pi}{2}+\mathrm{i}\,\sin\tfrac{\pi}{2}\)</span>. Wir vermuten deshalb, dass die Drehung um <span class="math notranslate nohighlight">\(\psi\)</span> die Skalarmultiplikation mit <span class="math notranslate nohighlight">\(\cos\psi+\mathrm{i}\,\sin\psi\)</span> ist. Multiplizieren wir <span class="math notranslate nohighlight">\(\vec{v}\)</span> damit, erhalten wir mit <a class="reference internal" href="chapter03_sec03.html#equation-chap03sec03-i-quadrat">(3.15)</a>:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec04-drehung-v">
+<span class="eqno">(3.24)<a class="headerlink" href="#equation-chap03sec04-drehung-v" title="Link to this equation">#</a></span>\[(\cos\psi+\mathrm{i}\,\sin\psi)\cdot(a+b\,\mathrm{i})\cdot\vec{e}_1=\big((a\cos\psi-b\sin\psi)+\mathrm{i}\,(a\sin\psi+b\cos\psi)\big)\cdot\vec{e}_1.\]</div>
 <p>Die Drehmatrix <a class="reference internal" href="chapter03_sec01.html#equation-chap03sec01-drehmatrix">(3.1)</a> liefert denselben Vektor:</p>
-<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec04-5">
-<span class="eqno">(3.26)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec04-5" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}_{\varphi}\cdot\begin{pmatrix} a \\ b \end{pmatrix}=\begin{pmatrix} a\cos\varphi-b\sin\varphi \\ a\sin\varphi+b\cos\varphi \end{pmatrix}.\end{split}\]</div>
+<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec04-4">
+<span class="eqno">(3.25)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec04-4" title="Link to this equation">#</a></span>\[\begin{split}\mathbf{R}_{\psi}\cdot\begin{pmatrix} a \\ b \end{pmatrix}=\begin{pmatrix} a\cos\psi-b\sin\psi \\ a\sin\psi+b\cos\psi \end{pmatrix}.\end{split}\]</div>
+<p>Die Vermutung stimmt also.</p>
 <div class="admonition-merke-drehen-heiszt-multiplizieren admonition">
 <p class="admonition-title">Merke: Drehen heißt Multiplizieren</p>
-<p>Die Skalarmultiplikation mit der Zahl <span class="math notranslate nohighlight">\(\cos\varphi+\mathrm{i}\,\sin\varphi\)</span> dreht jeden Vektor der Ebene um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span>.</p>
+<p>Die Skalarmultiplikation mit der Zahl <span class="math notranslate nohighlight">\(\cos\psi+\mathrm{i}\,\sin\psi\)</span> dreht jeden Vektor der Ebene um den Winkel <span class="math notranslate nohighlight">\(\psi\)</span>.</p>
 </div>
-<p>Für <span class="math notranslate nohighlight">\(\varphi=\pi\)</span> ist das die Zahl <span class="math notranslate nohighlight">\(\cos\pi+\mathrm{i}\,\sin\pi=-1\)</span>, und für <span class="math notranslate nohighlight">\(\varphi=\tfrac{\pi}{2}\)</span> die Zahl <span class="math notranslate nohighlight">\(\cos\tfrac{\pi}{2}+\mathrm{i}\,\sin\tfrac{\pi}{2}=\mathrm{i}\)</span>. Damit haben wir für jeden Drehwinkel eine Zahl gefunden, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.</p>
+<p>Damit haben wir für jeden Drehwinkel eine Zahl gefunden, deren Skalarmultiplikation die Drehung um diesen Winkel bedeutet.</p>
 </section>
 
     <script type="text/x-thebe-config">

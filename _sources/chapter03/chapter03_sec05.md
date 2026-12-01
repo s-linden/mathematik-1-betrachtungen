@@ -1,20 +1,64 @@
 # 3.5 Die Eulersche Darstellung
 
-Drehen wir einen Vektor erst um den Winkel $\varphi$ und dann um den Winkel $\psi$, so haben wir ihn insgesamt um $\varphi+\psi$ gedreht. Für die Zahlen, deren Skalarmultiplikation diese Drehungen bedeutet, heißt das:
+Sei $z_1$ eine komplexe Zahl mit Betrag $1$ und Argument $\varphi$:
+
+```{math}
+:label: chap03sec05_z1
+z_1=\cos\varphi+\mathrm{i}\cdot\sin\varphi.
+```
+
+Wenn wir sie um $\psi$ drehen wollen, müssen wir sie nach {eq}`chap03sec04_drehung_v` mit $\cos\psi+\mathrm{i}\cdot\sin\psi$ multiplizieren:
+
+```{math}
+:label: chap03sec05_z1_gedreht_produkt
+\begin{aligned}
+z_{1,\mathrm{gedreht}}&=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot z_1\\
+&=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi).
+\end{aligned}
+```
+
+```{figure} pics/z1_gedreht.svg
+---
+width: 460px
+name: z1_gedreht
+---
+Die Zahl $z_1$ auf dem Einheitskreis mit dem Argument $\varphi$ und die um den Winkel $\psi$ weitergedrehte Zahl $z_{1,\mathrm{gedreht}}$
+(Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
+```
+
+Aus {numref}`Abb. %s <z1_gedreht>` ist klar, dass $z_{1,\mathrm{gedreht}}$ das Argument $\varphi+\psi$ hat:
+
+```{math}
+:label: chap03sec05_z1_gedreht_winkel
+z_{1,\mathrm{gedreht}}=\cos(\varphi+\psi)+\mathrm{i}\cdot\sin(\varphi+\psi).
+```
+
+Gleichsetzen von {eq}`chap03sec05_z1_gedreht_produkt` und {eq}`chap03sec05_z1_gedreht_winkel` ergibt:
 
 ```{math}
 :label: chap03sec05_winkel_addieren
-(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot(\cos\psi+\mathrm{i}\,\sin\psi)=\cos(\varphi+\psi)+\mathrm{i}\,\sin(\varphi+\psi).
+(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi)=\cos(\varphi+\psi)+\mathrm{i}\cdot\sin(\varphi+\psi).
 ```
 
-Wenn wir die Zahlen multiplizieren, addieren sich also die Winkel. Diese Eigenschaft kennen wir von den Potenzen:
+Diese Formel zeigt eine interessante Eigenschaft. Wir sehen sie klarer, wenn wir eine Funktion
+
+$$d(x):=\cos(x)+\mathrm{i}\cdot\sin(x)$$
+
+einführen. Gleichung {eq}`chap03sec05_winkel_addieren` lautet dann:
+
+```{math}
+:label: chap03sec05_d_eigenschaft
+d(\varphi)\cdot d(\psi)=d(\varphi+\psi).
+```
+
+Wir kennen aber bereits Funktionen mit dieser Eigenschaft {eq}`chap03sec05_d_eigenschaft`, nämlich Potenzfunktionen:
 
 ```{math}
 :label: chap03sec05_potenzgesetz
 x^{\varphi}\cdot x^{\psi}=x^{\varphi+\psi}.
 ```
 
-Es liegt also nahe, $\cos\varphi+\mathrm{i}\,\sin\varphi$ als eine Potenz mit dem Exponenten $\varphi$ zu schreiben. Aber mit welcher Basis?
+Es liegt also nahe, $d(\varphi)=\cos\varphi+\mathrm{i}\,\sin\varphi$ als eine Potenz mit dem Exponenten $\varphi$ zu schreiben. Aber mit welcher Basis?
 
 ## Drehen in vielen kleinen Schritten
 

@@ -449,21 +449,47 @@
                   
   <section class="tex2jax_ignore mathjax_ignore" id="die-eulersche-darstellung">
 <h1>3.5 Die Eulersche Darstellung<a class="headerlink" href="#die-eulersche-darstellung" title="Link to this heading">#</a></h1>
-<p>Drehen wir einen Vektor erst um den Winkel <span class="math notranslate nohighlight">\(\varphi\)</span> und dann um den Winkel <span class="math notranslate nohighlight">\(\psi\)</span>, so haben wir ihn insgesamt um <span class="math notranslate nohighlight">\(\varphi+\psi\)</span> gedreht. Für die Zahlen, deren Skalarmultiplikation diese Drehungen bedeutet, heißt das:</p>
+<p>Sei <span class="math notranslate nohighlight">\(z_1\)</span> eine komplexe Zahl mit Betrag <span class="math notranslate nohighlight">\(1\)</span> und Argument <span class="math notranslate nohighlight">\(\varphi\)</span>:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec05-z1">
+<span class="eqno">(3.26)<a class="headerlink" href="#equation-chap03sec05-z1" title="Link to this equation">#</a></span>\[z_1=\cos\varphi+\mathrm{i}\cdot\sin\varphi.\]</div>
+<p>Wenn wir sie um <span class="math notranslate nohighlight">\(\psi\)</span> drehen wollen, müssen wir sie nach <a class="reference internal" href="chapter03_sec04.html#equation-chap03sec04-drehung-v">(3.24)</a> mit <span class="math notranslate nohighlight">\(\cos\psi+\mathrm{i}\cdot\sin\psi\)</span> multiplizieren:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec05-z1-gedreht-produkt">
+<span class="eqno">(3.27)<a class="headerlink" href="#equation-chap03sec05-z1-gedreht-produkt" title="Link to this equation">#</a></span>\[\begin{split}\begin{aligned}
+z_{1,\mathrm{gedreht}}&amp;=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot z_1\\
+&amp;=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi).
+\end{aligned}\end{split}\]</div>
+<figure class="align-default" id="z1-gedreht">
+<a class="reference internal image-reference" href="../_images/z1_gedreht.svg"><img alt="../_images/z1_gedreht.svg" src="../_images/z1_gedreht.svg" style="width: 460px;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Abb. 3.6: </span><span class="caption-text">Die Zahl <span class="math notranslate nohighlight">\(z_1\)</span> auf dem Einheitskreis mit dem Argument <span class="math notranslate nohighlight">\(\varphi\)</span> und die um den Winkel <span class="math notranslate nohighlight">\(\psi\)</span> weitergedrehte Zahl <span class="math notranslate nohighlight">\(z_{1,\mathrm{gedreht}}\)</span>
+<span class="quelle">(Quelle: eigene Darstellung; Lizenz: <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0" rel="noreferer noopener" target="_blank">CC BY-SA 4.0</a>)</span></span><a class="headerlink" href="#z1-gedreht" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<p>Aus <a class="reference internal" href="#z1-gedreht"><span class="std std-numref">Abb. 3.6</span></a> ist klar, dass <span class="math notranslate nohighlight">\(z_{1,\mathrm{gedreht}}\)</span> das Argument <span class="math notranslate nohighlight">\(\varphi+\psi\)</span> hat:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec05-z1-gedreht-winkel">
+<span class="eqno">(3.28)<a class="headerlink" href="#equation-chap03sec05-z1-gedreht-winkel" title="Link to this equation">#</a></span>\[z_{1,\mathrm{gedreht}}=\cos(\varphi+\psi)+\mathrm{i}\cdot\sin(\varphi+\psi).\]</div>
+<p>Gleichsetzen von <a class="reference internal" href="#equation-chap03sec05-z1-gedreht-produkt">(3.27)</a> und <a class="reference internal" href="#equation-chap03sec05-z1-gedreht-winkel">(3.28)</a> ergibt:</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec05-winkel-addieren">
-<span class="eqno">(3.27)<a class="headerlink" href="#equation-chap03sec05-winkel-addieren" title="Link to this equation">#</a></span>\[(\cos\varphi+\mathrm{i}\,\sin\varphi)\cdot(\cos\psi+\mathrm{i}\,\sin\psi)=\cos(\varphi+\psi)+\mathrm{i}\,\sin(\varphi+\psi).\]</div>
-<p>Wenn wir die Zahlen multiplizieren, addieren sich also die Winkel. Diese Eigenschaft kennen wir von den Potenzen:</p>
+<span class="eqno">(3.29)<a class="headerlink" href="#equation-chap03sec05-winkel-addieren" title="Link to this equation">#</a></span>\[(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi)=\cos(\varphi+\psi)+\mathrm{i}\cdot\sin(\varphi+\psi).\]</div>
+<p>Diese Formel zeigt eine interessante Eigenschaft. Wir sehen sie klarer, wenn wir eine Funktion</p>
+<div class="math notranslate nohighlight" id="equation-auto-chapter03-chapter03-sec05-5">
+<span class="eqno">(3.30)<a class="headerlink" href="#equation-auto-chapter03-chapter03-sec05-5" title="Link to this equation">#</a></span>\[d(x):=\cos(x)+\mathrm{i}\cdot\sin(x)\]</div>
+<p>einführen. Gleichung <a class="reference internal" href="#equation-chap03sec05-winkel-addieren">(3.29)</a> lautet dann:</p>
+<div class="math notranslate nohighlight" id="equation-chap03sec05-d-eigenschaft">
+<span class="eqno">(3.31)<a class="headerlink" href="#equation-chap03sec05-d-eigenschaft" title="Link to this equation">#</a></span>\[d(\varphi)\cdot d(\psi)=d(\varphi+\psi).\]</div>
+<p>Wir kennen aber bereits Funktionen mit dieser Eigenschaft <a class="reference internal" href="#equation-chap03sec05-d-eigenschaft">(3.31)</a>, nämlich Potenzfunktionen:</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec05-potenzgesetz">
-<span class="eqno">(3.28)<a class="headerlink" href="#equation-chap03sec05-potenzgesetz" title="Link to this equation">#</a></span>\[x^{\varphi}\cdot x^{\psi}=x^{\varphi+\psi}.\]</div>
-<p>Es liegt also nahe, <span class="math notranslate nohighlight">\(\cos\varphi+\mathrm{i}\,\sin\varphi\)</span> als eine Potenz mit dem Exponenten <span class="math notranslate nohighlight">\(\varphi\)</span> zu schreiben. Aber mit welcher Basis?</p>
+<span class="eqno">(3.32)<a class="headerlink" href="#equation-chap03sec05-potenzgesetz" title="Link to this equation">#</a></span>\[x^{\varphi}\cdot x^{\psi}=x^{\varphi+\psi}.\]</div>
+<p>Es liegt also nahe, <span class="math notranslate nohighlight">\(d(\varphi)=\cos\varphi+\mathrm{i}\,\sin\varphi\)</span> als eine Potenz mit dem Exponenten <span class="math notranslate nohighlight">\(\varphi\)</span> zu schreiben. Aber mit welcher Basis?</p>
 <section id="drehen-in-vielen-kleinen-schritten">
 <h2>Drehen in vielen kleinen Schritten<a class="headerlink" href="#drehen-in-vielen-kleinen-schritten" title="Link to this heading">#</a></h2>
 <p>Um das herauszufinden, drehen wir nicht auf einmal um <span class="math notranslate nohighlight">\(\varphi\)</span>, sondern in <span class="math notranslate nohighlight">\(n\)</span> kleinen Schritten um je <span class="math notranslate nohighlight">\(\tfrac{\varphi}{n}\)</span>. Für einen kleinen Winkel ist der Bogen am Einheitskreis fast eine gerade Strecke, die senkrecht auf dem Pfeil steht. Im Bogenmaß hat sie die Länge <span class="math notranslate nohighlight">\(\tfrac{\varphi}{n}\)</span>. Ein kleiner Drehschritt bedeutet also ungefähr: Wir gehen von der Spitze des Pfeils ein Stück der Länge <span class="math notranslate nohighlight">\(\tfrac{\varphi}{n}\)</span> senkrecht zum Pfeil weiter. Senkrecht zum Pfeil heißt um <span class="math notranslate nohighlight">\(\tfrac{\pi}{2}\)</span> gedreht, also mit <span class="math notranslate nohighlight">\(\mathrm{i}\)</span> multipliziert. Ein kleiner Drehschritt ist damit ungefähr die Multiplikation mit</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec05-kleiner-schritt">
-<span class="eqno">(3.29)<a class="headerlink" href="#equation-chap03sec05-kleiner-schritt" title="Link to this equation">#</a></span>\[1+\mathrm{i}\,\frac{\varphi}{n}.\]</div>
+<span class="eqno">(3.33)<a class="headerlink" href="#equation-chap03sec05-kleiner-schritt" title="Link to this equation">#</a></span>\[1+\mathrm{i}\,\frac{\varphi}{n}.\]</div>
 <p>Nach <span class="math notranslate nohighlight">\(n\)</span> solchen Schritten erhalten wir <span class="math notranslate nohighlight">\(\left(1+\mathrm{i}\,\tfrac{\varphi}{n}\right)^n\)</span> (<a class="reference internal" href="#euler-schritte"><span class="std std-numref">Abb. 3.7</span></a>). Je mehr und je kleinere Schritte wir machen, desto genauer treffen wir den Punkt <span class="math notranslate nohighlight">\(\cos\varphi+\mathrm{i}\,\sin\varphi\)</span>:</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec05-grenzwert-drehung">
-<span class="eqno">(3.30)<a class="headerlink" href="#equation-chap03sec05-grenzwert-drehung" title="Link to this equation">#</a></span>\[\cos\varphi+\mathrm{i}\,\sin\varphi=\lim_{n\to\infty}\left(1+\mathrm{i}\,\frac{\varphi}{n}\right)^n.\]</div>
+<span class="eqno">(3.34)<a class="headerlink" href="#equation-chap03sec05-grenzwert-drehung" title="Link to this equation">#</a></span>\[\cos\varphi+\mathrm{i}\,\sin\varphi=\lim_{n\to\infty}\left(1+\mathrm{i}\,\frac{\varphi}{n}\right)^n.\]</div>
 <figure class="align-default" id="euler-schritte">
 <a class="reference internal image-reference" href="../_images/euler_schritte.svg"><img alt="../_images/euler_schritte.svg" src="../_images/euler_schritte.svg" style="width: 460px;" />
 </a>
@@ -483,12 +509,12 @@
 \[\ln\left(1+\frac{x}{n}\right)^n=n\cdot\ln\left(1+\frac{x}{n}\right)=x\cdot\frac{\ln(1+h)-\ln 1}{h}.\]</div>
 <p>Für <span class="math notranslate nohighlight">\(n\to\infty\)</span> geht <span class="math notranslate nohighlight">\(h\to 0\)</span>. Der Bruch ist dann der Differenzenquotient des natürlichen Logarithmus an der Stelle <span class="math notranslate nohighlight">\(1\)</span> und geht gegen die Ableitung <span class="math notranslate nohighlight">\(\ln'(1)=\tfrac{1}{1}=1\)</span>. Der Logarithmus von <span class="math notranslate nohighlight">\(\left(1+\tfrac{x}{n}\right)^n\)</span> geht also gegen <span class="math notranslate nohighlight">\(x\)</span>, und damit geht <span class="math notranslate nohighlight">\(\left(1+\tfrac{x}{n}\right)^n\)</span> selbst gegen <span class="math notranslate nohighlight">\(e^x\)</span>.</p>
 </div>
-<p>Setzen wir hier für <span class="math notranslate nohighlight">\(x\)</span> die Zahl <span class="math notranslate nohighlight">\(\mathrm{i}\,\varphi\)</span> ein, so erhalten wir aus <a class="reference internal" href="#equation-chap03sec05-grenzwert-drehung">(3.30)</a> die <strong>Eulersche Formel</strong></p>
+<p>Setzen wir hier für <span class="math notranslate nohighlight">\(x\)</span> die Zahl <span class="math notranslate nohighlight">\(\mathrm{i}\,\varphi\)</span> ein, so erhalten wir aus <a class="reference internal" href="#equation-chap03sec05-grenzwert-drehung">(3.34)</a> die <strong>Eulersche Formel</strong></p>
 <div class="math notranslate nohighlight" id="equation-chap03sec05-euler">
-<span class="eqno">(3.31)<a class="headerlink" href="#equation-chap03sec05-euler" title="Link to this equation">#</a></span>\[e^{\mathrm{i}\varphi}=\cos\varphi+\mathrm{i}\,\sin\varphi.\]</div>
-<p>Die gesuchte Basis ist also die Eulersche Zahl <span class="math notranslate nohighlight">\(e\)</span>, und <a class="reference internal" href="#equation-chap03sec05-winkel-addieren">(3.27)</a> ist nichts anderes als das Potenzgesetz <span class="math notranslate nohighlight">\(e^{\mathrm{i}\varphi}\cdot e^{\mathrm{i}\psi}=e^{\mathrm{i}(\varphi+\psi)}\)</span>. Mit der Polardarstellung <a class="reference internal" href="chapter03_sec04.html#equation-chap03sec04-polardarstellung">(3.23)</a> können wir jede komplexe Zahl schreiben als</p>
+<span class="eqno">(3.35)<a class="headerlink" href="#equation-chap03sec05-euler" title="Link to this equation">#</a></span>\[e^{\mathrm{i}\varphi}=\cos\varphi+\mathrm{i}\,\sin\varphi.\]</div>
+<p>Die gesuchte Basis ist also die Eulersche Zahl <span class="math notranslate nohighlight">\(e\)</span>, und <a class="reference internal" href="#equation-chap03sec05-winkel-addieren">(3.29)</a> ist nichts anderes als das Potenzgesetz <span class="math notranslate nohighlight">\(e^{\mathrm{i}\varphi}\cdot e^{\mathrm{i}\psi}=e^{\mathrm{i}(\varphi+\psi)}\)</span>. Mit der Polardarstellung <a class="reference internal" href="chapter03_sec04.html#equation-chap03sec04-polardarstellung">(3.23)</a> können wir jede komplexe Zahl schreiben als</p>
 <div class="math notranslate nohighlight" id="equation-chap03sec05-euler-darstellung">
-<span class="eqno">(3.32)<a class="headerlink" href="#equation-chap03sec05-euler-darstellung" title="Link to this equation">#</a></span>\[z=r\cdot e^{\mathrm{i}\varphi}.\]</div>
+<span class="eqno">(3.36)<a class="headerlink" href="#equation-chap03sec05-euler-darstellung" title="Link to this equation">#</a></span>\[z=r\cdot e^{\mathrm{i}\varphi}.\]</div>
 <p>Diese Darstellung heißt <em>Eulersche Darstellung</em> der komplexen Zahl <span class="math notranslate nohighlight">\(z\)</span>.</p>
 <div class="admonition-merke-drehen-heiszt-multiplizieren-mit-e-mathrm-i-varphi admonition">
 <p class="admonition-title">Merke: Drehen heißt Multiplizieren mit <span class="math notranslate nohighlight">\(e^{\mathrm{i}\varphi}\)</span></p>
