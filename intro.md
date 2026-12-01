@@ -1,4 +1,4 @@
-# Mathematik: Betrachtungen
+# Mathematik 1: Betrachtungen
 
 Dr. Sebastian Linden
 

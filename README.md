@@ -1,4 +1,4 @@
-# Mathematik: Betrachtungen
+# Mathematik 1: Betrachtungen
 
 Jupyter Book von Sebastian Linden. Vertiefende und vernetzende Betrachtungen zur Ingenieurmathematik.
 

@@ -1,7 +1,7 @@
 # Book settings
 # Learn more at https://jupyterbook.org/customize/config.html
 
-title: "Mathematik: Betrachtungen"
+title: "Mathematik 1: Betrachtungen"
 author: Dr. Sebastian Linden
 copyright: "2026. Dieses Skript steht unter der CC BY-NC-SA 4.0-Lizenz"
 logo: images/logo-sl.png
@@ -14,7 +14,7 @@ execute:
 
 # Information about where the book exists on the web
 repository:
-  url: https://github.com/s-linden/mathematik-betrachtungen  # Online location of your book
+  url: https://github.com/s-linden/mathematik-1-betrachtungen  # Online location of your book
   branch: main  # Which branch of the repository should be used when creating links (optional)
 
 # Add GitHub buttons to your book
