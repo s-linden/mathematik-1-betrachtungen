@@ -4,7 +4,7 @@ Einen Vektor der Ebene drehen wir um den Winkel $\varphi$, indem wir ihn mit der
 
 ```{math}
 :label: chap03sec01_drehmatrix
-\mathbf{R}(\varphi)=\begin{pmatrix} \cos\varphi & -\sin\varphi \\ \sin\varphi & \cos\varphi \end{pmatrix}
+\mathbf{R}_{\varphi}=\begin{pmatrix} \cos\varphi & -\sin\varphi \\ \sin\varphi & \cos\varphi \end{pmatrix}
 ```
 
 multiplizieren ({numref}`Abb. %s <drehung_vektor>`).
@@ -22,12 +22,12 @@ Für $\varphi=\pi$, also für eine Drehung um $180^\circ$, erhalten wir wegen $\
 
 ```{math}
 :label: chap03sec01_r_pi
-\mathbf{R}(\pi)=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}.
+\mathbf{R}_{\pi}=\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}.
 ```
 
 Sie dreht den Punkt $(1|0)$ des Einheitskreises einen halben Kreis weiter auf den Punkt $(-1|0)$:
 
-$$\mathbf{R}(\pi)\begin{pmatrix} 1 \\ 0 \end{pmatrix}=\begin{pmatrix} -1 \\ 0 \end{pmatrix}.$$
+$$\mathbf{R}_{\pi}\begin{pmatrix} 1 \\ 0 \end{pmatrix}=\begin{pmatrix} -1 \\ 0 \end{pmatrix}.$$
 
 Das gilt nicht nur für diesen Punkt. Die Drehung um $180^\circ$ macht aus jedem Vektor $\vec{v}$ den Vektor $-\vec{v}$. Dasselbe erhalten wir aber auch ohne Matrix, nämlich durch die Skalarmultiplikation des Vektors mit der Zahl $-1$:
 
@@ -43,7 +43,7 @@ Das zeigt {numref}`Abb. %s <halbdrehung>` für den Einheitsvektor $\vec{e}_1$ un
 width: 420px
 name: halbdrehung
 ---
-Die Drehung $\mathbf{R}(\pi)$ am Einheitskreis: Der Einheitsvektor $\vec{e}_1$ und ein beliebiger Vektor $\vec{v}$ (grün) zeigen danach in die entgegengesetzte Richtung
+Die Drehung $\mathbf{R}_{\pi}$ am Einheitskreis: Der Einheitsvektor $\vec{e}_1$ und ein beliebiger Vektor $\vec{v}$ (grün) zeigen danach in die entgegengesetzte Richtung
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
@@ -55,5 +55,5 @@ Wir suchen also für jeden Winkel $\varphi$ eine Zahl $s$, sodass gilt:
 
 ```{math}
 :label: chap03sec01_s_allgemein
-\mathbf{R}(\varphi)\cdot\vec{v}=s\cdot\vec{v}.
+\mathbf{R}_{\varphi}\cdot\vec{v}=s\cdot\vec{v}.
 ```

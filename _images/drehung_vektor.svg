@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-01T14:32:01.009477</dc:date>
+    <dc:date>2026-12-01T14:33:35.259519</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -34,7 +34,7 @@ z
     <path d="M 256.594721 185.796158 
 C 254.437258 179.868577 251.007443 174.484846 246.547013 170.024416 
 C 242.086583 165.563986 236.702852 162.134171 230.77527 159.976707 
-" clip-path="url(#p7be18eda21)" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pda6243181d)" style="fill: none; stroke: #808080; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 339.428571 200.571429 
@@ -172,7 +172,7 @@ L 338.878044 212.216109
 L 339.290863 206.400272 
 L 339.428571 200.571429 
 L 339.428571 200.571429 
-" clip-path="url(#p7be18eda21)" style="fill: none; stroke-dasharray: 3.2,2.4; stroke-dashoffset: 0; stroke: #000000; stroke-width: 0.8"/>
+" clip-path="url(#pda6243181d)" style="fill: none; stroke-dasharray: 3.2,2.4; stroke-dashoffset: 0; stroke: #000000; stroke-width: 0.8"/>
    </g>
    <g id="patch_3">
     <path d="M 20.512165 200.571429 
@@ -355,8 +355,8 @@ z
     </g>
    </g>
    <g id="text_5">
-    <!-- $\mathbf{R}(\varphi)\,\vec{v}$ -->
-    <g style="fill: #2e7d32" transform="translate(205.027085 108.42782) scale(0.15 -0.15)">
+    <!-- $\mathbf{R}_{\varphi}\,\vec{v}$ -->
+    <g style="fill: #2e7d32" transform="translate(217.027085 108.05282) scale(0.15 -0.15)">
      <defs>
       <path id="STIXGeneral-Bold-35" d="M 4582 0 
 L 3270 0 
@@ -390,18 +390,6 @@ Q 2938 3667 2746 3888
 Q 2554 4109 2106 4109 
 Q 1920 4109 1843 4045 
 Q 1766 3981 1766 3821 
-z
-" transform="scale(0.015625)"/>
-      <path id="STIXGeneral-Regular-b" d="M 1946 -1030 
-L 1869 -1133 
-Q 1126 -710 716 32 
-Q 307 774 307 1613 
-Q 307 3386 1888 4326 
-L 1946 4224 
-Q 1293 3667 1075 3126 
-Q 858 2586 858 1632 
-Q 858 685 1082 96 
-Q 1306 -493 1946 -1030 
 z
 " transform="scale(0.015625)"/>
       <path id="STIXGeneral-Italic-215" d="M 1402 64 
@@ -442,25 +430,11 @@ Q 2752 2624 2595 2365
 Q 2438 2106 2298 1594 
 z
 " transform="scale(0.015625)"/>
-      <path id="STIXGeneral-Regular-c" d="M 186 4224 
-L 262 4326 
-Q 992 3891 1408 3148 
-Q 1824 2406 1824 1581 
-Q 1824 -166 243 -1133 
-L 186 -1030 
-Q 845 -486 1059 54 
-Q 1274 595 1274 1562 
-Q 1274 2534 1059 3120 
-Q 845 3706 186 4224 
-z
-" transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#STIXGeneral-Bold-35" transform="translate(0 0.203125)"/>
-     <use xlink:href="#STIXGeneral-Regular-b" transform="translate(72.199936 0.203125)"/>
-     <use xlink:href="#STIXGeneral-Italic-215" transform="translate(105.499908 0.203125)"/>
-     <use xlink:href="#STIXGeneral-Regular-c" transform="translate(167.699844 0.203125)"/>
-     <use xlink:href="#STIXGeneral-Regular-350" transform="translate(269.063683 2)"/>
-     <use xlink:href="#STIXGeneral-Italic-59" transform="translate(217.666817 0.203125)"/>
+     <use xlink:href="#STIXGeneral-Italic-215" transform="translate(73.774936 -14.796875) scale(0.7)"/>
+     <use xlink:href="#STIXGeneral-Regular-350" transform="translate(189.878757 2)"/>
+     <use xlink:href="#STIXGeneral-Italic-59" transform="translate(138.481891 0.203125)"/>
     </g>
    </g>
    <g id="text_6">
@@ -472,27 +446,27 @@ z
    <g id="patch_5">
     <path d="M 216 200.571429 
 Q 265.29359 182.630029 312.906207 165.300454 
-" clip-path="url(#p7be18eda21)" style="fill: none; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#pda6243181d)" style="fill: none; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
     <path d="M 306.686272 164.584627 
 L 312.906207 165.300454 
 L 308.601585 169.846906 
 z
-" clip-path="url(#p7be18eda21)" style="fill: #2e7d32; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#pda6243181d)" style="fill: #2e7d32; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="patch_6">
     <path d="M 216 200.571429 
 Q 233.9414 151.277839 251.270975 103.665222 
-" clip-path="url(#p7be18eda21)" style="fill: none; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#pda6243181d)" style="fill: none; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
     <path d="M 246.724523 107.969844 
 L 251.270975 103.665222 
 L 251.986801 109.885157 
 z
-" clip-path="url(#p7be18eda21)" style="fill: #2e7d32; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#pda6243181d)" style="fill: #2e7d32; stroke: #2e7d32; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p7be18eda21">
+  <clipPath id="pda6243181d">
    <rect x="0" y="9.257143" width="432" height="370.285714"/>
   </clipPath>
  </defs>
