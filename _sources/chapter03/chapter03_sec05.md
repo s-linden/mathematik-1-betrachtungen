@@ -87,18 +87,18 @@ Beide Seiten müssen gleich sein. Also muss gelten:
 \mathrm{i}=\ln q.
 ```
 
-Wir wenden auf beiden Seiten die $e$-Funktion an und erhalten:
+Wir wenden auf beiden Seiten die $\mathrm{e}$-Funktion an und erhalten:
 
 ```{math}
 :label: chap03sec05_q
-q=e^{\mathrm{i}}.
+q=\mathrm{e}^{\mathrm{i}}.
 ```
 
-Dieses $q$ setzen wir in {eq}`chap03sec05_ansatz` ein und erhalten mit $\left(e^{\mathrm{i}}\right)^{\varphi}=e^{\mathrm{i}\varphi}$:
+Dieses $q$ setzen wir in {eq}`chap03sec05_ansatz` ein und erhalten mit $\left(\mathrm{e}^{\mathrm{i}}\right)^{\varphi}=\mathrm{e}^{\mathrm{i}\varphi}$:
 
 ```{math}
 :label: chap03sec05_euler
-\cos\varphi+\mathrm{i}\cdot\sin\varphi=e^{\mathrm{i}\varphi}.
+\cos\varphi+\mathrm{i}\cdot\sin\varphi=\mathrm{e}^{\mathrm{i}\varphi}.
 ```
 
 Diese Gleichung heißt **Eulersche Formel**.
@@ -107,11 +107,11 @@ Mit der Polardarstellung {eq}`chap03sec04_polardarstellung` können wir jede kom
 
 ```{math}
 :label: chap03sec05_euler_darstellung
-z=r\cdot e^{\mathrm{i}\varphi}.
+z=r\cdot \mathrm{e}^{\mathrm{i}\varphi}.
 ```
 
 Diese Darstellung heißt *Exponentialform* (oder *Eulersche Darstellung*) der komplexen Zahl $z$.
 
-```{admonition} Merke: Drehen heißt Multiplizieren mit $e^{\mathrm{i}\varphi}$
-Die Skalarmultiplikation mit der Zahl $e^{\mathrm{i}\varphi}$ dreht jeden Vektor der Ebene um den Winkel $\varphi$.
+```{admonition} Merke: Drehen heißt Multiplizieren mit $\mathrm{e}^{\mathrm{i}\varphi}$
+Die Skalarmultiplikation mit der Zahl $\mathrm{e}^{\mathrm{i}\varphi}$ dreht jeden Vektor der Ebene um den Winkel $\varphi$.
 ```
