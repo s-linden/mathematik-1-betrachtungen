@@ -1,4 +1,4 @@
-# 3.3 Die imaginäre Einheit
+# 3.3 Die imaginäre Einheit und die Normaldarstellung komplexer Zahlen
 
 Keine reelle Zahl hat die Eigenschaft {eq}`chap03sec02_s_quadrat`. Aber *stellen wir uns doch mal eine Zahl vor*, die diese Eigenschaft hat. Wir nennen sie eine **imaginäre Einheit**. Wir kürzen sie daher mit dem Buchstaben $\mathrm{i}$ ab und können also schreiben:
 

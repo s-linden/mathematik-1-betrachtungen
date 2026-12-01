@@ -1,4 +1,4 @@
-# 3.4 Drehungen um beliebige Winkel
+# 3.4 Die Polardarstellung komplexer Zahlen und Drehungen um beliebige Winkel
 
 Eine komplexe Zahl $z$ können wir statt mit $a$ und $b$ auch anders beschreiben, nämlich durch den Abstand $r$ des Punktes $(a|b)$ vom Ursprung und durch den Winkel $\varphi$ zwischen der $1$-Achse und dem Pfeil vom Ursprung zum Punkt ({numref}`Abb. %s <zahlenebene_polar>`). Nach dem Satz des Pythagoras ist
 
