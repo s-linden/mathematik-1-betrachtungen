@@ -1,6 +1,6 @@
 # 3.3 Die imaginäre Einheit und die Normaldarstellung komplexer Zahlen
 
-Keine reelle Zahl hat die Eigenschaft {eq}`chap03sec02_s_quadrat`. Aber *stellen wir uns doch mal eine Zahl vor*, die diese Eigenschaft hat. Wir nennen sie eine **imaginäre Einheit**. Wir kürzen sie daher mit dem Buchstaben $\mathrm{i}$ ab und können also schreiben:
+Keine reelle Zahl $s$ hat die Eigenschaft $s^2=-1$. Aber *stellen wir uns doch mal eine Zahl vor*, die diese Eigenschaft hat. Wir nennen sie eine **imaginäre Einheit**. Wir kürzen sie daher mit dem Buchstaben $\mathrm{i}$ ab und können also schreiben:
 
 ```{math}
 :label: chap03sec03_i_quadrat
