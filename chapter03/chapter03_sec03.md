@@ -55,6 +55,8 @@ Eine solche komplexe Zahl $z$ können wir dann als Punkt mit den Koordinaten $(a
 
 Diese Ebene wird die *Gaußsche Zahlenebene* genannt.
 
+Der Vektor $\vec{v}$, sein Endpunkt $(a|b)$ und die komplexe Zahl $z=a+b\,\mathrm{i}$ beschreiben also dasselbe. Ab jetzt sprechen wir deshalb nicht mehr von Vektoren, sondern von Punkten in der Gaußschen Zahlenebene.
+
 ```{figure} pics/zahlenebene_einheitskreis.svg
 ---
 width: 460px

@@ -165,7 +165,7 @@ ax.text(C / 2, -0.06, r"$r\,\cos\varphi$", ha="center", va="top", color=ROT2, fo
 ax.text(C + 0.05, S / 2, r"$r\,\sin\varphi$", ha="left", va="center", color=BLAU2, fontsize=13)
 # gedrehter Vektor
 G = r * np.array([np.cos(phi + psi), np.sin(phi + psi)])
-pfeil(ax, G, GRUEN, lw=1.6)
+ax.plot([0, G[0]], [0, G[1]], color=GRUEN, lw=1.6)
 ax.plot(*G, "o", ms=5, mfc="white", mec="k", zorder=7)
 ax.text(G[0] - 0.08, G[1] + 0.02, r"$(\cos\psi+\mathrm{i}\,\sin\psi)\cdot z$", color=GRUEN, ha="right", va="bottom", fontsize=13)
 ax.add_patch(Arc((0, 0), 1.7, 1.7, theta1=np.degrees(phi), theta2=np.degrees(phi + psi), color=GRAU, lw=0.9))
