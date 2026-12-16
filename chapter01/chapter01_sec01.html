@@ -1,0 +1,689 @@
+
+<!DOCTYPE html>
+
+
+<html lang="de" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>1.1 Grundbegriffe der Aussagenlogik &#8212; Mathematik 1: Betrachtungen</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/vernetzend.css?v=292d26f2" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=91fba89f"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = '';</script>
+    <script>let toggleHintHide = '';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script src="../_static/translations.js?v=79cc9f76"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'chapter01/chapter01_sec01';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Stichwortverzeichnis" href="../genindex.html" />
+    <link rel="search" title="Suche" href="../search.html" />
+    <link rel="next" title="1.2 Schlussrichtung, hinreichende und notwendige Bedingung" href="chapter01_sec02.html" />
+    <link rel="prev" title="1. Schlüsse richtig ziehen" href="chapter01_sec00.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="de"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Zum Hauptinhalt springen</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Zurück zum Anfang</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Versionswarnung"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Website-Navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Auf dieser Seite">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../_static/logo-sl.png" class="logo__image only-light" alt="Mathematik 1: Betrachtungen - Home"/>
+    <img src="../_static/logo-sl.png" class="logo__image only-dark pst-js-only" alt="Mathematik 1: Betrachtungen - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../intro.html">
+                    Mathematik 1: Betrachtungen
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="chapter01_sec00.html">1. Schlüsse richtig ziehen</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">1.1 Grundbegriffe der Aussagenlogik</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter01_sec02.html">1.2 Schlussrichtung, hinreichende und notwendige Bedingung</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../chapter02/chapter02_sec00.html">2. Sinus und Cosinus als zwei Perspektiven auf den Einheitskreis erkennen</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../chapter02/chapter02_sec01.html">2.1 Der Einheitskreis</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../chapter02/chapter02_sec02.html">2.2 Sinus und Cosinus im Dreieck</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../chapter02/chapter02_sec03.html">2.3 Zwei Blickwinkel auf den Einheitskreis</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../chapter02/chapter02_sec04.html">2.4 Bestimmte Werte von Sinus und Cosinus</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../chapter03/chapter03_sec00.html">3. Komplexe Zahlen als Drehungen in der Ebene verstehen</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../chapter03/chapter03_sec01.html">3.1 Drehmatrix und Skalarmultiplikation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../chapter03/chapter03_sec02.html">3.2 Drehung um <span class="math notranslate nohighlight">\(\pi/2\)</span> als Skalarmultiplikation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../chapter03/chapter03_sec03.html">3.3 Komplexe Zahlen und ihre Normaldarstellung</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../chapter03/chapter03_sec04.html">3.4 Die Polardarstellung komplexer Zahlen und Drehungen um beliebige Winkel</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../chapter03/chapter03_sec05.html">3.5 Die Darstellung komplexer Zahlen in Exponentialform</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/s-linden/mathematik-1-betrachtungen" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Quell-Repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/s-linden/mathematik-1-betrachtungen/issues/new?title=Issue%20on%20page%20%2Fchapter01/chapter01_sec01.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Öffnen Sie ein Problem"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Laden Sie diese Seite herunter">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/chapter01/chapter01_sec01.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Quelldatei herunterladen"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="In PDF drucken"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Vollbildmodus"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Farbmodus" data-bs-title="Farbmodus"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Hell"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dunkel"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Systemeinstellungen"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>1.1 Grundbegriffe der Aussagenlogik</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Inhalt </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#aussagen">Aussagen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#aussageformen-und-quantoren">Aussageformen und Quantoren</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#aussagenverbindungen">Aussagenverbindungen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#implikation-und-folgerung">Implikation und Folgerung</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="grundbegriffe-der-aussagenlogik">
+<h1>1.1 Grundbegriffe der Aussagenlogik<a class="headerlink" href="#grundbegriffe-der-aussagenlogik" title="Link to this heading">#</a></h1>
+<section id="aussagen">
+<h2>Aussagen<a class="headerlink" href="#aussagen" title="Link to this heading">#</a></h2>
+<p>Unter einer <strong>Aussage</strong> verstehen wir einen Satz, der entweder wahr oder falsch ist. Eine Aussage hat also genau einen der beiden <strong>Wahrheitswerte</strong> „wahr“ (W) oder „falsch“ (F). Beispiele für Aussagen sind:</p>
+<ol class="arabic simple">
+<li><p><span class="math notranslate nohighlight">\(13\)</span> ist eine Primzahl.</p></li>
+<li><p><span class="math notranslate nohighlight">\(\sqrt{2}\)</span> ist eine transzendente Zahl.</p></li>
+<li><p>Für keine natürliche Zahl <span class="math notranslate nohighlight">\(n&gt;2\)</span> gibt es natürliche Zahlen <span class="math notranslate nohighlight">\(x\)</span>, <span class="math notranslate nohighlight">\(y\)</span>, <span class="math notranslate nohighlight">\(z\)</span> mit <span class="math notranslate nohighlight">\(x^n+y^n=z^n\)</span>.</p></li>
+</ol>
+<p>Die erste Aussage ist wahr, die zweite falsch. Auch die dritte Aussage, die Fermatsche Vermutung, hat einen Wahrheitswert. Über 350 Jahre lang kannte ihn niemand, erst 1995 hat Andrew Wiles bewiesen, dass sie wahr ist.</p>
+</section>
+<section id="aussageformen-und-quantoren">
+<h2>Aussageformen und Quantoren<a class="headerlink" href="#aussageformen-und-quantoren" title="Link to this heading">#</a></h2>
+<p>Eng verwandt mit der Aussage ist die <strong>Aussageform</strong>. Sie hat die Form eines Satzes, in dem eine oder mehrere Variablen vorkommen. Setzt man für die Variablen Objekte aus einer festgelegten Grundmenge <span class="math notranslate nohighlight">\(X\)</span> ein, dann wird aus der Aussageform eine Aussage. Man spricht von einer Aussageform über <span class="math notranslate nohighlight">\(X\)</span>.</p>
+<p>So ist zum Beispiel „<span class="math notranslate nohighlight">\(x\)</span> ist durch <span class="math notranslate nohighlight">\(3\)</span> teilbar“ eine Aussageform über den ganzen Zahlen. Für <span class="math notranslate nohighlight">\(x=26\)</span> wird daraus eine falsche Aussage, für <span class="math notranslate nohighlight">\(x=27\)</span> eine wahre. Aussageformen über den reellen Zahlen sind etwa „<span class="math notranslate nohighlight">\(y=3x+5\)</span>“ oder „<span class="math notranslate nohighlight">\((x+y)^2=x^2+2xy+y^2\)</span>“. Die erste liefert für <span class="math notranslate nohighlight">\(x=1\)</span>, <span class="math notranslate nohighlight">\(y=8\)</span> eine wahre Aussage und für <span class="math notranslate nohighlight">\(x=1\)</span>, <span class="math notranslate nohighlight">\(y=9\)</span> eine falsche. Die zweite liefert für jede Wahl von <span class="math notranslate nohighlight">\(x\)</span> und <span class="math notranslate nohighlight">\(y\)</span> eine wahre Aussage.</p>
+<p>Man kann aus einer Aussageform auch dadurch eine Aussage machen, dass man ihre Variablen <strong>quantifiziert</strong>. Dazu stellt man eine der folgenden Wendungen voran:</p>
+<ul class="simple">
+<li><p>„Für alle <span class="math notranslate nohighlight">\(x\)</span> gilt …“, in Zeichen <span class="math notranslate nohighlight">\(\forall x\)</span> (<strong>Allquantor</strong>),</p></li>
+<li><p>„Es gibt ein <span class="math notranslate nohighlight">\(x\)</span>, für das gilt …“, in Zeichen <span class="math notranslate nohighlight">\(\exists x\)</span> (<strong>Existenzquantor</strong>).</p></li>
+</ul>
+<p>Die so entstehenden Aussagen heißen <strong>Allaussagen</strong> bzw. <strong>Existenzaussagen</strong>. Zum Beispiel ist „<span class="math notranslate nohighlight">\(\forall x\in\mathbb{R}:\ (x+1)^2=x^2+2x+1\)</span>“ eine wahre Allaussage und „<span class="math notranslate nohighlight">\(\exists x\in\mathbb{Z}:\ x\)</span> ist durch <span class="math notranslate nohighlight">\(3\)</span> teilbar“ eine wahre Existenzaussage.</p>
+</section>
+<section id="aussagenverbindungen">
+<h2>Aussagenverbindungen<a class="headerlink" href="#aussagenverbindungen" title="Link to this heading">#</a></h2>
+<p>Aus gegebenen Aussagen kann man neue Aussagen bilden. Dazu setzt man vor eine Aussage das Wort „nicht“ oder verknüpft zwei Aussagen mit „und“, „oder“ oder „wenn …, dann …“. Das Ergebnis heißt <strong>Aussagenverbindung</strong>. Wir bezeichnen Aussagen mit den Buchstaben <span class="math notranslate nohighlight">\(p\)</span>, <span class="math notranslate nohighlight">\(q\)</span>, <span class="math notranslate nohighlight">\(r\)</span>, … und legen fest:</p>
+<ul>
+<li><p>Die <strong>Negation</strong> „nicht <span class="math notranslate nohighlight">\(p\)</span>“, in Zeichen <span class="math notranslate nohighlight">\(\neg p\)</span>, ist genau dann wahr, wenn <span class="math notranslate nohighlight">\(p\)</span> falsch ist.</p>
+<p>Beispiel: Die Aussage „<span class="math notranslate nohighlight">\(2+2=4\)</span>“ ist wahr. Ihre Negation „<span class="math notranslate nohighlight">\(2+2\neq 4\)</span>“ ist falsch.</p>
+</li>
+<li><p>Die <strong>Konjunktion</strong> „<span class="math notranslate nohighlight">\(p\)</span> und <span class="math notranslate nohighlight">\(q\)</span>“, in Zeichen <span class="math notranslate nohighlight">\(p\wedge q\)</span>, ist genau dann wahr, wenn sowohl <span class="math notranslate nohighlight">\(p\)</span> als auch <span class="math notranslate nohighlight">\(q\)</span> wahr ist.</p>
+<p>Beispiel: „<span class="math notranslate nohighlight">\(2+2=4\)</span> und <span class="math notranslate nohighlight">\(3\)</span> ist eine gerade Zahl“ ist falsch, denn die zweite Aussage ist falsch.</p>
+</li>
+<li><p>Die <strong>Disjunktion</strong> „<span class="math notranslate nohighlight">\(p\)</span> oder <span class="math notranslate nohighlight">\(q\)</span>“, in Zeichen <span class="math notranslate nohighlight">\(p\vee q\)</span>, ist genau dann falsch, wenn sowohl <span class="math notranslate nohighlight">\(p\)</span> als auch <span class="math notranslate nohighlight">\(q\)</span> falsch ist. Das „oder“ ist also nicht ausschließend gemeint, <span class="math notranslate nohighlight">\(p\vee q\)</span> ist auch wahr, wenn beide Aussagen wahr sind.</p>
+<p>Beispiel: „<span class="math notranslate nohighlight">\(2+2=4\)</span> oder <span class="math notranslate nohighlight">\(3\)</span> ist eine gerade Zahl“ ist wahr, denn die erste Aussage ist wahr.</p>
+</li>
+<li><p>Die <strong>Implikation</strong> „wenn <span class="math notranslate nohighlight">\(p\)</span>, dann <span class="math notranslate nohighlight">\(q\)</span>“, in Zeichen <span class="math notranslate nohighlight">\(p\Rightarrow q\)</span>, ist genau dann falsch, wenn <span class="math notranslate nohighlight">\(p\)</span> wahr und <span class="math notranslate nohighlight">\(q\)</span> falsch ist.</p>
+<p>Beispiel: „Für alle ganzen Zahlen <span class="math notranslate nohighlight">\(x\)</span> gilt: Wenn <span class="math notranslate nohighlight">\(x\)</span> durch <span class="math notranslate nohighlight">\(4\)</span> teilbar ist, dann ist <span class="math notranslate nohighlight">\(x\)</span> gerade.“ Diese Aussage ist wahr.</p>
+</li>
+</ul>
+<p>Wesentlich ist dabei: Der Wahrheitswert einer Aussagenverbindung hängt nur von den Wahrheitswerten der einzelnen Aussagen ab. Man kann die Festlegungen deshalb vollständig in einer <strong>Wahrheitstafel</strong> zusammenfassen:</p>
+<div class="pst-scrollable-table-container"><table class="table" id="tabelle-chapter01-chapter01-sec01-1">
+<caption><span class="caption-number">Tab. 1.1 </span><span class="caption-text">​</span><a class="headerlink" href="#tabelle-chapter01-chapter01-sec01-1" title="Link to this table">#</a></caption>
+<thead>
+<tr class="row-odd"><th class="head text-center"><p><span class="math notranslate nohighlight">\(p\)</span></p></th>
+<th class="head text-center"><p><span class="math notranslate nohighlight">\(q\)</span></p></th>
+<th class="head text-center"><p><span class="math notranslate nohighlight">\(\neg p\)</span></p></th>
+<th class="head text-center"><p><span class="math notranslate nohighlight">\(\neg q\)</span></p></th>
+<th class="head text-center"><p><span class="math notranslate nohighlight">\(p\wedge q\)</span></p></th>
+<th class="head text-center"><p><span class="math notranslate nohighlight">\(p\vee q\)</span></p></th>
+<th class="head text-center"><p><span class="math notranslate nohighlight">\(p\Rightarrow q\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td class="text-center"><p>W</p></td>
+<td class="text-center"><p>W</p></td>
+<td class="text-center"><p>F</p></td>
+<td class="text-center"><p>F</p></td>
+<td class="text-center"><p>W</p></td>
+<td class="text-center"><p>W</p></td>
+<td class="text-center"><p>W</p></td>
+</tr>
+<tr class="row-odd"><td class="text-center"><p>W</p></td>
+<td class="text-center"><p>F</p></td>
+<td class="text-center"><p>F</p></td>
+<td class="text-center"><p>W</p></td>
+<td class="text-center"><p>F</p></td>
+<td class="text-center"><p>W</p></td>
+<td class="text-center"><p>F</p></td>
+</tr>
+<tr class="row-even"><td class="text-center"><p>F</p></td>
+<td class="text-center"><p>W</p></td>
+<td class="text-center"><p>W</p></td>
+<td class="text-center"><p>F</p></td>
+<td class="text-center"><p>F</p></td>
+<td class="text-center"><p>W</p></td>
+<td class="text-center"><p>W</p></td>
+</tr>
+<tr class="row-odd"><td class="text-center"><p>F</p></td>
+<td class="text-center"><p>F</p></td>
+<td class="text-center"><p>W</p></td>
+<td class="text-center"><p>W</p></td>
+<td class="text-center"><p>F</p></td>
+<td class="text-center"><p>F</p></td>
+<td class="text-center"><p>W</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>So liest man eine Wahrheitstafel: Die ersten beiden Spalten legen fest, welche Wahrheitswerte <span class="math notranslate nohighlight">\(p\)</span> und <span class="math notranslate nohighlight">\(q\)</span> haben. Jede Zeile ist ein möglicher Fall, und weil jede der beiden Aussagen wahr oder falsch sein kann, gibt es genau vier Fälle. In den übrigen Spalten steht, welchen Wahrheitswert die jeweilige Aussagenverbindung in diesem Fall hat.</p>
+<p>In der dritten Zeile wird zum Beispiel angenommen, dass <span class="math notranslate nohighlight">\(p\)</span> falsch ist (F) und <span class="math notranslate nohighlight">\(q\)</span> wahr (W). Wenn <span class="math notranslate nohighlight">\(p\)</span> falsch ist, dann ist <span class="math notranslate nohighlight">\(\neg p\)</span> wahr (W). Weil <span class="math notranslate nohighlight">\(q\)</span> wahr ist, ist <span class="math notranslate nohighlight">\(\neg q\)</span> aber falsch (F). <span class="math notranslate nohighlight">\(p\wedge q\)</span> kann nicht wahr sein, da ja <span class="math notranslate nohighlight">\(p\)</span> falsch ist. <span class="math notranslate nohighlight">\(p\vee q\)</span> wiederum ist wahr, denn eine der beiden Aussagen ist ja wahr, nämlich <span class="math notranslate nohighlight">\(q\)</span>.</p>
+<p>Bemerkenswert ist die Implikation: Ist <span class="math notranslate nohighlight">\(p\)</span> falsch, dann ist <span class="math notranslate nohighlight">\(p\Rightarrow q\)</span> immer wahr, egal ob <span class="math notranslate nohighlight">\(q\)</span> wahr oder falsch ist. Aus einer falschen Annahme kann man also alles folgern. Das ist ein weiterer Grund, warum man die Annahmen einer Schlusskette immer prüfen muss.</p>
+</section>
+<section id="implikation-und-folgerung">
+<h2>Implikation und Folgerung<a class="headerlink" href="#implikation-und-folgerung" title="Link to this heading">#</a></h2>
+<p>Die Wahrheitstafel prüft nur Wahrheitswerte, nicht den Inhalt. Nach der Tafel ist zum Beispiel „Wenn <span class="math notranslate nohighlight">\(2+2=4\)</span>, dann ist <span class="math notranslate nohighlight">\(3\)</span> eine ungerade Zahl“ eine wahre Aussage, denn beide Teilaussagen sind wahr. Trotzdem kann man aus <span class="math notranslate nohighlight">\(2+2=4\)</span> nicht folgern, dass <span class="math notranslate nohighlight">\(3\)</span> ungerade ist. Die beiden Aussagen haben nichts miteinander zu tun. Wenn wir in der Mathematik sagen „aus <span class="math notranslate nohighlight">\(p\)</span> folgt <span class="math notranslate nohighlight">\(q\)</span>“, dann meinen wir mehr: Wir meinen eine Implikation zwischen Aussageformen, die für <em>alle</em> Werte der Variablen wahr ist, wie im Beispiel oben: „Für alle ganzen Zahlen <span class="math notranslate nohighlight">\(x\)</span> gilt: Wenn <span class="math notranslate nohighlight">\(x\)</span> durch <span class="math notranslate nohighlight">\(4\)</span> teilbar ist, dann ist <span class="math notranslate nohighlight">\(x\)</span> gerade.“ Weil die Implikation für jedes <span class="math notranslate nohighlight">\(x\)</span> gelten muss, braucht es einen echten Zusammenhang zwischen den beiden Teilen. Ersetzt man „gerade“ durch „ungerade“, findet man sofort ein Gegenbeispiel, etwa <span class="math notranslate nohighlight">\(x=8\)</span>.</p>
+<div class="note admonition">
+<p class="admonition-title">Merke: Eine Implikation ist noch keine Folgerung</p>
+<p>Die <strong>Implikation</strong> <span class="math notranslate nohighlight">\(p\Rightarrow q\)</span> ist eine Aussagenverbindung. Ihr Wahrheitswert ergibt sich allein aus den Wahrheitswerten von <span class="math notranslate nohighlight">\(p\)</span> und <span class="math notranslate nohighlight">\(q\)</span>, ein inhaltlicher Zusammenhang wird nicht verlangt.</p>
+<p>Eine <strong>Folgerung</strong> „aus <span class="math notranslate nohighlight">\(p\)</span> folgt <span class="math notranslate nohighlight">\(q\)</span>“ ist mehr: Die Implikation muss für alle Werte der Variablen gelten, ohne ein einziges Gegenbeispiel. Erst dann darf man von <span class="math notranslate nohighlight">\(p\)</span> auf <span class="math notranslate nohighlight">\(q\)</span> schließen.</p>
+<p>In der Mathematik schreibt man für beides denselben Pfeil <span class="math notranslate nohighlight">\(\Rightarrow\)</span>.</p>
+<p><strong>Wenn wir im Folgenden von Schlüssen sprechen, meinen wir immer Folgerungen.</strong></p>
+</div>
+<br />
+<p>Dieser Abschnitt folgt in Inhalt und Aufbau M. Hasse: <em>Grundbegriffe der Mengenlehre und Logik</em>, Mathematische Schülerbücherei Nr. 2, B. G. Teubner, Leipzig 1966, Kapitel 1.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./chapter01"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="chapter01_sec00.html"
+       title="Vorherige Seite">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">zurück</p>
+        <p class="prev-next-title">1. Schlüsse richtig ziehen</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="chapter01_sec02.html"
+       title="Nächste Seite">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">weiter</p>
+        <p class="prev-next-title">1.2 Schlussrichtung, hinreichende und notwendige Bedingung</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Inhalt
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#aussagen">Aussagen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#aussageformen-und-quantoren">Aussageformen und Quantoren</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#aussagenverbindungen">Aussagenverbindungen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#implikation-und-folgerung">Implikation und Folgerung</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    <p class="component-author">
+By <a href="https://orcid.org/my-orcid?orcid=0000-0002-4539-8599" target="_blank" rel="noopener">Dr. Sebastian Linden</a>
+</p>
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026. Dieses Skript steht unter der CC BY-NC-SA 4.0-Lizenz
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+<div class="extra_footer">
+  <script data-goatcounter="https://s-linden.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+</div>
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

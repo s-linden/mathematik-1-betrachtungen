@@ -1,0 +1,117 @@
+# 3.5 Die Darstellung komplexer Zahlen in Exponentialform
+
+Sei $z$ eine komplexe Zahl mit Betrag $1$ und Argument $\varphi$:
+
+```{math}
+:label: chap03sec05_z1
+z=\cos\varphi+\mathrm{i}\cdot\sin\varphi.
+```
+
+Wenn wir sie um $\psi$ drehen wollen, müssen wir sie nach {eq}`chap03sec04_drehung_v` mit $\cos\psi+\mathrm{i}\cdot\sin\psi$ multiplizieren:
+
+```{math}
+:label: chap03sec05_z1_gedreht_produkt
+z_{\mathrm{gedreht}}=(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi).
+```
+
+```{figure} pics/z1_gedreht.svg
+---
+width: 460px
+name: z1_gedreht
+---
+Die Zahl $z$ auf dem Einheitskreis mit dem Argument $\varphi$ und die um den Winkel $\psi$ weitergedrehte Zahl $z_{\mathrm{gedreht}}$
+(Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
+```
+
+Aus {numref}`Abb. %s <z1_gedreht>` ist klar, dass $z_{\mathrm{gedreht}}$ das Argument $\varphi+\psi$ hat:
+
+```{math}
+:label: chap03sec05_z1_gedreht_winkel
+z_{\mathrm{gedreht}}=\cos(\varphi+\psi)+\mathrm{i}\cdot\sin(\varphi+\psi).
+```
+
+Gleichsetzen von {eq}`chap03sec05_z1_gedreht_produkt` und {eq}`chap03sec05_z1_gedreht_winkel` ergibt:
+
+```{math}
+:label: chap03sec05_winkel_addieren
+(\cos\psi+\mathrm{i}\cdot\sin\psi)\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi)=\cos(\varphi+\psi)+\mathrm{i}\cdot\sin(\varphi+\psi).
+```
+
+Diese Formel zeigt eine interessante Eigenschaft. Wir sehen sie klarer, wenn wir eine Funktion
+
+$$d(x):=\cos(x)+\mathrm{i}\cdot\sin(x)$$
+
+einführen. Gleichung {eq}`chap03sec05_winkel_addieren` lautet dann:
+
+```{math}
+:label: chap03sec05_d_eigenschaft
+d(\varphi)\cdot d(\psi)=d(\varphi+\psi).
+```
+
+Wir kennen aber bereits Funktionen mit dieser Eigenschaft {eq}`chap03sec05_d_eigenschaft`, nämlich Exponentialfunktionen:
+
+```{math}
+:label: chap03sec05_potenzgesetz
+q^{\varphi}\cdot q^{\psi}=q^{\varphi+\psi}.
+```
+
+Es liegt also nahe, $d(\varphi)=\cos\varphi+\mathrm{i}\cdot\sin\varphi$ als eine Potenz mit dem Exponenten $\varphi$ zu schreiben:
+
+```{math}
+:label: chap03sec05_ansatz
+\cos\varphi+\mathrm{i}\cdot\sin\varphi=q^{\varphi}.
+```
+
+Aber was müssen wir als Basis $q$ wählen?
+
+## Die Basis finden
+
+Dazu leiten wir beide Seiten von {eq}`chap03sec05_ansatz` nach $\varphi$ ab. Für die linke Seite erhalten wir mit $\mathrm{i}^2=-1$:
+
+```{math}
+:label: chap03sec05_ableitung_d
+\frac{\mathrm{d}}{\mathrm{d}\varphi}\left(\cos\varphi+\mathrm{i}\cdot\sin\varphi\right)=-\sin\varphi+\mathrm{i}\cdot\cos\varphi=\mathrm{i}\cdot(\cos\varphi+\mathrm{i}\cdot\sin\varphi)=\mathrm{i}\cdot d(\varphi),
+```
+
+und für die rechte Seite
+
+```{math}
+:label: chap03sec05_ableitung_potenz
+\frac{\mathrm{d}}{\mathrm{d}\varphi}\,q^{\varphi}=\ln q\cdot q^{\varphi}=\ln q\cdot d(\varphi).
+```
+
+Beide Seiten müssen gleich sein. Also muss gelten:
+
+```{math}
+:label: chap03sec05_ln_q
+\mathrm{i}=\ln q.
+```
+
+Wir wenden auf beiden Seiten die $\mathrm{e}$-Funktion an und erhalten:
+
+```{math}
+:label: chap03sec05_q
+q=\mathrm{e}^{\mathrm{i}}.
+```
+
+Dieses $q$ setzen wir in {eq}`chap03sec05_ansatz` ein und erhalten mit $\left(\mathrm{e}^{\mathrm{i}}\right)^{\varphi}=\mathrm{e}^{\mathrm{i}\varphi}$:
+
+```{math}
+:label: chap03sec05_euler
+\cos\varphi+\mathrm{i}\cdot\sin\varphi=\mathrm{e}^{\mathrm{i}\varphi}.
+```
+
+Diese Gleichung heißt **Eulersche Formel**.
+
+Mit der Polardarstellung {eq}`chap03sec04_polardarstellung` können wir jede komplexe Zahl schreiben als
+
+```{math}
+:label: chap03sec05_euler_darstellung
+z=r\cdot \mathrm{e}^{\mathrm{i}\varphi}.
+```
+
+Diese Darstellung heißt *Exponentialform* (oder *Eulersche Darstellung*) der komplexen Zahl $z$.
+
+```{admonition} Merke: Drehen heißt Multiplizieren mit $\mathrm{e}^{\mathrm{i}\varphi}$
+Die Multiplikation mit der Zahl $\mathrm{e}^{\mathrm{i}\varphi}$ dreht jeden Punkt der Gaußschen Zahlenebene um den Winkel $\varphi$ um den Ursprung.
+```
