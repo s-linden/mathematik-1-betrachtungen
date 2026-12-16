@@ -25,7 +25,7 @@ Die komplexe Zahl $z$ mit dem Betrag $r$ und dem Argument $\varphi$ und ihre Dre
 (Quelle: eigene Darstellung; Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))
 ```
 
-Nun drehen wir den Punkt $z=a+b\,\mathrm{i}$ um einen beliebigen Winkel $\psi$ um den Ursprung ({numref}`Abb. %s <zahlenebene_polar>`). Für $\psi=\pi$ haben wir in Abschnitt 3.1 die Zahl $-1=\cos\pi+\mathrm{i}\,\sin\pi$ gefunden, für $\psi=\tfrac{\pi}{2}$ in Abschnitt 3.3 die Zahl $\mathrm{i}=\cos\tfrac{\pi}{2}+\mathrm{i}\,\sin\tfrac{\pi}{2}$. Wir vermuten deshalb, dass die Drehung um $\psi$ die Multiplikation mit $\cos\psi+\mathrm{i}\,\sin\psi$ ist. Multiplizieren wir $z$ damit, erhalten wir mit {eq}`chap03sec03_i_quadrat`:
+Nun drehen wir den Punkt $z=a+b\,\mathrm{i}$ um einen beliebigen Winkel $\psi$ um den Ursprung ({numref}`Abb. %s <zahlenebene_polar>`). Für $\psi=\pi$ haben wir in Abschnitt 3.1 die Zahl $-1=\cos\pi+\mathrm{i}\,\sin\pi$ gefunden, für $\psi=\tfrac{\pi}{2}$ in Abschnitt 3.2 die Zahl $\mathrm{i}=\cos\tfrac{\pi}{2}+\mathrm{i}\,\sin\tfrac{\pi}{2}$. Wir vermuten deshalb, dass die Drehung um $\psi$ die Multiplikation mit $\cos\psi+\mathrm{i}\,\sin\psi$ ist. Multiplizieren wir $z$ damit, erhalten wir mit {eq}`chap03sec02_i_quadrat`:
 
 ```{math}
 :label: chap03sec04_drehung_v

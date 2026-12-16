@@ -1,13 +1,6 @@
-# 3.3 Die imaginäre Einheit und die Normaldarstellung komplexer Zahlen
+# 3.3 Komplexe Zahlen und ihre Normaldarstellung
 
-Keine reelle Zahl $s$ hat die Eigenschaft $s^2=-1$. Aber *stellen wir uns doch mal eine Zahl vor*, die diese Eigenschaft hat. Wir nennen sie eine **imaginäre Einheit**. Wir kürzen sie daher mit dem Buchstaben $\mathrm{i}$ ab und können also schreiben:
-
-```{math}
-:label: chap03sec03_i_quadrat
-\mathrm{i}^2=-1.
-```
-
-Skalarmultiplikation mit $\mathrm{i}$ bedeutet also nach {eq}`chap03sec02_s_gesucht` eine Drehung um $\tfrac{\pi}{2}$. Drehen wir zum Beispiel den Einheitsvektor in $1$-Richtung, $\vec{e}_1=\begin{pmatrix} 1 \\ 0 \end{pmatrix}$, um $\tfrac{\pi}{2}$:
+Drehen wir den Einheitsvektor in $1$-Richtung, $\vec{e}_1=\begin{pmatrix} 1 \\ 0 \end{pmatrix}$, um $\tfrac{\pi}{2}$:
 
 $$\mathrm{i}\cdot\vec{e}_1.$$
 

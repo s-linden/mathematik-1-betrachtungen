@@ -75,3 +75,14 @@ s^2=-1.
 ```
 
 Das Quadrat einer reellen Zahl ist aber nie negativ.
+
+Keine reelle Zahl $s$ hat die Eigenschaft $s^2=-1$. Aber *stellen wir uns doch mal eine Zahl vor*, die diese Eigenschaft hat. Wir nennen sie eine **imaginäre Einheit**. Wir kürzen sie daher mit dem Buchstaben $\mathrm{i}$ ab und können also schreiben:
+
+```{math}
+:label: chap03sec02_i_quadrat
+\mathrm{i}^2=-1.
+```
+
+```{admonition} Merke: Drehen um $\tfrac{\pi}{2}$ heißt Multiplizieren mit $\mathrm{i}$
+Die Skalarmultiplikation mit der imaginären Einheit $\mathrm{i}$ dreht jeden Vektor der Ebene um den Winkel $\tfrac{\pi}{2}$.
+```
